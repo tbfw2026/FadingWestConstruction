@@ -1,0 +1,164 @@
+/* Fading West Construction site: shared styles for every page */
+
+body{margin:0}
+[hidden]{display:none !important}
+
+/* Red rule set beneath the word it belongs to */
+.fw-rule::after{content:"";display:block;width:72px;height:4px;margin-top:18px;background:#af272f}
+.fw-rule--fit{display:inline-block;position:relative}
+.fw-rule--fit::after{position:absolute;left:0;right:0;bottom:0.1em;width:auto;height:4px;margin:0}
+/* Headings with an underlined word get open leading so the bar clears the next line */
+.fwc h1:not(.fwc-hero-title):has(.fw-rule--fit),.fwc h2:has(.fw-rule--fit){line-height:1.22 !important}
+.fw-rule--thick::after{height:4px}
+/* Hero title: the white rule under BEYOND sits just below the letters */
+.fwc .fwc-hero-title .fw-rule--fit::after{bottom:-0.06em;height:5px;background:#ffffff}
+
+/* Links and buttons */
+.fwc a{text-decoration:none}
+.fwc a.fwc-link{color:#af272f}
+.fwc a.fwc-link:hover{color:#7a1b21}
+.fwc a.fwc-btn-ghost:hover{background:rgba(255,255,255,0.08) !important}
+.fwc a.fwc-panel-link{color:#ffffff}
+.fwc a.fwc-panel-link:hover{color:#d79397}
+.fwc a.fwc-btn-outline{transition:background .2s,color .2s,border-color .2s}
+.fwc a.fwc-btn-outline:hover{background:#202a44 !important;color:#ffffff !important}
+.fwc button.fwc-btn-red:hover{background:#7a1b21 !important}
+
+/* Focus ring: red on light, white on navy */
+.fwc :focus-visible{outline:2px solid #af272f;outline-offset:3px}
+.fwc .fwc-onpanel :focus-visible{outline-color:#ffffff}
+
+/* Phone width: tighter sections, nav links collapse to the CTA */
+@media (max-width: 640px){
+  .fwc .fwc-section{padding-top:64px !important;padding-bottom:64px !important}
+  .fwc .fwc-hero{padding-top:48px !important;padding-bottom:96px !important;min-height:560px !important}
+  .fwc .fwc-navlinks{display:none !important}
+  .fwc .fwc-logo{height:38px !important}
+  .fwc .fwc-scrim{background:rgba(22,29,48,0.78) !important}
+  .fwc .fwc-header{height:80px !important}
+}
+
+/* Header over the hero photo */
+.fwc .fw-navlist{margin:0;padding:0;list-style:none;display:flex;align-items:center;gap:clamp(12px, 3.6vw - 16px, 36px)}
+.fwc a.fw-navitem{display:inline-flex;align-items:center;height:44px;font-family:Montserrat,Arial,Helvetica,sans-serif;font-size:10px;line-height:16px;font-weight:700;letter-spacing:clamp(0.6px, 0.21vw - 1.6px, 1.4px);text-transform:uppercase;white-space:nowrap;color:#ffffff;text-decoration:underline;text-decoration-color:transparent;text-underline-offset:7px;text-decoration-thickness:1px;transition:text-decoration-color .2s}
+.fwc a.fw-navitem:hover{text-decoration-color:#ffffff}
+.fwc a.fw-navitem[aria-current="page"]{text-decoration-color:#af272f;text-decoration-thickness:2px}
+.fwc a.fw-contact{display:inline-flex;align-items:center;height:44px;padding:0 clamp(12px, 1.5vw, 22px);border:1px solid #ffffff;font-family:Montserrat,Arial,Helvetica,sans-serif;font-size:10px;line-height:16px;font-weight:700;letter-spacing:0.14em;white-space:nowrap;color:#ffffff;transition:background .2s,color .2s,border-color .2s}
+.fwc a.fw-contact:hover{background:#af272f;border-color:#af272f;color:#ffffff}
+
+/* Hero jump arrow */
+.fwc a.fwc-jump{transition:color .2s}
+.fwc a.fwc-jump:hover{color:#d79397 !important}
+.fwc a.fwc-jump svg{animation:fwc-nudge 2.4s ease-in-out infinite}
+@keyframes fwc-nudge{0%,100%{transform:translateY(0)}50%{transform:translateY(6px)}}
+@media (prefers-reduced-motion: reduce){ .fwc a.fwc-jump svg{animation:none} }
+
+/* Social icon buttons */
+.fwc a.fwc-social{transition:background .2s,border-color .2s,color .2s}
+.fwc a.fwc-social:hover{background:#af272f;border-color:#af272f !important;color:#ffffff}
+
+/* Contact form on the navy panel */
+.fwc .fwc-field{display:block;width:100%;box-sizing:border-box;min-height:48px;margin:0;padding:12px 14px;border:1px solid #ffffff;border-radius:0;background:#ffffff;color:#202a44;font-family:Montserrat,Arial,Helvetica,sans-serif;font-size:15px;line-height:1.4;font-weight:400;letter-spacing:0;text-transform:none}
+.fwc textarea.fwc-field{min-height:120px;resize:vertical}
+.fwc .fwc-field:focus{outline:2px solid #af272f;outline-offset:0;border-color:#af272f}
+@media (max-width: 640px){ .fwc .fwc-form{grid-template-columns:minmax(0, 1fr) !important} .fwc .fwc-form > label{grid-column:1 / -1 !important} }
+.fwc .fwc-formstage{transition:opacity .3s ease}
+.fwc .fwc-formstage.is-fading{opacity:0}
+
+/* Team bios: horizontal cards that stack the headshot on top at phone width */
+@media (max-width: 760px){
+  .fwc .fwc-bio .fwc-headshot{flex:1 1 100% !important;min-height:260px !important}
+  .fwc .fwc-bio .fwc-bio-body{padding:28px 24px !important}
+  .fwc .fwc-bio dl{padding-left:0 !important;border-left:0 !important;padding-top:16px !important;border-top:1px solid #d9d9d6 !important}
+}
+.fwc .fwc-headshot[id]{scroll-margin-top:24px}
+
+/* Project cards (Portfolio page) */
+.fwc .fw-card img{transition:transform .6s cubic-bezier(0.2, 0, 0.2, 1)}
+.fwc .fw-card:hover img{transform:scale(1.04)}
+.fwc .fw-card:hover .fw-cta{color:#af272f !important}
+.fwc .fw-card:focus-visible{outline:2px solid #af272f;outline-offset:3px}
+.fwc .fwc-chip:hover{border-color:#af272f !important}
+
+/* Photo tiles: names fade in over each photo on hover or keyboard focus */
+.fwc .fwc-tile-name{opacity:0;transform:translateY(8px);transition:opacity .3s ease,transform .3s ease}
+.fwc .fwc-tile:hover .fwc-tile-name,.fwc .fwc-tile:focus-visible .fwc-tile-name{opacity:1;transform:none}
+.fwc .fwc-tile img{transition:transform .6s cubic-bezier(0.2, 0, 0.2, 1)}
+.fwc .fwc-tile:hover img{transform:scale(1.04)}
+@media (hover: none){ .fwc .fwc-tile-name{opacity:1;transform:none} }
+@media (prefers-reduced-motion: reduce){ .fwc .fwc-tile-name{transition:none} }
+
+/* Home: services checklist keeps each item to two lines */
+.fwc #capabilities ul{column-gap:24px !important;padding-left:clamp(20px, 2vw, 32px) !important;padding-right:clamp(16px, 1.5vw, 24px) !important}
+.fwc #capabilities ul li{gap:10px !important}
+.fwc #capabilities ul li > span > span:first-child{font-size:clamp(15px, 1.25vw, 17px) !important;letter-spacing:0.01em}
+
+/* Home: Who we build for, one photo at a time in the same frame as the Partners photo; hover pauses */
+.fwc .fwc-marquee-wrap{position:relative;align-self:stretch;min-height:360px;background:#d9d9d6}
+.fwc .fwc-marquee{position:absolute !important;left:0;top:0;right:0;bottom:0;width:auto !important;display:block !important}
+.fwc .fwc-marquee > li{position:absolute;left:0;top:0;width:100%;height:100%;opacity:0;visibility:hidden;transition:opacity .8s ease,visibility .8s}
+.fwc .fwc-marquee > li[aria-hidden]{display:none !important}
+.fwc .fwc-marquee[data-slide="0"] > li:nth-child(1),.fwc .fwc-marquee[data-slide="1"] > li:nth-child(2),.fwc .fwc-marquee[data-slide="2"] > li:nth-child(3),.fwc .fwc-marquee[data-slide="3"] > li:nth-child(4){opacity:1;visibility:visible}
+.fwc .fwc-marquee > li > a{height:100%;aspect-ratio:auto !important}
+.fwc #markets .fwc-whobars{display:none !important}
+@media (prefers-reduced-motion: reduce){ .fwc .fwc-marquee > li{transition:none} }
+
+/* Home: portfolio preview, heading and copy in one row, 3x2 grid of 3:2 photo cards, button below */
+.fwc #projects:has(.fwc-collage) > div{flex-direction:row !important;flex-wrap:wrap !important;align-items:flex-end !important;gap:36px 48px !important}
+.fwc #projects:has(.fwc-collage) > div > div:first-child{display:contents !important}
+.fwc #projects:has(.fwc-collage) > div > div:first-child h2{flex:0 1 auto}
+.fwc #projects:has(.fwc-collage) > div > div:first-child p{flex:1 1 360px;max-width:560px !important;font-size:17px !important;line-height:1.6 !important}
+.fwc #projects .fwc-collage{order:1;flex:0 0 100% !important;width:100%;grid-template-columns:repeat(3, minmax(0, 1fr)) !important;gap:16px !important}
+.fwc #projects .fwc-collage .fwc-tile{aspect-ratio:3 / 2 !important}
+.fwc #projects .fwc-collage .fwc-tile-name{padding:48px 20px 18px !important}
+.fwc #projects .fwc-collage .fwc-tile-name > span:first-child{font-size:clamp(18px, 1.6vw, 22px) !important}
+.fwc #projects:has(.fwc-collage) > div > div:first-child a.fwc-btn-outline{order:2;margin:0 auto}
+@media (max-width: 900px){ .fwc #projects .fwc-collage{grid-template-columns:repeat(2, minmax(0, 1fr)) !important} }
+@media (max-width: 560px){ .fwc #projects .fwc-collage{grid-template-columns:minmax(0, 1fr) !important} }
+
+/* Home: team section, the photo fills the section; copy sits on a navy card on the right */
+.fwc #team{position:relative;overflow:hidden;isolation:isolate;min-height:640px;box-sizing:border-box;display:flex;flex-direction:column;justify-content:center}
+.fwc #team > div{width:100%}
+.fwc #team > div > a.fwc-tile{position:absolute !important;inset:0;z-index:-1;aspect-ratio:auto !important;flex:none !important}
+.fwc #team > div > a.fwc-tile img{object-position:25% 50% !important}
+.fwc #team > div > a.fwc-tile:hover img{transform:none}
+.fwc #team > div > div:first-child{background:rgba(32,42,68,0.75);padding:clamp(32px, 3.3vw, 48px);box-sizing:border-box;flex:0 1 400px !important;max-width:400px;margin-left:auto}
+.fwc #team > div > div:first-child :is(h2,p,span){color:#ffffff !important}
+.fwc #team .fw-rule--fit::after{background:#ffffff}
+.fwc #team a.fwc-btn-outline{border-color:#ffffff !important;color:#ffffff !important}
+.fwc #team a.fwc-btn-outline:hover{background:#ffffff !important;color:#202a44 !important;text-shadow:none}
+
+/* Project pages: gallery photos zoom on hover and open in a lightbox */
+.fwc .fw-lbbtn img{transition:transform .6s cubic-bezier(0.2, 0, 0.2, 1)}
+.fwc .fw-lbbtn:hover img,.fwc .fw-lbbtn:focus-visible img{transform:scale(1.03)}
+.fwc .fw-lbbtn:focus-visible{outline-offset:-4px}
+.fwc .fw-lbctl{transition:background .2s,color .2s}
+.fwc .fw-lbctl:hover{background:#7a1b21 !important;color:#ffffff !important}
+@media (prefers-reduced-motion: reduce){ .fwc .fw-lbbtn img{transition:none} }
+/* Project summary card, press cards and the more-projects nav */
+.fwc .fwc-summary li::marker{color:#af272f}
+.fwc a.fwc-textlink{transition:color .2s}
+.fwc a.fwc-textlink:hover{color:#af272f !important}
+.fwc a.fw-press{transition:border-color .2s;grid-template-columns:minmax(200px, 1fr) minmax(0, 2.6fr) !important}
+.fwc a.fw-press:hover{border-color:#af272f !important}
+.fwc a.fw-press:hover .fw-cta{color:#af272f !important}
+@media (max-width: 640px){ .fwc a.fw-press{grid-template-columns:minmax(0, 1fr) !important} }
+.fwc a.fwc-morelink .fwc-morename{transition:color .2s}
+.fwc a.fwc-morelink:hover .fwc-morename{color:#af272f !important}
+
+@media (max-width: 640px){ .fwc .fwc-hero-title span[style*="nowrap"]{white-space:normal !important;font-size:44px !important} }
+
+/* Parallax: full-width photos are taller than their frame so they can drift without showing an edge */
+.fwc .fwc-heroimg,.fwc #team > div > a.fwc-tile img{top:-25% !important;height:150% !important;will-change:transform;backface-visibility:hidden}
+.fwc #top,.fwc #team > div > a.fwc-tile{overflow:hidden}
+@media (prefers-reduced-motion: reduce){ .fwc .fwc-heroimg,.fwc #team > div > a.fwc-tile img{top:0 !important;height:100% !important} }
+
+/* Print / PDF: keep each section on one page, keep background colors and photos */
+@page{size:letter landscape;margin:0}
+@media print{
+  .fwc,.fwc *{-webkit-print-color-adjust:exact !important;print-color-adjust:exact !important}
+  .fwc section,.fwc footer,.fwc nav[aria-label="More projects"],.fwc #top,.fwc .fw-card,.fwc .fwc-bio,.fwc a.fw-press,.fwc .fwc-tile{break-inside:avoid;page-break-inside:avoid}
+  .fwc #contact,.fwc #news,.fwc #about{break-before:page;page-break-before:always}
+  .fwc footer{break-before:avoid}
+  .fwc a.fwc-jump{display:none !important}
+}

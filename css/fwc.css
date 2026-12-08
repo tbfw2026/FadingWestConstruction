@@ -37,6 +37,9 @@
   .fwc .fwc-logo{height:38px !important}
 }
 
+/* Main-page hero height (Home, Services, Team, Portfolio) */
+.fwc .fwc-hero{min-height:clamp(440px, calc(44.44vw - 104px), 540px) !important}
+
 /* Header over the hero photo */
 .fwc a.fwc-navlink-light{color:#ffffff}
 .fwc a.fwc-navlink-light:hover{color:#f1b434}
@@ -44,7 +47,7 @@
   .fwc .fwc-scrim{background:rgba(22,29,48,0.78) !important}
   .fwc .fwc-heroimg{height:100% !important}
   .fwc .fwc-heroimg.fwc-px-hero{height:150% !important}
-  .fwc .fwc-hero{min-height:560px !important}
+  .fwc .fwc-hero{min-height:460px !important}
 }
 
 /* How we build: track fills and steps rise in when the section scrolls into view */

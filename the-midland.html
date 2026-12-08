@@ -3,61 +3,65 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>The Midland Apartments | Fading West Construction</title>
-<meta name="description" content="The Midland Apartments in Buena Vista, CO: 60 apartments and a childcare center, a public/private partnership with the Town of Buena Vista.">
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Saira:wght@400;700;800&amp;family=Montserrat:wght@400;700;800&amp;display=swap" rel="stylesheet">
+<title>The Midland Apartments · Fading West Construction</title>
+<link rel="stylesheet" href="css/tokens.css">
 <link rel="stylesheet" href="css/fwc.css">
+<link href="https://fonts.googleapis.com/css2?family=Saira:wght@400;700;800&amp;family=Montserrat:wght@400;700;800&amp;display=swap" rel="stylesheet">
+<style>
+body{margin:0}
+</style>
 </head>
 <body>
+<div id="app"></div>
+<template id="page">
+
 <div class="fwc" style="width: 100%; min-width: 0; background: #ffffff; font-family: Montserrat, Arial, Helvetica, sans-serif; color: #414140">
-<div id="top" class="fwc-onpanel" style="position: relative; overflow: hidden; background: #161d30">
-<img class="fwc-heroimg" src="images/midland-aerial.jpg" alt="Aerial view of The Midland Apartments and the childcare center in Buena Vista, with the mountains behind" style="position: absolute; top: 0; left: 0; width: 100%; height: 100%; object-fit: cover; object-position: center; display: block">
-<div class="fwc-scrim" aria-hidden="true" style="position: absolute; top: 0; left: 0; width: 100%; height: 100%; background: linear-gradient(180deg, rgba(22, 29, 48, 0.55) 0%, rgba(22, 29, 48, 0.44) 50%, rgba(22, 29, 48, 0.8) 100%)"></div>
+<div id="top" class="fwc-onpanel" style="position: relative; overflow: hidden; background: #202a44">
 <header class="fwc-header" style="position: relative; height: 104px; box-sizing: border-box; padding: 0 clamp(20px, 3.9%, 56px); display: flex; align-items: center; justify-content: space-between; gap: 16px; border-bottom: 1px solid rgba(255, 255, 255, 0.2)">
-<a aria-label="Fading West Construction home" href="index.html" style="display: block; line-height: 0"><img alt="Fading West Construction" class="fwc-logo" src="images/fwc-logo-white.png" style="height: 46px; width: auto; display: block"/></a>
+<a href="index.html" aria-label="Fading West Construction home" style="display: block; line-height: 0"><img class="fwc-logo" src="assets/f367249da3cc8cdd2b1f529b7032669c.png" alt="Fading West Construction" style="height: 46px; width: auto; display: block"></a>
 <div style="display: flex; align-items: center; gap: clamp(16px, 3.6vw - 16px, 36px)">
-<nav aria-label="Primary" class="fwc-navlinks"><ul class="fw-navlist">
-<li><a class="fw-navitem" href="index.html">Home</a></li>
+<nav class="fwc-navlinks" aria-label="Primary"><ul class="fw-navlist">
+<li><a class="fw-navitem" href="services.html">Services</a></li>
 <li><a class="fw-navitem" href="team.html">Team</a></li>
 <li><a class="fw-navitem" href="portfolio.html" aria-current="page">Portfolio</a></li>
 </ul></nav>
-
 <a class="fw-contact" href="#contact">START A PROJECT</a>
 </div>
 </header>
-<section class="fwc-hero" style="position: relative; min-height: clamp(536px, calc(56.94vw - 104px), 716px); box-sizing: border-box; padding: clamp(56px, 6.67vw, 96px) clamp(16px, 4%, 120px) clamp(96px, 9vw, 128px); display: flex; flex-direction: column; align-items: center; justify-content: center; text-align: center">
-<div style="max-width: 100%; display: flex; flex-direction: column; align-items: center; gap: 24px">
-<p style="margin: 0; font-size: 14px; line-height: 20px; font-weight: 800; letter-spacing: 0.4em; color: #ffffff; text-transform: uppercase">Buena Vista, CO</p>
-<h1 class="fwc-hero-title" style="margin: 0; display: flex; flex-direction: column; align-items: center; gap: 20px; font-family: Saira, Impact, 'Arial Narrow', sans-serif; color: #ffffff; text-transform: uppercase; text-wrap: balance"><span style="font-size: min(72px, 5.6vw); white-space: nowrap; line-height: 0.9; font-weight: 800">The Midland Apartments</span>
-<span style="font-size: clamp(16px, 1.39vw, 20px); line-height: 1.15; font-weight: 400; letter-spacing: 0.06em">A public/private partnership with the Town of Buena Vista</span></h1>
+<section class="fwc-ph">
+<div class="fwc-ph-panel">
+<h1 class="fwc-ph-title">The Midland Apartments</h1>
+<p class="fwc-ph-eyebrow">Apartments · Buena Vista, CO</p>
+<div class="fwc-ph-rule" aria-hidden="true"></div>
+<p class="fwc-ph-stat"><span class="fwc-ph-num">60</span><span class="fwc-ph-label">Apartments, plus a childcare center</span></p>
 </div>
-<a class="fwc-jump" href="#gallery" aria-label="Scroll down" style="position: absolute; left: 50%; bottom: clamp(20px, 2.78vw, 40px); transform: translateX(-50%); display: flex; padding: 12px; line-height: 0; color: #ffffff"><svg width="48" height="22" viewBox="0 0 48 22" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M2 2l22 18L46 2"></path></svg></a>
+<div class="fwc-ph-media"><img class="fwc-ph-img" src="assets/8a6e9b00238c3f74ddbdf9c084762bf8.jpg" alt="Aerial view of The Midland Apartments and the childcare center in Buena Vista, with the mountains behind" style="position: absolute; left: 0; top: 0; width: 100%; height: 100%; object-fit: cover; object-position: 50% 40%; display: block"></div>
 </section>
 </div>
 
-<section id="gallery" class="fwc-section" style="padding-top: 96px; padding-bottom: 24px; background: #ffffff">
-<div style="max-width: 1200px; margin: 0 auto; padding: 0 clamp(20px, 4vw, 48px); box-sizing: border-box; display: flex; flex-direction: column; gap: 40px">
-<div style="display: flex; flex-direction: column; gap: 16px; scroll-margin-top: 24px">
-<h2 style="margin: 0; font-size: 13px; line-height: 16px; font-weight: 700; letter-spacing: 0.2em; color: #af272f; text-transform: uppercase; margin-bottom: 8px">Photo gallery</h2>
-<div style="display: grid; grid-template-columns: repeat(auto-fill, minmax(min(320px, 100%), 1fr)); gap: 16px"><figure style="margin: 0; position: relative; aspect-ratio: 4 / 3; overflow: hidden; background: #f4f4f3"><button type="button" class="fw-lbbtn" data-lb="0" aria-label="View larger photo: Aerial view of The Midland Apartments and the childcare center in Buena Vista, with the mountains behind" style="position: absolute; left: 0; top: 0; width: 100%; height: 100%; padding: 0; border: 0; border-radius: 0; background: none; cursor: zoom-in; display: block"><img src="images/midland-aerial.jpg" alt="Aerial view of The Midland Apartments and the childcare center in Buena Vista, with the mountains behind" loading="lazy" style="position: absolute; left: 0; top: 0; width: 100%; height: 100%; object-fit: cover; object-position: center; display: block"></button></figure><figure style="margin: 0; position: relative; aspect-ratio: 4 / 3; overflow: hidden; background: #f4f4f3"><button type="button" class="fw-lbbtn" data-lb="1" aria-label="View larger photo: The Midland's three-story apartment buildings in gray and white during construction" style="position: absolute; left: 0; top: 0; width: 100%; height: 100%; padding: 0; border: 0; border-radius: 0; background: none; cursor: zoom-in; display: block"><img src="images/midland-apartments.jpg" alt="The Midland's three-story apartment buildings in gray and white during construction" loading="lazy" style="position: absolute; left: 0; top: 0; width: 100%; height: 100%; object-fit: cover; object-position: center; display: block"></button></figure><figure style="margin: 0; position: relative; aspect-ratio: 4 / 3; overflow: hidden; background: #f4f4f3"><button type="button" class="fw-lbbtn" data-lb="2" aria-label="View larger photo: The childcare center wrapped and framed during construction, with The Midland apartments behind" style="position: absolute; left: 0; top: 0; width: 100%; height: 100%; padding: 0; border: 0; border-radius: 0; background: none; cursor: zoom-in; display: block"><img src="images/midland-childcare.jpg" alt="The childcare center wrapped and framed during construction, with The Midland apartments behind" loading="lazy" style="position: absolute; left: 0; top: 0; width: 100%; height: 100%; object-fit: cover; object-position: center; display: block"></button></figure></div>
-</div>
-</div>
-</section>
-
-<section id="about" class="fwc-section" style="padding-top: 72px; padding-bottom: 104px; background: #ffffff">
+<section id="about" class="fwc-section" style="padding-top: 96px; padding-bottom: 104px; background: #ffffff">
 <div style="max-width: 1200px; margin: 0 auto; padding: 0 clamp(20px, 4vw, 48px); box-sizing: border-box; display: flex; flex-wrap: wrap; align-items: flex-start; gap: clamp(40px, 4.44vw, 64px)">
 <div style="flex: 3 1 460px; min-width: 0; display: flex; flex-direction: column; gap: 22px">
 <h2 style="margin: 0; font-size: 13px; line-height: 16px; font-weight: 700; letter-spacing: 0.2em; color: #af272f; text-transform: uppercase">About the project</h2>
-<p style="margin: 0; font-size: 18px; line-height: 1.7; color: #202a44; text-wrap: pretty">Through an RFP process, the Town of Buena Vista selected Fading West as the developer for this public/private venture. Fading West will manufacture and construct 60 apartments along with a stand-alone, site-built childcare facility.</p>
+<p style="margin: 0; font-size: 18px; line-height: 1.7; color: #202a44; text-wrap: pretty">Through an RFP process, the Town of Buena Vista selected Fading West as the developer for this public/private venture. Fading West Construction is building 60 apartments along with a stand-alone, site-built childcare facility.</p>
 <p style="margin: 0; font-size: 16px; line-height: 1.75; color: #414140; text-wrap: pretty">The Town contributes the land for the development, and Fading West deeds the childcare facility back to the Town once construction is complete.</p>
 <p style="margin: 0; font-size: 16px; line-height: 1.75; color: #414140; text-wrap: pretty">The Town and Fading West are pursuing state subsidies as part of the overall project financing, so at least a portion of the units will be deed restricted for income levels. Partners broke ground on the Carbonate Street site in April 2024.</p>
 <div style="margin-top: 4px; display: flex; flex-wrap: wrap; column-gap: 36px"><a class="fwc-textlink" href="https://themidlandbv.com/" target="_blank" rel="noopener" style="display: inline-flex; align-items: center; gap: 12px; min-height: 44px; color: #202a44; font-size: 13px; line-height: 16px; font-weight: 700; letter-spacing: 0.2em; text-transform: uppercase">Visit themidlandbv.com<svg width="8" height="10" viewBox="0 0 8 10" aria-hidden="true" style="flex-shrink: 0"><path d="M0 0l8 5-8 5z" fill="#af272f"></path></svg></a></div>
 </div>
 <aside class="fwc-summary" aria-label="Project summary" style="flex: 2 1 360px; min-width: 0; box-sizing: border-box; padding: clamp(28px, 3.06vw, 44px) clamp(24px, 2.78vw, 40px); background: #f4f4f3; display: flex; flex-direction: column; gap: 20px">
-<ul style="margin: 0; padding: 0; list-style: none; display: flex; flex-direction: column; gap: 12px; font-size: 15px; line-height: 1.6; color: #414140"><li><strong style="font-weight: 700; color: #202a44">Project Type:</strong> Apartments</li><li><strong style="font-weight: 700; color: #202a44">Number of Homes:</strong> 60, with an adjacent childcare facility</li><li><strong style="font-weight: 700; color: #202a44">Project Sponsor/Developer:</strong> Fading West Development &amp; Town of Buena Vista</li><li><strong style="font-weight: 700; color: #202a44">Module Manufacturer:</strong> Fading West Building Systems</li><li><strong style="font-weight: 700; color: #202a44">Construction:</strong> Fading West Construction</li><li><strong style="font-weight: 700; color: #202a44">Architect:</strong> EVStudio</li><li><strong style="font-weight: 700; color: #202a44">Project Status:</strong> Broke ground April 2024 · [confirm current status]</li></ul>
+<ul style="margin: 0; padding: 0; list-style: none; display: flex; flex-direction: column; gap: 12px; font-size: 15px; line-height: 1.6; color: #414140"><li style="padding-left: 4px"><strong style="font-weight: 700; color: #202a44">Project Type:</strong> Apartments</li><li style="padding-left: 4px"><strong style="font-weight: 700; color: #202a44">Number of Homes:</strong> 60, with an adjacent childcare facility</li><li style="padding-left: 4px"><strong style="font-weight: 700; color: #202a44">Project Sponsor/Developer:</strong> Fading West Development &amp; Town of Buena Vista</li><li style="padding-left: 4px"><strong style="font-weight: 700; color: #202a44">Construction:</strong> Fading West Construction</li><li style="padding-left: 4px"><strong style="font-weight: 700; color: #202a44">Architect:</strong> EVStudio</li><li style="padding-left: 4px"><strong style="font-weight: 700; color: #202a44">Project Status:</strong> Broke ground April 2024 · [confirm current status]</li></ul>
 </aside>
+</div>
+</section>
+<section id="gallery" class="fwc-gx" aria-label="Project photos">
+<div class="fwc-gx-stage">
+<img class="fwc-gx-back" src="{{ gPrev }}" alt="" aria-hidden="true">
+<sc-if value="{{ gImg }}" hint-placeholder-val="{{ true }}"><button type="button" class="fwc-gx-main" onClick="{{ gOpen }}" aria-label="View larger photo: {{ gAlt }}"><img src="{{ gSrc }}" alt="{{ gAlt }}" style="animation-name: {{ gAnim }}"></button></sc-if>
+<sc-if value="{{ gVid }}" hint-placeholder-val="{{ false }}"><video class="fwc-gx-video" src="assets/73fbf137e6e17700d48604062a7270e9.mp4" poster="assets/f06719559a8a5d65bcb4c45eca15331a.jpg" autoplay="" muted="" loop="" playsinline="" preload="auto" aria-label="Drone footage of The Midland Apartments and childcare center in Buena Vista" style="animation-name: {{ gAnim }}"></video></sc-if>
+<p class="fwc-gx-cap"><span class="fwc-gx-tag">{{ gCap }}</span><span class="fwc-gx-count">{{ gCount }}</span></p>
+</div>
+<div class="fwc-gx-strip">
+<div class="fwc-gx-rail" ref="{{ gRailRef }}" role="group" aria-label="Choose a photo"><button type="button" class="fwc-gx-thumb fwc-gx-vthumb" data-on="{{ gOnV }}" onClick="{{ gGoV }}" aria-label="Play the project video"><img src="assets/f06719559a8a5d65bcb4c45eca15331a.jpg" alt="" loading="lazy"><span class="fwc-gx-play" aria-hidden="true"><svg width="14" height="16" viewBox="0 0 14 16"><path d="M1 1l12 7-12 7z" fill="currentColor"></path></svg></span></button><button type="button" class="fwc-gx-thumb" data-on="{{ gOn0 }}" onClick="{{ gGo0 }}" aria-label="Show photo 1: Aerial view of The Midland Apartments and the childcare center in Buena Vista, with the mountains behind"><img src="assets/8a6e9b00238c3f74ddbdf9c084762bf8.jpg" alt="" loading="lazy"></button><button type="button" class="fwc-gx-thumb" data-on="{{ gOn1 }}" onClick="{{ gGo1 }}" aria-label="Show photo 2: The Midland&#x27;s three-story apartment buildings in gray and white during construction"><img src="assets/9d898bf40a5217d8f2c307b09680eca8.jpg" alt="" loading="lazy"></button><button type="button" class="fwc-gx-thumb" data-on="{{ gOn2 }}" onClick="{{ gGo2 }}" aria-label="Show photo 3: The childcare center wrapped and framed during construction, with The Midland apartments behind"><img src="assets/1474c188a60eaae8f68a661ea3c850f8.jpg" alt="" loading="lazy"></button><button type="button" class="fwc-gx-thumb" data-on="{{ gOn3 }}" onClick="{{ gGo3 }}" aria-label="Show photo 4: Concrete foundations formed at The Midland in Buena Vista"><img src="assets/06ccdb0d319dd08d1cd0f9f2d5d7db01.jpg" alt="" loading="lazy"></button><button type="button" class="fwc-gx-thumb" data-on="{{ gOn4 }}" onClick="{{ gGo4 }}" aria-label="Show photo 5: A concrete pump places foundations at The Midland with the mountains behind"><img src="assets/c05c3c4df49681b65a57400c5d84b2ef.jpg" alt="" loading="lazy"></button><button type="button" class="fwc-gx-thumb" data-on="{{ gOn5 }}" onClick="{{ gGo5 }}" aria-label="Show photo 6: A module lifted over The Midland site in Buena Vista"><img src="assets/f7ddfe4417ee443b285d097f3c6a4dd4.jpg" alt="" loading="lazy"></button><button type="button" class="fwc-gx-thumb" data-on="{{ gOn6 }}" onClick="{{ gGo6 }}" aria-label="Show photo 7: A crane sets a module on The Midland apartments as delivery trucks wait below"><img src="assets/1a6db0c06d5527ea6421e9c2c5136872.jpg" alt="" loading="lazy"></button><button type="button" class="fwc-gx-thumb" data-on="{{ gOn7 }}" onClick="{{ gGo7 }}" aria-label="Show photo 8: Crew members guide a module into place on The Midland with the Collegiate Peaks behind"><img src="assets/dc9df71bf52609585a85f58a66629c6d.jpg" alt="" loading="lazy"></button><button type="button" class="fwc-gx-thumb" data-on="{{ gOn8 }}" onClick="{{ gGo8 }}" aria-label="Show photo 9: The crane operator at work during The Midland module set"><img src="assets/596cea1460a9d4439a4d74c5520d309b.jpg" alt="" loading="lazy"></button><button type="button" class="fwc-gx-thumb" data-on="{{ gOn9 }}" onClick="{{ gGo9 }}" aria-label="Show photo 10: The Midland apartment buildings rising with a crane on site"><img src="assets/e73778bbb7cff0fee60bab24599d405d.jpg" alt="" loading="lazy"></button><button type="button" class="fwc-gx-thumb" data-on="{{ gOn10 }}" onClick="{{ gGo10 }}" aria-label="Show photo 11: The Midland three-story apartments with exterior siding underway"><img src="assets/3644d04048158b5586b69d167c6c764d.jpg" alt="" loading="lazy"></button><button type="button" class="fwc-gx-thumb" data-on="{{ gOn11 }}" onClick="{{ gGo11 }}" aria-label="Show photo 12: Childcare center framing next to The Midland apartments under scaffolding"><img src="assets/7cb0b1d9092cb781e5abaed86475a1fa.jpg" alt="" loading="lazy"></button><button type="button" class="fwc-gx-thumb" data-on="{{ gOn12 }}" onClick="{{ gGo12 }}" aria-label="Show photo 13: A framer at work on The Midland childcare center"><img src="assets/506ace27410424442d96277448597e46.jpg" alt="" loading="lazy"></button><button type="button" class="fwc-gx-thumb" data-on="{{ gOn13 }}" onClick="{{ gGo13 }}" aria-label="Show photo 14: The Midland childcare center dried in with roof trusses and sheathing"><img src="assets/a369c395f489051dd45ba3f91edf94bc.jpg" alt="" loading="lazy"></button><button type="button" class="fwc-gx-thumb" data-on="{{ gOn14 }}" onClick="{{ gGo14 }}" aria-label="Show photo 15: The Midland site with apartments under construction and the childcare center taking shape"><img src="assets/6070efb4caae78f407a2e03eeeb213a6.jpg" alt="" loading="lazy"></button></div>
 </div>
 </section>
 
@@ -65,15 +69,17 @@
 <div style="max-width: 1200px; margin: 0 auto; padding: 0 clamp(20px, 4vw, 48px); box-sizing: border-box; display: flex; flex-direction: column; gap: 24px">
 <h2 style="margin: 0 0 16px; text-align: center; font-family: Saira, Impact, 'Arial Narrow', sans-serif; font-size: clamp(32px, 3.4vw, 46px); line-height: 1.22; font-weight: 800; color: #202a44; text-transform: uppercase">In the <span class="fw-rule fw-rule--fit">news</span></h2>
 <a href="https://www.chaffeecountytimes.com/news/town-of-bv-fading-west-partners-break-ground-on-carbonate-street/article_16a65f18-f1da-11ee-bf15-7b1229f8e2c3.html" target="_blank" rel="noopener" class="fw-press" style="display: grid; grid-template-columns: repeat(auto-fit, minmax(min(300px, 100%), 1fr)); background: #ffffff; border: 1px solid #d9d9d6">
-<span class="fwc-presslogo" style="box-sizing: border-box; min-height: 180px; padding: 28px; background: #ffffff; border-right: 1px solid #d9d9d6; display: flex; align-items: center; justify-content: center"><img src="images/logo-chaffee-county-times.png" alt="The Chaffee County Times" style="width: 100%; max-width: 240px; height: auto; display: block"></span>
+<span class="fwc-presslogo" style="box-sizing: border-box; min-height: 180px; padding: 28px; background: #ffffff; border-right: 1px solid #d9d9d6; display: flex; align-items: center; justify-content: center"><img src="assets/26a938a91be1557d5702cd60d2caf9fc.png" alt="The Chaffee County Times" style="width: 100%; max-width: 240px; height: auto; display: block"></span>
 <span style="box-sizing: border-box; padding: clamp(24px, 2.78vw, 40px); display: flex; flex-direction: column; justify-content: center; gap: 14px">
+
 <span style="font-family: Saira, Impact, 'Arial Narrow', sans-serif; font-size: clamp(20px, 1.67vw, 24px); line-height: 1.2; font-weight: 700; color: #202a44; text-wrap: pretty">“Town of BV, Fading West, partners break ground on Carbonate Street”</span>
 <span class="fw-cta" style="margin-top: 4px; display: inline-flex; align-items: center; gap: 12px; color: #202a44; font-size: 12px; line-height: 16px; font-weight: 700; letter-spacing: 0.16em; text-transform: uppercase">Read the article<svg width="8" height="10" viewBox="0 0 8 10" aria-hidden="true" style="flex-shrink: 0"><path d="M0 0l8 5-8 5z" fill="#af272f"></path></svg></span>
 </span>
 </a>
 <a href="https://arkvalleyvoice.com/fading-west-and-town-of-buena-vista-break-ground-on-midland-apartments-aka-carbonate-street/" target="_blank" rel="noopener" class="fw-press" style="display: grid; grid-template-columns: repeat(auto-fit, minmax(min(300px, 100%), 1fr)); background: #ffffff; border: 1px solid #d9d9d6">
-<span class="fwc-presslogo" style="box-sizing: border-box; min-height: 180px; padding: 28px; background: #ffffff; border-right: 1px solid #d9d9d6; display: flex; align-items: center; justify-content: center"><img src="images/logo-ark-valley-voice.png" alt="Ark Valley Voice" style="width: 100%; max-width: 220px; height: auto; display: block"></span>
+<span class="fwc-presslogo" style="box-sizing: border-box; min-height: 180px; padding: 28px; background: #ffffff; border-right: 1px solid #d9d9d6; display: flex; align-items: center; justify-content: center"><img src="assets/c3d0344bed643c2d3167506e64d43ca5.png" alt="Ark Valley Voice" style="width: 100%; max-width: 220px; height: auto; display: block"></span>
 <span style="box-sizing: border-box; padding: clamp(24px, 2.78vw, 40px); display: flex; flex-direction: column; justify-content: center; gap: 14px">
+
 <span style="font-family: Saira, Impact, 'Arial Narrow', sans-serif; font-size: clamp(20px, 1.67vw, 24px); line-height: 1.2; font-weight: 700; color: #202a44; text-wrap: pretty">“Fading West and Town of Buena Vista Break Ground on Midland Apartments AKA Carbonate Street”</span>
 <span class="fw-cta" style="margin-top: 4px; display: inline-flex; align-items: center; gap: 12px; color: #202a44; font-size: 12px; line-height: 16px; font-weight: 700; letter-spacing: 0.16em; text-transform: uppercase">Read the article<svg width="8" height="10" viewBox="0 0 8 10" aria-hidden="true" style="flex-shrink: 0"><path d="M0 0l8 5-8 5z" fill="#af272f"></path></svg></span>
 </span>
@@ -85,26 +91,31 @@
 <div style="max-width: 1200px; margin: 0 auto; padding: 0 clamp(20px, 4vw, 48px); box-sizing: border-box; display: grid; grid-template-columns: repeat(auto-fit, minmax(min(320px, 100%), 1fr))">
 <a href="portfolio.html#projects" class="fwc-morelink" style="box-sizing: border-box; padding: clamp(40px, 4.44vw, 64px) 16px; display: flex; align-items: center; justify-content: center; gap: 20px">
 <svg width="12" height="22" viewBox="0 0 12 22" fill="none" stroke="#af272f" stroke-width="2" aria-hidden="true" style="flex-shrink: 0"><path d="M11 1L1 11l10 10"></path></svg>
-<span style="display: flex; flex-direction: column; gap: 8px"><span style="font-size: 12px; line-height: 16px; font-weight: 700; letter-spacing: 0.2em; color: #af272f; text-transform: uppercase">Return to</span><span class="fwc-morename" style="font-family: Saira, Impact, 'Arial Narrow', sans-serif; font-size: clamp(26px, 2.22vw, 32px); line-height: 1; font-weight: 800; color: #202a44; text-transform: uppercase">All projects</span></span>
+<span style="display: flex; flex-direction: column; gap: 8px">
+<span style="font-size: 12px; line-height: 16px; font-weight: 700; letter-spacing: 0.2em; color: #af272f; text-transform: uppercase">Return to</span>
+<span class="fwc-morename" style="font-family: Saira, Impact, 'Arial Narrow', sans-serif; font-size: clamp(26px, 2.22vw, 32px); line-height: 1; font-weight: 800; color: #202a44; text-transform: uppercase">All projects</span>
+</span>
 </a>
 <a href="quartz-at-poncha-meadows.html" class="fwc-morelink" style="box-sizing: border-box; padding: clamp(40px, 4.44vw, 64px) 16px; display: flex; align-items: center; justify-content: center; gap: 20px; text-align: right">
-<span style="display: flex; flex-direction: column; align-items: flex-end; gap: 8px"><span style="font-size: 12px; line-height: 16px; font-weight: 700; letter-spacing: 0.2em; color: #af272f; text-transform: uppercase">Next project</span><span class="fwc-morename" style="font-family: Saira, Impact, 'Arial Narrow', sans-serif; font-size: clamp(26px, 2.22vw, 32px); line-height: 1; font-weight: 800; color: #202a44; text-transform: uppercase">Quartz properties</span></span>
+<span style="display: flex; flex-direction: column; align-items: flex-end; gap: 8px"><span style="font-size: 12px; line-height: 16px; font-weight: 700; letter-spacing: 0.2em; color: rgb(175, 39, 47); text-transform: uppercase">Next project</span><span class="fwc-morename" style="font-family: Saira, Impact, &quot;Arial Narrow&quot;, sans-serif; font-size: clamp(26px, 2.22vw, 32px); line-height: 1; font-weight: 800; color: rgb(32, 42, 68); text-transform: uppercase">Quartz properties</span></span>
 <svg width="12" height="22" viewBox="0 0 12 22" fill="none" stroke="#af272f" stroke-width="2" aria-hidden="true" style="flex-shrink: 0"><path d="M1 1l10 10L1 21"></path></svg>
 </a>
 </div>
 </nav>
 
-<section class="fwc-section fwc-onpanel" id="contact" style="position: relative; overflow: hidden; isolation: isolate; background-color: #202a44; padding-top: 104px; padding-bottom: 104px">
-<img alt="" aria-hidden="true" data-ref="contactBgRef" src="images/mt-princeton.jpg" style="position: absolute; left: 0; top: -25%; width: 100%; height: 150%; object-fit: cover; object-position: center 35%; z-index: -2; will-change: transform; pointer-events: none"/>
+<section id="contact" class="fwc-section fwc-onpanel" style="position: relative; overflow: hidden; isolation: isolate; background-color: #202a44; padding-top: 72px; padding-bottom: 72px">
+<img src="assets/b3ae7f1df1a82abe164884afe36993a9.jpg" alt="" aria-hidden="true" style="position: absolute; left: 0; top: 0; width: 100%; height: 100%; object-fit: cover; object-position: center 35%; z-index: -2; pointer-events: none">
 <div aria-hidden="true" style="position: absolute; inset: 0; z-index: -1; background: linear-gradient(180deg, rgba(32, 42, 68, 0.9) 0%, rgba(32, 42, 68, 0.7) 50%, rgba(32, 42, 68, 0.92) 100%); pointer-events: none"></div>
-<div style="max-width: 1200px; margin: 0 auto; padding: 0 clamp(20px, 4vw, 48px); box-sizing: border-box; display: flex; flex-wrap: wrap; align-items: flex-end; justify-content: space-between; gap: 48px">
-<div style="flex: 1 1 520px; min-width: 0; display: flex; flex-direction: column; gap: 20px">
-<p style="margin: 0; font-size: 13px; line-height: 16px; font-weight: 700; letter-spacing: 0.2em; text-transform: uppercase; color: #ffffff; align-self: flex-start; padding: 6px 10px 6px calc(10px + 0.2em); background: #af272f">Let's get to work</p>
-<h2 class="fw-rule" style="margin: 0; font-family: Saira, Impact, 'Arial Narrow', sans-serif; font-size: clamp(36px, 4.4vw, 60px); line-height: 1; font-weight: 800; text-transform: uppercase; color: #ffffff; text-wrap: balance">Ready to break ground?</h2>
-<p style="margin: 0; max-width: 560px; font-size: 18px; line-height: 1.6; color: #d9d9d6; text-align: justify">Tell us about your site, from raw land to final walkthrough. We'll walk you through scope, schedule and budget, modular or traditional.</p>
+<div style="max-width: 1200px; margin: 0 auto; padding: 0 clamp(20px, 4vw, 48px); box-sizing: border-box; display: flex; flex-direction: column; align-items: center; gap: 48px">
+<div style="max-width: 860px; min-width: 0; display: flex; flex-direction: column; align-items: center; text-align: center; gap: 18px">
+
+<h2 style="margin: 0; font-family: Saira, Impact, &quot;Arial Narrow&quot;, sans-serif; font-size: 40px; line-height: 1.05; font-weight: 800; text-transform: uppercase; color: #ffffff; text-wrap: balance; letter-spacing: 0px; font-style: normal">LET'S GET TO WORK</h2>
+<p style="margin: 0; max-width: 560px; font-size: 18px; line-height: 1.6; color: #d9d9d6; text-wrap: pretty">From raw land to walkthrough, modular or traditional, we'll map scope, schedule and budget.</p>
 </div>
-<div style="flex: 0 1 400px; min-width: 0; display: flex; flex-direction: column; gap: 12px">
-<div class="fwc-formstage"><div data-form-step="1"><form action="#contact" aria-label="Start a project, step 1 of 2" class="fwc-form" data-action="formNext" method="post" style="margin: 0; display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 14px 12px"><p style="grid-column: 1 / -1; margin: 0; font-size: 12px; line-height: 16px; font-weight: 700; letter-spacing: 0.2em; text-transform: uppercase; color: #bcbfc7">Step 1 of 2 · Your contact info</p><label for="fwc-first" style="display: flex; flex-direction: column; gap: 6px; font-size: 12px; line-height: 16px; font-weight: 700; letter-spacing: 0.14em; text-transform: uppercase; color: #ffffff">First name<input autocomplete="given-name" class="fwc-field" id="fwc-first" name="first_name" required="" type="text"/></label><label for="fwc-last" style="display: flex; flex-direction: column; gap: 6px; font-size: 12px; line-height: 16px; font-weight: 700; letter-spacing: 0.14em; text-transform: uppercase; color: #ffffff">Last name<input autocomplete="family-name" class="fwc-field" id="fwc-last" name="last_name" required="" type="text"/></label><label for="fwc-phone" style="display: flex; flex-direction: column; gap: 6px; font-size: 12px; line-height: 16px; font-weight: 700; letter-spacing: 0.14em; text-transform: uppercase; color: #ffffff">Phone<input autocomplete="tel" class="fwc-field" id="fwc-phone" name="phone" required="" type="tel"/></label><label for="fwc-email" style="display: flex; flex-direction: column; gap: 6px; font-size: 12px; line-height: 16px; font-weight: 700; letter-spacing: 0.14em; text-transform: uppercase; color: #ffffff">Email<input autocomplete="email" class="fwc-field" id="fwc-email" name="email" required="" type="email"/></label><button class="fwc-btn-red" data-action="formNext" style="grid-column: 1 / -1; display: flex; align-items: center; justify-content: space-between; gap: 12px; min-height: 56px; padding: 0 24px; border: 0; border-radius: 0; background: #af272f; color: #ffffff; font-family: Montserrat, Arial, Helvetica, sans-serif; font-size: 13px; font-weight: 700; letter-spacing: 0.16em; text-transform: uppercase; cursor: pointer" type="button">Next <svg aria-hidden="true" fill="none" height="16" viewbox="0 0 16 16" width="16"><path d="M2 8h11M9 4l4 4-4 4" stroke="currentColor" stroke-width="2"></path></svg></button></form></div><div data-form-step="2" hidden=""><form action="#contact" aria-label="Start a project, step 2 of 2" class="fwc-form" data-action="formSend" method="post" style="margin: 0; display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 14px 12px"><p style="grid-column: 1 / -1; margin: 0; font-size: 12px; line-height: 16px; font-weight: 700; letter-spacing: 0.2em; text-transform: uppercase; color: #bcbfc7">Step 2 of 2 · Your project</p><label for="fwc-zip" style="display: flex; flex-direction: column; gap: 6px; font-size: 12px; line-height: 16px; font-weight: 700; letter-spacing: 0.14em; text-transform: uppercase; color: #ffffff; grid-column: 1 / -1">Project location<input class="fwc-field" id="fwc-zip" name="location" placeholder="City, state or ZIP" type="text"/></label><label for="fwc-project" style="display: flex; flex-direction: column; gap: 6px; font-size: 12px; line-height: 16px; font-weight: 700; letter-spacing: 0.14em; text-transform: uppercase; color: #ffffff; grid-column: 1 / -1">Tell us about your project<textarea class="fwc-field" id="fwc-project" name="project" required="" rows="4"></textarea></label><button class="fwc-btn-red" data-action="formSend" style="grid-column: 1 / -1; display: flex; align-items: center; justify-content: space-between; gap: 12px; min-height: 56px; padding: 0 24px; border: 0; border-radius: 0; background: #af272f; color: #ffffff; font-family: Montserrat, Arial, Helvetica, sans-serif; font-size: 13px; font-weight: 700; letter-spacing: 0.16em; text-transform: uppercase; cursor: pointer" type="button">Send <svg aria-hidden="true" fill="none" height="16" viewbox="0 0 16 16" width="16"><path d="M2 8h11M9 4l4 4-4 4" stroke="currentColor" stroke-width="2"></path></svg></button><button data-action="formBack" style="grid-column: 1 / -1; justify-self: start; padding: 8px 0; border: 0; background: none; color: #ffffff; font-family: Montserrat, Arial, Helvetica, sans-serif; font-size: 12px; font-weight: 700; letter-spacing: 0.16em; text-transform: uppercase; cursor: pointer" type="button">← Back</button></form></div><div data-form-step="3" hidden=""><div aria-live="polite" role="status" style="box-sizing: border-box; padding: clamp(28px, 3vw, 40px); border: 1px solid #636a7c; display: flex; flex-direction: column; align-items: flex-start; gap: 16px"><svg aria-hidden="true" fill="none" height="40" stroke="#ffffff" stroke-linecap="square" stroke-width="2.4" style="padding: 8px; background: #af272f" viewbox="0 0 24 24" width="40"><path d="M4 12.5l5 5L20 6.5"></path></svg><p style="margin: 0; font-family: Saira, Impact, 'Arial Narrow', sans-serif; font-size: clamp(26px, 2.4vw, 34px); line-height: 1.05; font-weight: 800; text-transform: uppercase; color: #ffffff">Thanks, <span data-form-first="">there</span>!</p><p style="margin: 0; font-size: 16px; line-height: 1.6; color: #d9d9d6">We received your project details. Someone from our construction team will reach out soon to talk through next steps.</p></div></div></div>
+<div style="width: 100%; max-width: 640px; min-width: 0; display: flex; flex-direction: column; gap: 12px">
+<div style="transition: opacity 0.3s ease; opacity: {{ formOpacity }}"><sc-if value="{{ formStep1 }}" hint-placeholder-val="{{ true }}"><form class="fwc-form" action="#contact" method="post" aria-label="Start a project, step 1 of 2" onSubmit="{{ formNext }}" style="margin: 0; display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 14px 12px"><p style="grid-column: 1 / -1; margin: 0; font-size: 12px; line-height: 16px; font-weight: 700; letter-spacing: 0.2em; text-transform: uppercase; color: #bcbfc7">Step 1 of 2 · Your contact info</p><label for="fwc-first" style="display: flex; flex-direction: column; gap: 6px; font-size: 12px; line-height: 16px; font-weight: 700; letter-spacing: 0.14em; text-transform: uppercase; color: #ffffff">First name<input id="fwc-first" name="first_name" type="text" autocomplete="given-name" required="" class="fwc-field"></label><label for="fwc-last" style="display: flex; flex-direction: column; gap: 6px; font-size: 12px; line-height: 16px; font-weight: 700; letter-spacing: 0.14em; text-transform: uppercase; color: #ffffff">Last name<input id="fwc-last" name="last_name" type="text" autocomplete="family-name" required="" class="fwc-field"></label><label for="fwc-email" style="display: flex; flex-direction: column; gap: 6px; font-size: 12px; line-height: 16px; font-weight: 700; letter-spacing: 0.14em; text-transform: uppercase; color: #ffffff">Email<input id="fwc-email" name="email" type="email" autocomplete="email" required="" class="fwc-field"></label><label for="fwc-phone" style="display: flex; flex-direction: column; gap: 6px; font-size: 12px; line-height: 16px; font-weight: 700; letter-spacing: 0.14em; text-transform: uppercase; color: #ffffff">Phone<input id="fwc-phone" name="phone" type="tel" autocomplete="tel" required="" class="fwc-field"></label><button type="button" onClick="{{ formNext }}" class="fwc-btn-red" style="grid-column: 1 / -1; display: flex; align-items: center; justify-content: space-between; gap: 12px; min-height: 56px; padding: 0 24px; border: 0; border-radius: 0; background: #af272f; color: #ffffff; font-family: Montserrat, Arial, Helvetica, sans-serif; font-size: 13px; font-weight: 700; letter-spacing: 0.16em; text-transform: uppercase; cursor: pointer">Next <svg width="16" height="16" viewBox="0 0 16 16" fill="none" aria-hidden="true"><path d="M2 8h11M9 4l4 4-4 4" stroke="currentColor" stroke-width="2"></path></svg></button></form></sc-if><sc-if value="{{ formStep2 }}" hint-placeholder-val="{{ false }}"><form class="fwc-form" action="#contact" method="post" aria-label="Start a project, step 2 of 2" onSubmit="{{ formSend }}" style="margin: 0; display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 14px 12px"><p style="grid-column: 1 / -1; margin: 0; font-size: 12px; line-height: 16px; font-weight: 700; letter-spacing: 0.2em; text-transform: uppercase; color: #bcbfc7">Step 2 of 2 · Your project</p><label for="fwc-zip" style="display: flex; flex-direction: column; gap: 6px; font-size: 12px; line-height: 16px; font-weight: 700; letter-spacing: 0.14em; text-transform: uppercase; color: #ffffff">Project ZIP<input id="fwc-zip" name="project_zip" type="text" inputmode="numeric" autocomplete="postal-code" maxlength="10" required="" class="fwc-field"></label><label for="fwc-service" style="display: flex; flex-direction: column; gap: 6px; font-size: 12px; line-height: 16px; font-weight: 700; letter-spacing: 0.14em; text-transform: uppercase; color: #ffffff">Service needed<select id="fwc-service" name="service" required="" class="fwc-field"><option value="">Select one</option><option>Pre-Development</option><option>Pre-Construction</option><option>General Contracting</option><option>Construction Management</option><option>Not sure yet</option></select></label><label for="fwc-project" style="display: flex; flex-direction: column; gap: 6px; font-size: 12px; line-height: 16px; font-weight: 700; letter-spacing: 0.14em; text-transform: uppercase; color: #ffffff; grid-column: 1 / -1">Tell us about your project<textarea id="fwc-project" name="project" rows="4" required="" class="fwc-field"></textarea></label><div style="grid-column: 1 / -1; display: flex; gap: 12px; align-items: stretch"><button type="button" onClick="{{ formBack }}" style="flex: none; display: flex; align-items: center; min-height: 56px; padding: 0 24px; border: 1px solid rgba(255,255,255,0.6); border-radius: 0; background: none; color: #ffffff; font-family: Montserrat, Arial, Helvetica, sans-serif; font-size: 13px; font-weight: 700; letter-spacing: 0.16em; text-transform: uppercase; white-space: nowrap; cursor: pointer">← Back</button><button type="button" onClick="{{ formSend }}" class="fwc-btn-red" style="flex: 1; display: flex; align-items: center; justify-content: space-between; gap: 12px; min-height: 56px; padding: 0 24px; border: 0; border-radius: 0; background: #af272f; color: #ffffff; font-family: Montserrat, Arial, Helvetica, sans-serif; font-size: 13px; font-weight: 700; letter-spacing: 0.16em; text-transform: uppercase; cursor: pointer">Send <svg width="16" height="16" viewBox="0 0 16 16" fill="none" aria-hidden="true"><path d="M2 8h11M9 4l4 4-4 4" stroke="currentColor" stroke-width="2"></path></svg></button></div></form></sc-if><sc-if value="{{ formStep3 }}" hint-placeholder-val="{{ false }}"><div role="status" aria-live="polite" style="box-sizing: border-box; padding: clamp(28px, 3vw, 40px); border: 1px solid #636a7c; display: flex; flex-direction: column; align-items: flex-start; gap: 16px"><svg width="40" height="40" viewBox="0 0 24 24" fill="none" stroke="#ffffff" stroke-width="2.4" stroke-linecap="square" aria-hidden="true" style="padding: 8px; background: #af272f"><path d="M4 12.5l5 5L20 6.5"></path></svg><p style="margin: 0; font-family: Saira, Impact, 'Arial Narrow', sans-serif; font-size: clamp(26px, 2.4vw, 34px); line-height: 1.05; font-weight: 800; text-transform: uppercase; color: #ffffff">Thanks, {{ formFirst }}!</p><p style="margin: 0; font-size: 16px; line-height: 1.6; color: #d9d9d6">We received your project details. Someone from our construction team will reach out soon to talk through next steps.</p></div></sc-if></div>
+
+
 </div>
 </div>
 </section>
@@ -112,7 +123,7 @@
 <footer class="fwc-onpanel" style="background: #161d30">
 <div style="max-width: 1200px; margin: 0 auto; padding: 44px clamp(20px, 4vw, 48px); box-sizing: border-box; display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 24px 48px">
 <div style="display: flex; flex-wrap: wrap; align-items: center; gap: 20px 28px; min-width: 0">
-<img alt="Fading West Construction" src="images/fwc-logo-white.png" style="height: 52px; width: auto; display: block"/>
+<img src="assets/f367249da3cc8cdd2b1f529b7032669c.png" alt="Fading West Construction" style="height: 52px; width: auto; display: block">
 <div style="display: flex; flex-direction: column; gap: 4px; max-width: 440px">
 <a class="fwc-panel-link" href="tel:" style="display: inline-flex; align-items: center; align-self: flex-start; gap: 8px; min-height: 32px; font-size: 13px; font-weight: 700; letter-spacing: 0.16em">[FWC phone]</a>
 <a class="fwc-panel-link" href="mailto:" style="display: inline-flex; align-items: center; align-self: flex-start; gap: 8px; min-height: 32px; font-size: 13px; font-weight: 700; letter-spacing: 0.16em">[FWC email]</a>
@@ -122,13 +133,14 @@
 <div style="display: flex; flex-direction: column; align-items: flex-start; gap: 4px">
 <nav aria-label="Footer" style="display: flex; flex-wrap: wrap; gap: 0 24px">
 <a class="fwc-panel-link" href="index.html" style="display: inline-flex; align-items: center; min-height: 44px; font-size: 13px; font-weight: 700; letter-spacing: 0.16em; text-transform: uppercase">Home</a>
+<a class="fwc-panel-link" href="services.html" style="display: inline-flex; align-items: center; min-height: 44px; font-size: 13px; font-weight: 700; letter-spacing: 0.16em; text-transform: uppercase">Services</a>
 <a class="fwc-panel-link" href="team.html" style="display: inline-flex; align-items: center; min-height: 44px; font-size: 13px; font-weight: 700; letter-spacing: 0.16em; text-transform: uppercase">Team</a>
 <a class="fwc-panel-link" href="portfolio.html" style="display: inline-flex; align-items: center; min-height: 44px; font-size: 13px; font-weight: 700; letter-spacing: 0.16em; text-transform: uppercase">Portfolio</a>
 </nav>
 <div aria-label="Follow FWC" style="margin-top: 8px; display: flex; align-items: center; gap: 10px">
-<a aria-label="Fading West Construction on Instagram [add link]" class="fwc-panel-link fwc-social" href="#contact" style="display: inline-flex; align-items: center; justify-content: center; width: 44px; height: 44px; border: 1px solid #636a7c; box-sizing: border-box" title="Instagram"><svg aria-hidden="true" fill="none" height="20" stroke="currentColor" stroke-width="2" viewbox="0 0 24 24" width="20"><rect height="18" rx="5" width="18" x="3" y="3"></rect><circle cx="12" cy="12" r="4"></circle><circle cx="17.5" cy="6.5" fill="currentColor" r="1.2" stroke="none"></circle></svg></a>
-<a aria-label="Fading West Construction on Facebook [add link]" class="fwc-panel-link fwc-social" href="#contact" style="display: inline-flex; align-items: center; justify-content: center; width: 44px; height: 44px; border: 1px solid #636a7c; box-sizing: border-box" title="Facebook"><svg aria-hidden="true" fill="currentColor" height="20" viewbox="0 0 24 24" width="20"><path d="M13.5 21v-7.5h2.6l.4-3h-3V8.6c0-.9.3-1.5 1.5-1.5h1.6V4.4c-.3 0-1.2-.1-2.3-.1-2.3 0-3.8 1.4-3.8 3.9v2.3H7.9v3h2.6V21h3z"></path></svg></a>
-<a aria-label="Fading West Construction on LinkedIn [add link]" class="fwc-panel-link fwc-social" href="#contact" style="display: inline-flex; align-items: center; justify-content: center; width: 44px; height: 44px; border: 1px solid #636a7c; box-sizing: border-box" title="LinkedIn"><svg aria-hidden="true" fill="currentColor" height="20" viewbox="0 0 24 24" width="20"><path d="M4.5 9h3v11h-3zM6 3.8a1.75 1.75 0 1 1 0 3.5 1.75 1.75 0 0 1 0-3.5zM10 9h2.9v1.5h.04c.4-.76 1.4-1.7 2.9-1.7 3.1 0 3.7 2 3.7 4.7V20h-3v-5.6c0-1.3 0-3-1.8-3s-2.1 1.4-2.1 2.9V20H10z"></path></svg></a>
+<a class="fwc-panel-link fwc-social" href="#contact" aria-label="Fading West Construction on Instagram [add link]" title="Instagram" style="display: inline-flex; align-items: center; justify-content: center; width: 44px; height: 44px; border: 1px solid #636a7c; box-sizing: border-box"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="5"></rect><circle cx="12" cy="12" r="4"></circle><circle cx="17.5" cy="6.5" r="1.2" fill="currentColor" stroke="none"></circle></svg></a>
+<a class="fwc-panel-link fwc-social" href="#contact" aria-label="Fading West Construction on Facebook [add link]" title="Facebook" style="display: inline-flex; align-items: center; justify-content: center; width: 44px; height: 44px; border: 1px solid #636a7c; box-sizing: border-box"><svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M13.5 21v-7.5h2.6l.4-3h-3V8.6c0-.9.3-1.5 1.5-1.5h1.6V4.4c-.3 0-1.2-.1-2.3-.1-2.3 0-3.8 1.4-3.8 3.9v2.3H7.9v3h2.6V21h3z"></path></svg></a>
+<a class="fwc-panel-link fwc-social" href="#contact" aria-label="Fading West Construction on LinkedIn [add link]" title="LinkedIn" style="display: inline-flex; align-items: center; justify-content: center; width: 44px; height: 44px; border: 1px solid #636a7c; box-sizing: border-box"><svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M4.5 9h3v11h-3zM6 3.8a1.75 1.75 0 1 1 0 3.5 1.75 1.75 0 0 1 0-3.5zM10 9h2.9v1.5h.04c.4-.76 1.4-1.7 2.9-1.7 3.1 0 3.7 2 3.7 4.7V20h-3v-5.6c0-1.3 0-3-1.8-3s-2.1 1.4-2.1 2.9V20H10z"></path></svg></a>
 </div>
 </div>
 </div>
@@ -137,14 +149,108 @@
 </div>
 </footer>
 
-<div class="fwc-lightbox" role="dialog" aria-modal="true" aria-label="Photo viewer" hidden style="position: fixed; left: 0; top: 0; right: 0; bottom: 0; z-index: 60; box-sizing: border-box; padding: 80px clamp(16px, 6.67vw, 96px) 64px; background: rgba(10, 13, 20, 0.94); display: flex; align-items: center; justify-content: center">
-<img data-lb-img="" src="" alt="" style="max-width: 100%; max-height: 100%; object-fit: contain; display: block; cursor: pointer">
-<button type="button" class="fw-lbctl" data-lb-close="" aria-label="Close photo viewer" style="position: absolute; top: 16px; right: 16px; width: 48px; height: 48px; padding: 0; border: 0; border-radius: 0; background: #af272f; color: #ffffff; display: flex; align-items: center; justify-content: center; cursor: pointer"><svg width="18" height="18" viewBox="0 0 18 18" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M2 2l14 14M16 2L2 16"></path></svg></button>
-<button type="button" class="fw-lbctl" data-lb-prev="" aria-label="Previous photo" style="position: absolute; left: clamp(8px, 1.67vw, 24px); top: 50%; margin-top: -24px; width: 48px; height: 48px; padding: 0; border: 0; border-radius: 0; background: #af272f; color: #ffffff; display: flex; align-items: center; justify-content: center; cursor: pointer"><svg width="12" height="22" viewBox="0 0 12 22" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M11 1L1 11l10 10"></path></svg></button>
-<button type="button" class="fw-lbctl" data-lb-next="" aria-label="Next photo" style="position: absolute; right: clamp(8px, 1.67vw, 24px); top: 50%; margin-top: -24px; width: 48px; height: 48px; padding: 0; border: 0; border-radius: 0; background: #af272f; color: #ffffff; display: flex; align-items: center; justify-content: center; cursor: pointer"><svg width="12" height="22" viewBox="0 0 12 22" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M1 1l10 10L1 21"></path></svg></button>
-<p data-lb-count="" aria-live="polite" style="position: absolute; left: 0; right: 0; bottom: 20px; margin: 0; text-align: center; font-size: 13px; line-height: 16px; font-weight: 700; letter-spacing: 0.2em; color: #ffffff"></p>
+<sc-if value="{{ lbShown }}" hint-placeholder-val="{{ false }}">
+<div role="dialog" aria-modal="true" aria-label="Photo viewer" onClick="{{ lbBackdrop }}" style="position: fixed; left: 0; top: 0; right: 0; bottom: 0; z-index: 60; box-sizing: border-box; padding: 80px clamp(16px, 6.67vw, 96px) 64px; background: rgba(10, 13, 20, 0.94); display: flex; align-items: center; justify-content: center">
+<img src="{{ lbSrc }}" alt="{{ lbAlt }}" onClick="{{ lbNext }}" style="max-width: 100%; max-height: 100%; object-fit: contain; display: block; cursor: pointer">
+<button type="button" class="fw-lbctl" onClick="{{ lbClose }}" aria-label="Close photo viewer" style="position: absolute; top: 16px; right: 16px; width: 48px; height: 48px; padding: 0; border: 0; border-radius: 0; background: #af272f; color: #ffffff; display: flex; align-items: center; justify-content: center; cursor: pointer"><svg width="18" height="18" viewBox="0 0 18 18" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M2 2l14 14M16 2L2 16"></path></svg></button>
+<sc-if value="{{ lbMulti }}" hint-placeholder-val="{{ true }}">
+<button type="button" class="fw-lbctl" onClick="{{ lbPrev }}" aria-label="Previous photo" style="position: absolute; left: clamp(8px, 1.67vw, 24px); top: 50%; margin-top: -24px; width: 48px; height: 48px; padding: 0; border: 0; border-radius: 0; background: #af272f; color: #ffffff; display: flex; align-items: center; justify-content: center; cursor: pointer"><svg width="12" height="22" viewBox="0 0 12 22" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M11 1L1 11l10 10"></path></svg></button>
+<button type="button" class="fw-lbctl" onClick="{{ lbNext }}" aria-label="Next photo" style="position: absolute; right: clamp(8px, 1.67vw, 24px); top: 50%; margin-top: -24px; width: 48px; height: 48px; padding: 0; border: 0; border-radius: 0; background: #af272f; color: #ffffff; display: flex; align-items: center; justify-content: center; cursor: pointer"><svg width="12" height="22" viewBox="0 0 12 22" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M1 1l10 10L1 21"></path></svg></button>
+</sc-if>
+<p aria-live="polite" style="position: absolute; left: 0; right: 0; bottom: 20px; margin: 0; text-align: center; font-size: 13px; line-height: 16px; font-weight: 700; letter-spacing: 0.2em; color: #ffffff">{{ lbCount }}</p>
 </div>
+</sc-if>
 </div>
-<script src="js/site.js" defer></script>
+</template>
+<script src="js/dc-lite.js"></script>
+<script>
+class Component extends DCLogic {
+  constructor(props) {
+    super(props);
+    this.formData = {};
+    this.contactBg = null;
+    this.setContactBg = (el) => { this.contactBg = el; this.parallax && this.parallax(); };
+    this.parallax = () => { const img = this.contactBg; if (!img || !img.parentElement) return; const r = img.parentElement.getBoundingClientRect(); const vh = window.innerHeight || 800; const p = (r.top + r.height / 2 - vh / 2) / (vh + r.height); img.style.transform = 'translate3d(0,' + (p * r.height * 0.5).toFixed(1) + 'px,0)'; };
+    this.onParallax = () => { if (this.pxRaf) return; this.pxRaf = requestAnimationFrame(() => { this.pxRaf = 0; this.parallax(); }); };
+    this.formGo = (step) => { clearTimeout(this.formT); this.setState({ formFade: true }); this.formT = setTimeout(() => this.setState({ formStep: step, formFade: false }), 300); };
+    this.formGrab = (el) => { const form = el && (el.form || (el.closest && el.closest('form')) || el); try { new FormData(form).forEach((v, k) => { this.formData[k] = v; }); } catch (err) {} };
+    this.state = { lb: -1 };
+  }
+  photos() {
+    return [{"src": "assets/8a6e9b00238c3f74ddbdf9c084762bf8.jpg", "alt": "Aerial view of The Midland Apartments and the childcare center in Buena Vista, with the mountains behind"}, {"src": "assets/9d898bf40a5217d8f2c307b09680eca8.jpg", "alt": "The Midland's three-story apartment buildings in gray and white during construction"}, {"src": "assets/1474c188a60eaae8f68a661ea3c850f8.jpg", "alt": "The childcare center wrapped and framed during construction, with The Midland apartments behind"}, {"src": "assets/06ccdb0d319dd08d1cd0f9f2d5d7db01.jpg", "alt": "Concrete foundations formed at The Midland in Buena Vista"}, {"src": "assets/c05c3c4df49681b65a57400c5d84b2ef.jpg", "alt": "A concrete pump places foundations at The Midland with the mountains behind"}, {"src": "assets/f7ddfe4417ee443b285d097f3c6a4dd4.jpg", "alt": "A module lifted over The Midland site in Buena Vista"}, {"src": "assets/1a6db0c06d5527ea6421e9c2c5136872.jpg", "alt": "A crane sets a module on The Midland apartments as delivery trucks wait below"}, {"src": "assets/dc9df71bf52609585a85f58a66629c6d.jpg", "alt": "Crew members guide a module into place on The Midland with the Collegiate Peaks behind"}, {"src": "assets/596cea1460a9d4439a4d74c5520d309b.jpg", "alt": "The crane operator at work during The Midland module set"}, {"src": "assets/e73778bbb7cff0fee60bab24599d405d.jpg", "alt": "The Midland apartment buildings rising with a crane on site"}, {"src": "assets/3644d04048158b5586b69d167c6c764d.jpg", "alt": "The Midland three-story apartments with exterior siding underway"}, {"src": "assets/7cb0b1d9092cb781e5abaed86475a1fa.jpg", "alt": "Childcare center framing next to The Midland apartments under scaffolding"}, {"src": "assets/506ace27410424442d96277448597e46.jpg", "alt": "A framer at work on The Midland childcare center"}, {"src": "assets/a369c395f489051dd45ba3f91edf94bc.jpg", "alt": "The Midland childcare center dried in with roof trusses and sheathing"}, {"src": "assets/6070efb4caae78f407a2e03eeeb213a6.jpg", "alt": "The Midland site with apartments under construction and the childcare center taking shape"}];
+  }
+  lbVals() {
+    const L = this.photos();
+    const i = (this.state && typeof this.state.lb === 'number') ? this.state.lb : -1;
+    const on = i >= 0 && i < L.length;
+    const v = {
+      lbShown: on, lbMulti: L.length > 1,
+      lbSrc: on ? L[i].src : '', lbAlt: on ? L[i].alt : '',
+      lbCount: on ? (i + 1) + ' / ' + L.length : '',
+      lbClose: () => this.setState({ lb: -1 }),
+      lbPrev: (e) => { if (e && e.stopPropagation) e.stopPropagation(); this.setState({ lb: (i - 1 + L.length) % L.length }); },
+      lbNext: (e) => { if (e && e.stopPropagation) e.stopPropagation(); this.setState({ lb: (i + 1) % L.length }); },
+      lbBackdrop: (e) => { if (e.target === e.currentTarget) this.setState({ lb: -1 }); }
+    };
+    L.forEach((_, k) => { v['lb' + k] = () => this.setState({ lb: k }); });
+    return v;
+  }
+  _baseVals() {
+    return { ...this.lbVals() };
+  }
+  _baseDidMount() {
+    this.onKey = (e) => {
+      const n = this.photos().length;
+      const i = (this.state && typeof this.state.lb === 'number') ? this.state.lb : -1;
+      if (i < 0) return;
+      if (e.key === 'Escape') this.setState({ lb: -1 });
+      else if (e.key === 'ArrowRight') this.setState({ lb: (i + 1) % n });
+      else if (e.key === 'ArrowLeft') this.setState({ lb: (i - 1 + n) % n });
+    };
+    window.addEventListener('keydown', this.onKey);
+  }
+  _baseWillUnmount() {
+    window.removeEventListener('keydown', this.onKey);
+  }
+
+  contactVals() {
+    return { contactBgRef: this.setContactBg, formStep1: (this.state.formStep || 1) === 1, formStep2: this.state.formStep === 2, formStep3: this.state.formStep === 3, formFirst: (this.formData && this.formData.first_name) || 'there', formNext: (e) => { if (e && e.preventDefault) e.preventDefault(); if (e && e.currentTarget) this.formGrab(e.currentTarget); this.formGo(2); }, formSend: (e) => { if (e && e.preventDefault) e.preventDefault(); if (e && e.currentTarget) this.formGrab(e.currentTarget); this.formGo(3); }, formBack: () => this.formGo(1), formOpacity: this.state.formFade ? '0' : '1' };
+  }
+  galleryVals() {
+    const L = this.photos(), n = L.length, t = n + 1, i = Math.min(this.state.gI || 0, n), vid = i === 0;
+    const POSTER = 'assets/f06719559a8a5d65bcb4c45eca15331a.jpg';
+    const p = vid ? { src: POSTER, alt: 'Drone footage of The Midland Apartments and childcare center' } : (L[i - 1] || {});
+    const pi = typeof this.state.gP === 'number' ? this.state.gP : i;
+    const pv = pi === 0 ? { src: POSTER } : (L[pi - 1] || p);
+    const caps = ["Completed", "Completed", "Completed", "In progress", "In progress", "In progress", "In progress", "In progress", "In progress", "In progress", "In progress", "In progress", "In progress", "In progress", "In progress"];
+    const v = { gSrc: p.src, gPrev: pv.src, gAlt: p.alt || '', gImg: !vid, gVid: vid, gAnim: (this.state.gFlip ? 'fwcGxA' : 'fwcGxB'), gCap: vid ? 'Project video' : (caps[i - 1] || ''), gCount: (i + 1) + ' / ' + t,
+      gOpen: () => this.setState({ lb: i - 1 }), gRailRef: (el) => { this.gRail = el; },
+      gOnV: String(vid), gGoV: () => this.gGo(0) };
+    L.forEach((_, k) => { v['gOn' + k] = String(k + 1 === i); v['gGo' + k] = () => this.gGo(k + 1); });
+    return v;
+  }
+  gGo(k) {
+    const cur = this.state.gI || 0; if (k === cur) return;
+    this.setState({ gP: cur, gI: k, gFlip: !this.state.gFlip });
+    const rail = this.gRail; if (!rail) return;
+    const b = rail.children[k]; if (!b) return;
+    rail.scrollTo({ left: b.offsetLeft - rail.clientWidth / 2 + b.offsetWidth / 2, behavior: 'smooth' });
+  }
+  gPreload() { this.photos().forEach((p) => { const im = new Image(); im.src = p.src; }); }
+  renderVals() {
+    return Object.assign({}, this._baseVals(), this.contactVals(), this.galleryVals());
+  }
+  componentDidMount() {
+    if (this._baseDidMount) this._baseDidMount();
+    this.gPreload();
+    window.addEventListener('scroll', this.onParallax, { passive: true }); window.addEventListener('resize', this.onParallax); this.onParallax();
+  }
+  componentWillUnmount() {
+    if (this._baseWillUnmount) this._baseWillUnmount();
+    window.removeEventListener('scroll', this.onParallax); window.removeEventListener('resize', this.onParallax); clearTimeout(this.formT);
+  }
+}
+DCLite.mount(Component, document.getElementById('page'), document.getElementById('app'));
+</script>
 </body>
 </html>

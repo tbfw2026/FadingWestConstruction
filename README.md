@@ -1,31 +1,34 @@
 # Fading West Construction website
 
-Static site for Fading West Construction (FWC): Home, Team, Portfolio and four project pages. The business-card QR code points to the Home page.
+Static site for Fading West Construction (FWC): Home, Services, Team, Portfolio and five project pages. The business-card QR code points to the Home page.
 
-Plain HTML, CSS and a small JavaScript file. There is no build step and nothing to install.
+Exported from the FWC design canvas. Plain HTML, CSS and JavaScript, with no build step and nothing to install.
 
 ## Pages
 
 | File | Page |
 |---|---|
 | `index.html` | Home |
+| `services.html` | Services |
 | `team.html` | Team |
-| `portfolio.html` | Portfolio, with filter buttons |
+| `portfolio.html` | Portfolio, with filter buttons and the project map |
 | `the-farm.html` | The Farm, Buena Vista |
 | `the-midland.html` | The Midland Apartments, Buena Vista |
 | `quartz-at-poncha-meadows.html` | Quartz at Poncha Meadows, Poncha Springs |
 | `sawtooth.html` | Sawtooth, Gunnison |
+| `anvil-townhomes.html` | Anvil Townhomes, Silverton |
 
 ## Folders
 
-- `css/fwc.css`: all shared styles. Page-specific layout sits inline on each element.
-- `js/site.js`: contact form steps, the Home "Who we build for" slideshow, parallax on every full-width photo, the project photo lightbox and the Portfolio filters.
-- `images/`: every photo and logo, already sized for the web.
+- `css/tokens.css`: Fading West colors, type and spacing.
+- `css/fwc.css`: all shared site styles.
+- `js/dc-lite.js`: a small runtime that renders each page's template and runs its interactions (tabs, hover panels, galleries, filters, the contact form steps, scroll reveals). Each page's own logic sits in a `<script>` at the bottom of that page, and its markup sits in `<template id="page">`.
+- `assets/`: every photo, illustration, logo and video. Files are named by ID; the pages reference them directly.
 - The Portfolio map is the live Google My Maps embed, so edits to that map show on the site automatically.
 
 ## Run it locally
 
-Open `index.html` in a browser. To test it the way it will run online, serve the folder:
+Serve the folder (opening the files straight from disk can block some features):
 
 ```
 python3 -m http.server 8000
@@ -35,19 +38,17 @@ Then visit http://localhost:8000.
 
 ## Publish with GitHub Pages
 
-1. Push this folder to the root of a GitHub repository.
-2. In the repository, go to **Settings › Pages**.
-3. Set the source to **Deploy from a branch**, choose `main` and `/ (root)`, and save.
-4. To use a custom domain such as `fwc.fadingwest.com`, enter it on the same page and add the DNS record GitHub shows you.
+1. In the repository, go to **Settings › Pages**.
+2. Set the source to **Deploy from a branch**, choose `main` and `/ (root)`, and save.
+3. To use a custom domain such as `fwc.fadingwest.com`, enter it on the same page and add the DNS record GitHub shows you.
 
 ## Before launch
 
-- **Contact form.** The form walks through its two steps and shows a thank-you, but it doesn't send anything yet. Create a form endpoint (Formspree, Basin or similar), then paste its URL into `FORM_ENDPOINT` at the top of `js/site.js`. The form sends `first_name`, `last_name`, `phone`, `email`, `location` and `project`.
+- **Contact form.** The form walks through both steps and shows a thank-you, but it doesn't send anything yet. Connect a form service (Formspree, Basin or similar) in the `formSend` function in each page's script. Step 1 collects name, phone, email and project ZIP; step 2 collects `service` and `project`.
 - **Placeholders to fill in** (search the HTML for `[`):
-  - `[FWC phone]` and `[FWC email]` in the footer of every page, plus the `tel:` and `mailto:` links next to them.
-  - Social links in the footer, which point to `#contact` for now.
-  - Team page: headshots, bios, years, credentials, the Director of Construction's name, and titles for Max Munyan and Matt.
-  - Home "Who we build for" copy, which is still placeholder text.
-  - Project facts marked `[confirm …]` on The Midland, Quartz and Sawtooth pages.
-  - Portfolio placeholder cards: Fading West Building Systems, Single-family homes, Garages & ADUs.
+  - `[FWC phone]` and `[FWC email]` in the footer, plus the `tel:` and `mailto:` links next to them.
+  - Social links marked `[add link]` in every footer.
+  - Team page: remaining last names, titles, licenses and certifications, project names.
+  - The Midland: `[confirm current status]`.
+  - Portfolio placeholder cards (`[Location]`, `[Stat label]`).
 - **Fonts.** Saira and Montserrat load from Google Fonts.

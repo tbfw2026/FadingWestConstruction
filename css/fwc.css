@@ -918,6 +918,11 @@
 .fwc .fwc-ph-media{position:absolute;inset:0;z-index:0}
 .fwc .fwc-ph-panel{position:relative;z-index:1;background:rgba(22,29,48,.75)}
 .fwc .fwc-ph-img{position:absolute;left:0;width:100%;object-fit:cover;display:block;will-change:transform}
+/* project hero: photo runs full bleed up behind the nav */
+.fwc .fwc-ph{position:static;background:transparent}
+.fwc #top:has(> .fwc-ph){background:#161d30}
+.fwc #top:has(> .fwc-ph) > .fwc-header{z-index:2}
+.fwc .fwc-ph-media::after{content:'';position:absolute;inset:0;pointer-events:none;background:linear-gradient(180deg,rgba(22,29,48,.55) 0,rgba(22,29,48,.3) 104px,rgba(22,29,48,0) 220px)}
 @media (max-width:860px){
   .fwc .fwc-ph{grid-template-columns:1fr;min-height:0}
   .fwc .fwc-ph-media{height:auto;min-height:0}

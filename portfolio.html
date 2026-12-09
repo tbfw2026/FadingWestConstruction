@@ -181,7 +181,7 @@ class Component extends DCLogic {
     Object.keys(cats).forEach((k) => { show[k] = (filter === 'all' || cats[k].indexOf(filter) !== -1) && (loc === 'all' || locs[k] === loc); });
     const noResults = !Object.keys(show).some((k) => show[k]);
     const base = 'min-height: 44px; padding: 0 20px; border: 1px solid #202a44; font-family: Montserrat, Arial, Helvetica, sans-serif; font-size: 13px; font-weight: 700; letter-spacing: 0.08em; cursor: pointer; ';
-    const typeIcons = { aff: 'assets/146344270d75a93f76bf697a1f183437.svg', sf: 'assets/0567b9becbd248ebecc4effa7e8fdacd.svg', mf: 'assets/15c973b6723e6d7a44e1ab9e44ea9ca2.svg', com: 'assets/500542e5ee2bf0fd4c65115cd3833480.svg' };
+    const typeIcons = { aff: 'assets/4296397b0d5b830ab08c04696a0764cb.svg', sf: 'assets/30b11f61bcd6286b94612a02bbaf7283.svg', mf: 'assets/820020b4098a14003074c6ec261b117b.svg', com: 'assets/5c3addd4d986872e3dd7aab640a78705.svg' };
     const chips = [
       ['all', 'All Projects'], ['aff', 'Affordable & Workforce'], ['sf', 'Single-Family'], ['mf', 'Multifamily'], ['com', 'Commercial & Traditional']
     ].map(([id, label]) => ({

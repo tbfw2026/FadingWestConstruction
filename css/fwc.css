@@ -604,9 +604,9 @@
 .fwc .fwc-dd-opt[aria-selected="true"]{font-weight:700}
 .fwc .fwc-dd-radio{flex:none;width:18px;height:18px;box-sizing:border-box;border:2px solid #202a44;border-radius:50%;display:grid;place-items:center}
 .fwc .fwc-dd-opt[aria-selected="true"] .fwc-dd-radio::after{content:"";width:8px;height:8px;border-radius:50%;background:#202a44}
-.fwc .fwc-dd-ico{flex:none;width:40px;height:24px;display:flex;align-items:center;justify-content:center}
+.fwc .fwc-dd-ico{flex:none;width:18px;height:18px;display:flex;align-items:center;justify-content:center}
 .fwc .fwc-dd-ico img{max-width:100%;max-height:100%;display:block}
-.fwc .fwc-dd-btn .fwc-dd-ico{width:34px;height:20px}
+.fwc .fwc-dd-btn .fwc-dd-ico{width:18px;height:18px}
 .fwc .fwc-dd-opt[aria-selected="true"]{box-shadow:inset 3px 0 0 #af272f}
 @media (prefers-reduced-motion: reduce){ .fwc .fwc-dd-menu{animation:none} }
 /* Home: Where we build map */

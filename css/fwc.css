@@ -937,6 +937,7 @@
 .fwc .fwc-pc-head{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:20px 32px;margin-top:clamp(24px,3.3vw,48px)}
 .fwc .fwc-pc-h2{margin:0;font:800 clamp(32px,3.4vw,46px)/1.05 'Saira',Impact,'Arial Narrow',sans-serif;text-transform:uppercase;color:#202a44;text-wrap:balance}
 .fwc .fwc-pc-filters{display:flex;flex-wrap:wrap;gap:12px}
+.fwc .fwc-pc-head{position:relative;z-index:20}
 .fwc .fwc-pc-head > sc-if,.fwc .fwc-pc-head > p{flex-basis:100%}
 @media (min-width:900px){.fwc .fwc-pc-head{flex-wrap:wrap}.fwc .fwc-pc-h2{flex:1 1 0;min-width:0}.fwc .fwc-pc-filters{flex:0 0 auto;flex-wrap:nowrap}}
 .fwc .fwc-pc-grid{margin:0;padding:0;list-style:none;display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:clamp(48px,5vw,72px) clamp(20px,2.2vw,32px)}

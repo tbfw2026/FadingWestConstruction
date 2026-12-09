@@ -24,7 +24,7 @@ Exported from the FWC design canvas. Plain HTML, CSS and JavaScript, with no bui
 - `css/fwc.css`: all shared site styles.
 - `js/dc-lite.js`: a small runtime that renders each page's template and runs its interactions (tabs, hover panels, galleries, filters, the contact form steps, scroll reveals). Each page's own logic sits in a `<script>` at the bottom of that page, and its markup sits in `<template id="page">`.
 - `assets/`: every photo, illustration, logo and video. Files are named by ID; the pages reference them directly.
-- The Portfolio map is the live Google My Maps embed, so edits to that map show on the site automatically.
+- The Home and Portfolio maps are the live Google My Maps embed, so edits to that map show on the site automatically.
 
 ## Run it locally
 

@@ -670,6 +670,9 @@
 .fwc .fwc-shw--proj .fwc-shw-boxes{margin-top:0}
 .fwc .fwc-shw--proj .fwc-shw-boxes > div{border:0;display:flex;align-items:baseline;gap:10px;white-space:nowrap}
 .fwc .fwc-shw--proj .fwc-shw-boxes dd{margin:0}
+.fwc .fwc-shw--proj .fwc-shw-boxes > div{padding:9px 16px}
+.fwc .fwc-shw--proj .fwc-shw-boxes dt{font-size:11px;letter-spacing:.12em}
+.fwc .fwc-shw--proj .fwc-shw-boxes dd{font-size:13px}
 .fwc .fwc-shw--proj .fwc-shw-boxes > div + div{padding-left:0}
 .fwc .fwc-shw--proj .fwc-shw-boxes > div + div{border-left:0}
 .fwc .fwc-shw--proj .fwc-shw-track{margin-top:auto}

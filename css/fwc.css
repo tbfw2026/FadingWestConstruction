@@ -677,7 +677,7 @@
   .fwc #services{justify-content:flex-start}
   .fwc #services > .fwc-svcband{flex:1}
   .fwc #services > *,.fwc #who > *,.fwc #team > *,.fwc #where > *,.fwc #contact > *{width:100%;box-sizing:border-box}
-  .fwc .fwc-shw--proj .fwc-shw-inner{min-height:856px}
+  .fwc .fwc-shw--proj .fwc-shw-inner{min-height:clamp(600px,100svh,856px)}
 }
 /* Home: Who we build for, building line-up with hover focus */
 .fwc #who.fwc-wb{background:linear-gradient(180deg,rgba(32,42,68,.78) 0%,rgba(32,42,68,.86) 45%,rgba(32,42,68,.96) 78%,#202a44 100%),url('../assets/21513caa123c2ea569f4f4dfb77f3707.jpg') center 30% / cover no-repeat,#202a44;color:#ffffff;padding:104px 0}

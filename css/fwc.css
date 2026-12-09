@@ -620,7 +620,7 @@
 .fwc .fwc-map-gmap:focus-visible{outline:3px solid #af272f;outline-offset:3px}
 .fwc .fwc-map-live iframe{position:absolute;inset:0;width:100%;height:100%;border:0;display:block}
 .fwc .fwc-map-live:hover img{transform:none}
-.fwc .fwc-map-live .fwc-map-open{z-index:1;text-decoration:none}
+.fwc .fwc-map-live .fwc-map-open{display:none}
 .fwc .fwc-map-live .fwc-map-open:hover,.fwc .fwc-map-live .fwc-map-open:focus-visible{background:#af272f}
 .fwc .fwc-map-inner{max-width:1200px;margin:0 auto;padding:0 clamp(20px,4vw,48px);box-sizing:border-box;display:grid;grid-template-columns:minmax(0,1fr);gap:48px;align-items:center}
 @media (min-width: 1024px){ .fwc .fwc-map-inner{grid-template-columns:minmax(0,5fr) minmax(0,7fr);gap:56px;align-items:stretch} .fwc .fwc-map-art{display:flex} .fwc .fwc-map-gmap{flex:1;aspect-ratio:auto;min-height:420px} }

@@ -291,7 +291,7 @@ body{margin:0}
 </div>
 
 <section id="contact" class="fwc-section fwc-onpanel" style="position: relative; overflow: hidden; isolation: isolate; background-color: #202a44; padding-top: 72px; padding-bottom: 72px">
-<img src="assets/b3ae7f1df1a82abe164884afe36993a9.jpg" alt="" aria-hidden="true" style="position: absolute; left: 0; top: 0; width: 100%; height: 100%; object-fit: cover; object-position: center 35%; z-index: -2; pointer-events: none">
+<img ref="{{ ctaBgRef }}" src="assets/b3ae7f1df1a82abe164884afe36993a9.jpg" alt="" aria-hidden="true" style="position: absolute; left: 0; top: -20%; width: 100%; height: 140%; object-fit: cover; object-position: center 35%; z-index: -2; pointer-events: none; will-change: transform">
 <div aria-hidden="true" style="position: absolute; inset: 0; z-index: -1; background: linear-gradient(180deg, rgba(32, 42, 68, 0.9) 0%, rgba(32, 42, 68, 0.7) 50%, rgba(32, 42, 68, 0.92) 100%); pointer-events: none"></div>
 <div style="max-width: 1200px; margin: 0 auto; padding: 0 clamp(20px, 4vw, 48px); box-sizing: border-box; display: flex; flex-direction: column; align-items: center; gap: 48px">
 <div style="max-width: 860px; min-width: 0; display: flex; flex-direction: column; align-items: center; text-align: center; gap: 18px">
@@ -346,6 +346,7 @@ class Component extends DCLogic {
     this.setContactBg = (el) => { this.contactBg = el; this.parallax && this.parallax(); };
     this.parallax = () => { const img = this.contactBg; if (!img || !img.parentElement) return; const r = img.parentElement.getBoundingClientRect(); const vh = window.innerHeight || 800; const p = (r.top + r.height / 2 - vh / 2) / (vh + r.height); img.style.transform = 'translate3d(0,' + (p * r.height * 0.5).toFixed(1) + 'px,0)'; };
     this.onParallax = () => { if (this.pxRaf) return; this.pxRaf = requestAnimationFrame(() => { this.pxRaf = 0; this.parallax(); }); };
+    this.ctaBg = null; this.setCtaBg = (el) => { this.ctaBg = el; this.ctaPx(); }; this.ctaPx = () => { const img = this.ctaBg; if (!img || !img.parentElement) return; const r = img.parentElement.getBoundingClientRect(); const vh = window.innerHeight || 800; const p = (r.top + r.height / 2 - vh / 2) / (vh + r.height); img.style.transform = 'translate3d(0,' + (p * r.height * 0.36).toFixed(1) + 'px,0)'; }; const pxBase = this.parallax; this.parallax = () => { pxBase(); this.ctaPx(); };
     this.formGo = (step) => { clearTimeout(this.formT); this.setState({ formFade: true }); this.formT = setTimeout(() => this.setState({ formStep: step, formFade: false }), 300); };
     this.formGrab = (el) => { const form = el && (el.form || (el.closest && el.closest('form')) || el); try { new FormData(form).forEach((v, k) => { this.formData[k] = v; }); } catch (err) {} };
     this.state = { open: null };
@@ -368,7 +369,7 @@ class Component extends DCLogic {
   }
 
   contactVals() {
-    return { contactBgRef: this.setContactBg, formStep1: (this.state.formStep || 1) === 1, formStep2: this.state.formStep === 2, formStep3: this.state.formStep === 3, formFirst: (this.formData && this.formData.first_name) || 'there', formNext: (e) => { if (e && e.preventDefault) e.preventDefault(); if (e && e.currentTarget) this.formGrab(e.currentTarget); this.formGo(2); }, formSend: (e) => { if (e && e.preventDefault) e.preventDefault(); if (e && e.currentTarget) this.formGrab(e.currentTarget); this.formGo(3); }, formBack: () => this.formGo(1), formOpacity: this.state.formFade ? '0' : '1' };
+    return { contactBgRef: this.setContactBg, ctaBgRef: this.setCtaBg, formStep1: (this.state.formStep || 1) === 1, formStep2: this.state.formStep === 2, formStep3: this.state.formStep === 3, formFirst: (this.formData && this.formData.first_name) || 'there', formNext: (e) => { if (e && e.preventDefault) e.preventDefault(); if (e && e.currentTarget) this.formGrab(e.currentTarget); this.formGo(2); }, formSend: (e) => { if (e && e.preventDefault) e.preventDefault(); if (e && e.currentTarget) this.formGrab(e.currentTarget); this.formGo(3); }, formBack: () => this.formGo(1), formOpacity: this.state.formFade ? '0' : '1' };
   }
   renderVals() {
     return Object.assign({}, this._baseVals(), this.contactVals());

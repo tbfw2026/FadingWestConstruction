@@ -1274,3 +1274,20 @@
 .fwc .fwc-hx-list li::before{content:"";position:absolute;left:0;top:.55em;width:6px;height:6px;background:#af272f}
 @media (max-width:900px){.fwc .fwc-hx{min-height:0;background:transparent}.fwc .fwc-hx-bg,.fwc .fwc-hx-scrim{display:none}.fwc .fwc-hx-cols{flex-direction:column;gap:16px}.fwc .fwc-hx-item{flex:none;min-height:280px;border-right:0;background:#202a44;overflow:hidden}.fwc .fwc-hx-mbg{display:block;position:absolute;inset:0;background-size:cover;opacity:.45}.fwc .fwc-hx-c{position:relative}.fwc .fwc-hx-more{max-height:none;opacity:1}.fwc .fwc-hx-link{margin-top:20px}}
 @media (prefers-reduced-motion:reduce){.fwc .fwc-hx *,.fwc .fwc-hx-item{transition:none !important}.fwc .fwc-tl-sec .fwc-hx{animation:none !important;opacity:1 !important}}
+
+/* Onscreen transitions: hero text rises in on load; section content fades up as it scrolls into view */
+@keyframes fwcLoadUp{from{opacity:0;translate:0 24px}to{opacity:1;translate:none}}
+@keyframes fwcLoadFade{from{opacity:0}to{opacity:1}}
+@keyframes fwcScrollUp{from{opacity:0;translate:0 36px}to{opacity:1;translate:none}}
+@media (prefers-reduced-motion: no-preference){
+  .fwc .fwc-hero-title > span,.fwc .fwc-ph-panel > *{animation:fwcLoadUp .9s cubic-bezier(.2,.7,.2,1) both}
+  .fwc .fwc-hero-title > span:nth-child(2),.fwc .fwc-ph-panel > :nth-child(2){animation-delay:.14s}
+  .fwc .fwc-ph-panel > :nth-child(3){animation-delay:.28s}
+  .fwc .fwc-ph-panel > :nth-child(4){animation-delay:.42s}
+  .fwc .fwc-hero > a.fwc-jump{animation:fwcLoadFade .8s ease .5s both}
+  .fwc .fwc-ph-media{animation:fwcLoadFade 1.2s ease both}
+  @supports (animation-timeline: view()){
+    .fwc :is(.fwc-section,.fwc-sv-ov,.fwc-gx) > div:not(.fwc-shw-bg):not([style*="position: absolute"]):not([data-in]) > :not([data-on]):not([data-open]),
+    .fwc footer > div > *{animation:fwcScrollUp linear both;animation-timeline:view();animation-range:entry 0% entry 60%}
+  }
+}

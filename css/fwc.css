@@ -1309,6 +1309,7 @@
 @media (prefers-reduced-motion:reduce){.fwc .fwc-hx *,.fwc .fwc-hx-item{transition:none !important}.fwc .fwc-tl-sec .fwc-hx{animation:none !important;opacity:1 !important}}
 
 /* Onscreen transitions: hero text rises in on load; section content fades up as it scrolls into view */
+@media (prefers-reduced-motion: no-preference){html{scroll-behavior:smooth}}
 @keyframes fwcLoadUp{from{opacity:0;translate:0 24px}to{opacity:1;translate:none}}
 @keyframes fwcLoadFade{from{opacity:0}to{opacity:1}}
 @keyframes fwcScrollUp{from{opacity:0;translate:0 36px}to{opacity:1;translate:none}}

@@ -181,7 +181,7 @@ class Component extends DCLogic {
     Object.keys(cats).forEach((k) => { show[k] = (filter === 'all' || cats[k].indexOf(filter) !== -1) && (loc === 'all' || locs[k] === loc); });
     const noResults = !Object.keys(show).some((k) => show[k]);
     const base = 'min-height: 44px; padding: 0 20px; border: 1px solid #202a44; font-family: Montserrat, Arial, Helvetica, sans-serif; font-size: 13px; font-weight: 700; letter-spacing: 0.08em; cursor: pointer; ';
-    const typeIcons = { all: 'assets/0e8ac37c49608aa270ab1e1fe3185b62.svg', aff: 'assets/ec2d1784248fcf40848f2cd3e8b95907.svg', sf: 'assets/7e5ef8a8c0f3b2b71e549960ff06ca7e.svg', mf: 'assets/3ac7ad51e7e426264778e772d16f16cd.svg', com: 'assets/fb80c2e38d568ecc2a0a19ecf53fa246.svg' };
+    const typeIcons = { all: 'assets/0e8ac37c49608aa270ab1e1fe3185b62.svg', aff: 'assets/7b0666a1e5acc83fea546c9f65029c15.svg', sf: 'assets/f540726124f8a53e4d6eabfa97d72278.svg', mf: 'assets/f9c2827c506ae56a8fc6e4347ef7b564.svg', com: 'assets/72bb016153c3b5aa642c0f217a81b739.svg' };
     const chips = [
       ['all', 'All Projects'], ['aff', 'Affordable & Workforce'], ['sf', 'Single-Family'], ['mf', 'Multifamily'], ['com', 'Commercial & Traditional']
     ].map(([id, label]) => ({

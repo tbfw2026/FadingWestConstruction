@@ -192,6 +192,13 @@ class Component extends DCLogic {
       this.whoElapsed += 100;
       if (this.whoElapsed >= 5000) { this.whoElapsed = 0; this.setState({ whoSlide: ((this.state.whoSlide || 0) + 1) % 4 }); }
     }, 100);
+    this.pjSec = document.getElementById('projects');
+    if (this.pjSec) {
+      this.pjTouch = (e) => { const t = e.changedTouches && e.changedTouches[0]; if (t) this.pjX0 = [t.clientX, t.clientY]; };
+      this.pjSwipe = (e) => { const t = e.changedTouches && e.changedTouches[0]; if (!t || !this.pjX0) return; const dx = t.clientX - this.pjX0[0], dy = t.clientY - this.pjX0[1]; this.pjX0 = null; if (Math.abs(dx) < 40 || Math.abs(dx) < Math.abs(dy) * 1.2) return; const n = 6, c = this.state.bwSlide || 0; this.bwGo(dx < 0 ? (c + 1) % n : (c + n - 1) % n); };
+      this.pjSec.addEventListener('touchstart', this.pjTouch, { passive: true });
+      this.pjSec.addEventListener('touchend', this.pjSwipe, { passive: true });
+    }
     this.bwTimer = setInterval(() => {
       if (!this.bwPaused && !this.state.bwStopped && !(window.matchMedia && window.matchMedia('(max-width: 1023px)').matches)) {
       this.bwElapsed += 100;

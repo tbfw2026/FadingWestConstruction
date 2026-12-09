@@ -30,6 +30,7 @@
 /* Phone width: tighter sections, shorter photos, nav links collapse to the CTA */
 @media (max-width: 640px){
   .fwc .fwc-section{padding-top:64px !important;padding-bottom:64px !important}
+  .fwc #services.fwc-section{padding-bottom:0 !important}
   .fwc .fwc-hero{padding-top:48px !important;padding-bottom:96px !important}
 
   .fwc .fwc-projimg{height:200px !important}

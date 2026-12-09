@@ -969,7 +969,7 @@
 .fwc .fwc-pc-filters{display:flex;flex-wrap:wrap;gap:12px}
 .fwc .fwc-pc-head{position:relative;z-index:20}
 /* Portfolio grid: no scroll fade, so filtering never shifts the layout */
-.fwc #projects > div > *{animation:none !important;opacity:1 !important;translate:none !important}
+.fwc #projects:not(.fwc-shw) > div > *{animation:none !important;opacity:1 !important;translate:none !important}
 .fwc .fwc-pc-head > sc-if,.fwc .fwc-pc-head > p{flex-basis:100%}
 @media (min-width:900px){.fwc .fwc-pc-head{flex-wrap:wrap}.fwc .fwc-pc-h2{flex:1 1 0;min-width:0}.fwc .fwc-pc-filters{flex:0 0 auto;flex-wrap:nowrap}}
 .fwc .fwc-pc-grid{margin:0;padding:0;list-style:none;display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:clamp(48px,5vw,72px) clamp(20px,2.2vw,32px)}

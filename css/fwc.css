@@ -1279,9 +1279,14 @@
 @keyframes fwcLoadUp{from{opacity:0;translate:0 24px}to{opacity:1;translate:none}}
 @keyframes fwcLoadFade{from{opacity:0}to{opacity:1}}
 @keyframes fwcScrollUp{from{opacity:0;translate:0 36px}to{opacity:1;translate:none}}
+@keyframes fwcLineUp{from{transform:translateY(112%)}to{transform:none}}
+/* H1 line mask: each line slides up from behind its own baseline */
+.fwc .fwc-ln{display:block;overflow:hidden;padding:.08em 0 .1em;margin:-.08em 0 -.1em}
+.fwc .fwc-ln-in{display:inline-block;text-wrap:balance}
 @media (prefers-reduced-motion: no-preference){
-  .fwc .fwc-hero-title > span,.fwc .fwc-ph-panel > *{animation:fwcLoadUp .9s cubic-bezier(.2,.7,.2,1) both}
-  .fwc .fwc-hero-title > span:nth-child(2),.fwc .fwc-ph-panel > :nth-child(2){animation-delay:.14s}
+  .fwc .fwc-ph-panel > :not(h1){animation:fwcLoadUp .9s cubic-bezier(.2,.7,.2,1) both}
+  .fwc .fwc-ph-panel > :nth-child(2){animation-delay:.14s}
+  .fwc .fwc-ln-in{animation:fwcLineUp .75s cubic-bezier(.2,.8,.2,1) both;animation-delay:calc(.1s + var(--i, 0) * .09s)}
   .fwc .fwc-ph-panel > :nth-child(3){animation-delay:.28s}
   .fwc .fwc-ph-panel > :nth-child(4){animation-delay:.42s}
   .fwc .fwc-hero > a.fwc-jump{animation:fwcLoadFade .8s ease .5s both}

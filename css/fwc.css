@@ -1339,3 +1339,4 @@
     .fwc footer > div > *{animation:fwcScrollUp linear both;animation-timeline:view();animation-range:entry 0% entry 60%}
   }
 }
+@media (min-width:1440px){.fwc .fwc-ph--bottom{min-height:max(620px,min(calc(100svh - 116px),50vw))}}

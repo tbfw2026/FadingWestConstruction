@@ -580,7 +580,7 @@
 .fwc .fwc-shw--proj .fwc-shw-inner{gap:32px}
 .fwc .fwc-shw--proj .fwc-shw-panels{margin-top:auto}
 .fwc .fwc-shw--proj .fwc-shw-bottom{margin-top:clamp(24px,3vw,40px)}
-.fwc .fwc-shw--proj .fwc-shw-tabs{grid-template-columns:repeat(3,minmax(0,160px));justify-content:end}
+.fwc .fwc-shw--proj .fwc-shw-tabs{grid-template-columns:repeat(3,minmax(0,184px));justify-content:end}
 .fwc .fwc-shw--proj .fwc-shw-tabname{font-size:14px}
 .fwc .fwc-shw--proj .fwc-shw-all{height:auto;padding:0 0 4px;border:0;border-bottom:2px solid #ffffff;background:transparent;white-space:nowrap}
 .fwc .fwc-shw--proj .fwc-shw-all:hover{background:transparent;border-color:#e0646b}
@@ -681,7 +681,7 @@
 .fwc .fwc-shw--proj .fwc-shw-top{align-items:flex-end;flex-wrap:wrap}
 .fwc .fwc-shw--proj .fwc-shw-heading{flex:none}
 .fwc .fwc-shw--proj .fwc-shw-top .fwc-shw-bottom{flex:1 1 560px;margin-top:0;justify-content:flex-end;align-items:flex-end;gap:16px 28px}
-.fwc .fwc-shw--proj .fwc-shw-top .fwc-shw-tabname{font-size:12px}
+.fwc .fwc-shw--proj .fwc-shw-top .fwc-shw-tabname{font-size:12px;white-space:nowrap;padding-right:0}
 .fwc .fwc-shw--proj .fwc-shw-top .fwc-shw-tab{gap:10px}
 .fwc .fwc-shw--proj .fwc-shw-top .fwc-shw-all{flex:none;padding:11px 16px}
 /* Home: consistent section heights on desktop (content centered vertically) */

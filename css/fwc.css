@@ -1341,7 +1341,7 @@
   }
 }
 @media (min-width:1440px){.fwc .fwc-ph--bottom{min-height:max(620px,min(calc(100svh - 116px),50vw))}}
-.fwc #where.fwc-map::before{content:"";position:absolute;inset:0;background:url('../assets/5fe8767d05c0b547496fd26648b77a67.jpg') center bottom / cover no-repeat;opacity:.07;pointer-events:none;z-index:0}
+.fwc #where.fwc-map::before{content:"";position:absolute;inset:0;background:url('../assets/9bb168cb2582456a66f621368dd907f3.jpg') center bottom / cover no-repeat;opacity:.07;pointer-events:none;z-index:0}
 .fwc #where .fwc-map-inner{position:relative;z-index:1}
 .fwc #where.fwc-map--impact::before{background-image:url('../assets/854f98e61594565f1a356ed182f8346d.jpg')}
 .fwc .fwc-news-cards{margin:0;padding:0;list-style:none;display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:20px}

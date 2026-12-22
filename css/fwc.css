@@ -1375,7 +1375,7 @@
 .fwc .fwc-dm-tab:focus-visible{outline:3px solid #ffffff;outline-offset:-3px}
 .fwc .fwc-dm-slab{position:absolute;left:0;top:14px;bottom:14px;width:6px;background:#af272f;transform:scaleY(0);transition:transform .45s cubic-bezier(.22,.61,.36,1)}
 .fwc .fwc-dm-tab[aria-selected="true"] .fwc-dm-slab{transform:scaleY(1)}
-.fwc .fwc-dm-tabname{font-family:Saira,Impact,'Arial Narrow',sans-serif;font-size:clamp(20px,1.25rem + .5vw,26px);line-height:1.15;font-weight:800;text-transform:none}
+.fwc .fwc-dm-tabname{font-family:Montserrat,Helvetica,Arial,sans-serif;font-size:clamp(18px,1rem + .45vw,23px);line-height:1.25;font-weight:700;text-transform:none}
 .fwc .fwc-dm-right{min-width:0}
 .fwc .fwc-dm-ptitle,.fwc .fwc-dm-legend{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%);white-space:nowrap;margin:0;padding:0}
 /* diagram: boxes slide to each method's layout, then that method's lines draw in */

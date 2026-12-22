@@ -1340,5 +1340,5 @@
   }
 }
 @media (min-width:1440px){.fwc .fwc-ph--bottom{min-height:max(620px,min(calc(100svh - 116px),50vw))}}
-.fwc #where.fwc-map::before{content:"";position:absolute;inset:0;background:url('../assets/570c5997452025ef47d59af36f381066.jpg') center bottom / cover no-repeat;opacity:.07;filter:grayscale(1);pointer-events:none;z-index:0}
+.fwc #where.fwc-map::before{content:"";position:absolute;inset:0;background:url('../assets/5fe8767d05c0b547496fd26648b77a67.jpg') center bottom / cover no-repeat;opacity:.07;pointer-events:none;z-index:0}
 .fwc #where .fwc-map-inner{position:relative;z-index:1}

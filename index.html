@@ -156,7 +156,7 @@ class Component extends DCLogic {
     this.dmGo = (i) => { if ((this.state.dmT || 0) !== i) this.setState({ dmT: i }); };
     this.setDmSec = (el) => { this.dmSec = el; this.dmLayout(); };
     this.setDmPin = (el) => { this.dmPin = el; this.dmLayout(); };
-    this.dmLayout = () => { const sec = this.dmSec, pin = this.dmPin; if (!sec || !pin) return; const vh = window.innerHeight || 0, vw = window.innerWidth || 0, reduce = window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches; const on = vw >= 1024 && vh >= 560 && vh <= 1300 && !reduce; this.dmPinned = on; sec.classList.toggle('is-pinned', on); sec.style.height = on ? Math.round(vh * 2.6) + 'px' : ''; pin.style.height = on ? vh + 'px' : ''; this.dmScroll(); };
+    this.dmLayout = () => { const sec = this.dmSec, pin = this.dmPin; if (!sec || !pin) return; const vh = window.innerHeight || 0, vw = window.innerWidth || 0, reduce = window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches; const on = false; this.dmPinned = on; sec.classList.toggle('is-pinned', on); sec.style.height = on ? Math.round(vh * 2.6) + 'px' : ''; pin.style.height = on ? vh + 'px' : ''; this.dmScroll(); };
     this.dmScroll = () => { if (!this.dmPinned || !this.dmSec) return; const r = this.dmSec.getBoundingClientRect(), span = r.height - (window.innerHeight || 0); if (span <= 0) return; const p = Math.max(0, Math.min(0.999, -r.top / span)), k = Math.floor(p * 3); if (k !== this.dmLast) { this.dmLast = k; if (r.top <= 0 && r.bottom >= (window.innerHeight || 0)) this.dmGo(k); } };
     this.onDmScroll = () => { if (this.dmRaf) return; this.dmRaf = requestAnimationFrame(() => { this.dmRaf = 0; this.dmScroll(); }); };
     this.onDmResize = () => this.dmLayout();

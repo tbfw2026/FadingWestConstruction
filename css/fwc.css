@@ -1526,3 +1526,7 @@
 .fwc-sfh-small figure{margin:0;aspect-ratio:4 / 3;overflow:hidden;background:#f4f4f3}
 .fwc-sfh-small img{width:100%;height:100%;object-fit:cover;display:block}
 @media (max-width:900px){.fwc-sfh-home,.fwc-sfh-home--flip{grid-template-columns:minmax(0,1fr)}.fwc-sfh-home--flip .fwc-sfh-gal{order:0}}
+
+/* map accordion: every open county panel reserves the same height so the map box and section do not jump */
+.fwc .fwc-map-item[data-on="true"] .fwc-map-list{min-height:124px;align-content:start}
+@media (max-width:480px){.fwc .fwc-map-item[data-on="true"] .fwc-map-list{min-height:149px}}

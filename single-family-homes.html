@@ -1,0 +1,262 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Single-Family Homes · Fading West Construction</title>
+<link rel="stylesheet" href="css/tokens.css?v=e11341db">
+<link rel="stylesheet" href="css/fwc.css?v=81723df8">
+<link href="https://fonts.googleapis.com/css2?family=Saira:wght@400;700;800&amp;family=Montserrat:wght@400;700;800&amp;display=swap" rel="stylesheet">
+<style>
+body{margin:0}
+</style>
+</head>
+<body>
+<div id="app"></div>
+<template id="page">
+<div class="fwc" style="width: 100%; min-width: 0; background: #ffffff; font-family: Montserrat, Arial, Helvetica, sans-serif; color: #414140">
+<div id="top" class="fwc-onpanel" style="position: relative; overflow: hidden; background: #202a44">
+<header class="fwc-header" style="position: relative; height: 104px; box-sizing: border-box; padding: 0 clamp(20px, 3.9%, 56px); display: flex; align-items: center; justify-content: space-between; gap: 16px; border-bottom: 1px solid rgba(255, 255, 255, 0.2)">
+<a href="index.html" aria-label="Fading West Construction home" style="display: block; line-height: 0"><img class="fwc-logo" src="assets/f367249da3cc8cdd2b1f529b7032669c.png" alt="Fading West Construction" style="height: 46px; width: auto; display: block"></a>
+<div style="display: flex; align-items: center; gap: clamp(16px, 3.6vw - 16px, 36px)">
+<nav class="fwc-navlinks" aria-label="Primary"><ul class="fw-navlist">
+<li><a class="fw-navitem" href="services.html">Services</a></li>
+<li><a class="fw-navitem" href="team.html">Team</a></li>
+<li><a class="fw-navitem" href="portfolio.html" aria-current="page">Portfolio</a></li>
+<li><a class="fw-navitem" href="press.html">Press</a></li>
+</ul></nav>
+<a class="fw-contact" href="#contact">START A PROJECT</a>
+</div>
+</header>
+<section class="fwc-ph fwc-ph--bottom">
+<div class="fwc-ph-panel">
+<h1 class="fwc-ph-title"><span class="fwc-ln" style="--i: 0"><span class="fwc-ln-in">Single-Family Homes</span></span></h1>
+<div class="fwc-ph-rule" aria-hidden="true"></div>
+<p class="fwc-ph-stat"><span class="fwc-ph-num">3</span><span class="fwc-ph-label">Homes</span></p>
+<p class="fwc-ph-done"><span class="fwc-ph-label">Location</span><span class="fwc-ph-date">Colorado</span></p>
+</div>
+<div class="fwc-ph-media"><img ref="{{ contactBgRef }}" class="fwc-ph-img" src="assets/a6fac6c764cc888749556181f4b10b1d.jpg" alt="A light blue single-story modular home with a blue metal roof and covered patio on open range near Twin Lakes, with the mountains behind" style="position: absolute; left: 0px; top: -50px; width: 100%; height: 150%; object-fit: cover; object-position: 50% 55%; display: block"></div>
+</section>
+</div>
+
+<section id="about" class="fwc-section" style="padding-top: 80px; padding-bottom: 48px; background: #ffffff">
+<div style="max-width: 1200px; margin: 0 auto; padding: 0 clamp(20px, 4vw, 48px); box-sizing: border-box; display: flex; flex-wrap: wrap; align-items: flex-start; gap: clamp(40px, 4.44vw, 64px)">
+<div style="flex: 3 1 460px; min-width: 0; display: flex; flex-direction: column; gap: 22px">
+<h2 style="margin: 0; font-size: 13px; line-height: 16px; font-weight: 700; letter-spacing: 0.2em; color: #af272f; text-transform: uppercase">About OUR PROCESS</h2>
+<div style="margin: 0; font-size: 18px; line-height: 1.7; color: #202a44; text-wrap: pretty"><span>Your new home, built on your land and move-in ready in as little as six months.<br><br></span>Our team handles everything that happens on your lot: site prep, foundation, utilities, set day and the finish work. We manage permits, inspections and the schedule from start to finish, so you can spend less time managing the build and more time planning your move.</div>
+</div>
+
+</div>
+</section>
+
+<section id="twin-lakes" class="fwc-sfh-home" aria-labelledby="twin-lakes-h">
+<header class="fwc-sfh-head"><p class="fwc-sfh-eyebrow">Twin Lakes, CO</p><h2 id="twin-lakes-h" class="fwc-sfh-h2">Bighorn Ranch</h2></header>
+<div class="fwc-sfh-gal">
+<div class="fwc-gx-stage">
+<img class="fwc-gx-back" src="{{ tlPrev }}" alt="" aria-hidden="true">
+<button type="button" class="fwc-gx-main" onClick="{{ tlOpen }}" aria-label="View larger photo: {{ tlAlt }}"><img src="{{ tlSrc }}" alt="{{ tlAlt }}" style="animation-name: {{ tlAnim }}"></button>
+<p class="fwc-gx-cap"><span class="fwc-gx-tag">{{ tlCap }}</span><span class="fwc-gx-count">{{ tlCount }}</span></p>
+</div>
+<div class="fwc-gx-strip"><div class="fwc-gx-rail" ref="{{ tlRailRef }}" role="group" aria-label="Choose a photo"><button type="button" class="fwc-gx-thumb" data-on="{{ tlOn0 }}" onClick="{{ tlGo0 }}" aria-label="Show photo 1: A light blue single-story modular home with a blue metal roof and covered patio on open range near Twin Lakes, with the mountains behind"><img src="assets/a6fac6c764cc888749556181f4b10b1d.jpg" alt="" loading="lazy"></button><button type="button" class="fwc-gx-thumb" data-on="{{ tlOn1 }}" onClick="{{ tlGo1 }}" aria-label="Show photo 2: The home's covered patio and sliding door under a blue sky, with the mountains beyond"><img src="assets/2367a522004d6c56c7147fa739911e02.jpg" alt="" loading="lazy"></button><button type="button" class="fwc-gx-thumb" data-on="{{ tlOn2 }}" onClick="{{ tlGo2 }}" aria-label="Show photo 3: The long side of the home and its covered porch, with a snowcapped peak in the distance"><img src="assets/bd828bccfad0272ab1d967a53bef4dc5.jpg" alt="" loading="lazy"></button><button type="button" class="fwc-gx-thumb" data-on="{{ tlOn3 }}" onClick="{{ tlGo3 }}" aria-label="Show photo 4: The home's gable end and side porch under storm clouds"><img src="assets/b38a8cd53cfc6338132a658eff341966.jpg" alt="" loading="lazy"></button><button type="button" class="fwc-gx-thumb" data-on="{{ tlOn4 }}" onClick="{{ tlGo4 }}" aria-label="Show photo 5: The full length of the home with its blue metal roof and the hills behind"><img src="assets/a8eed501eea4e47209fbf75bec7c2a3b.jpg" alt="" loading="lazy"></button><button type="button" class="fwc-gx-thumb" data-on="{{ tlOn5 }}" onClick="{{ tlGo5 }}" aria-label="Show photo 6: The L-shaped covered patio with a concrete slab edged in river rock"><img src="assets/5b0e789622e43509d851089a3f6e38d5.jpg" alt="" loading="lazy"></button><button type="button" class="fwc-gx-thumb" data-on="{{ tlOn6 }}" onClick="{{ tlGo6 }}" aria-label="Show photo 7: A snowcapped peak seen past the side of the home"><img src="assets/e072451c5806da4867bfae93ba165557.jpg" alt="" loading="lazy"></button><button type="button" class="fwc-gx-thumb" data-on="{{ tlOn7 }}" onClick="{{ tlGo7 }}" aria-label="Show photo 8: The open living area with wood-look floors and windows facing the range"><img src="assets/999ec225ea45a91c1025e5e0fea061e2.jpg" alt="" loading="lazy"></button><button type="button" class="fwc-gx-thumb" data-on="{{ tlOn8 }}" onClick="{{ tlGo8 }}" aria-label="Show photo 9: Kitchen with gray shaker cabinets, black appliances and white counters"><img src="assets/17c586b29917c75af20594603548f0ef.jpg" alt="" loading="lazy"></button><button type="button" class="fwc-gx-thumb" data-on="{{ tlOn9 }}" onClick="{{ tlGo9 }}" aria-label="Show photo 10: The kitchen island looking across the living room to the windows"><img src="assets/084d7be5c29ec86dec33a05f7fdb3e64.jpg" alt="" loading="lazy"></button><button type="button" class="fwc-gx-thumb" data-on="{{ tlOn10 }}" onClick="{{ tlGo10 }}" aria-label="Show photo 11: A snowcapped peak framed by a bedroom window"><img src="assets/07649f3ad9dbd2565256b6942492217d.jpg" alt="" loading="lazy"></button><button type="button" class="fwc-gx-thumb" data-on="{{ tlOn11 }}" onClick="{{ tlGo11 }}" aria-label="Show photo 12: A bedroom with a ceiling fan and windows facing the hills"><img src="assets/2286554da1924fc7aa25adc4d6308ee5.jpg" alt="" loading="lazy"></button><button type="button" class="fwc-gx-thumb" data-on="{{ tlOn12 }}" onClick="{{ tlGo12 }}" aria-label="Show photo 13: Bathroom with a gray double vanity, black fixtures and a tub-shower"><img src="assets/07b88030b9293f870a86e8de282423e2.jpg" alt="" loading="lazy"></button><button type="button" class="fwc-gx-thumb" data-on="{{ tlOn13 }}" onClick="{{ tlGo13 }}" aria-label="Show photo 14: A bathroom vanity beside a window looking out to the mountains"><img src="assets/274178de2f68c431212dd6e529549f3f.jpg" alt="" loading="lazy"></button><button type="button" class="fwc-gx-thumb" data-on="{{ tlOn14 }}" onClick="{{ tlGo14 }}" aria-label="Show photo 15: Drone view of set day: modules staged on open range with the crane and snowy peaks beyond"><img src="assets/98ad177ec78cf9f4ae4fbd2e8613bb9b.jpg" alt="" loading="lazy"></button><button type="button" class="fwc-gx-thumb" data-on="{{ tlOn15 }}" onClick="{{ tlGo15 }}" aria-label="Show photo 16: Drone view of the crane setting the home, with the snow-covered range behind"><img src="assets/a48d634cc1a1645ee5e3fb3ed27de596.jpg" alt="" loading="lazy"></button><button type="button" class="fwc-gx-thumb" data-on="{{ tlOn16 }}" onClick="{{ tlGo16 }}" aria-label="Show photo 17: High drone view of the set across the valley floor"><img src="assets/61bdd6297e4229549970bdf8d7bc6fc7.jpg" alt="" loading="lazy"></button><button type="button" class="fwc-gx-thumb" data-on="{{ tlOn17 }}" onClick="{{ tlGo17 }}" aria-label="Show photo 18: The crane stands ready beside the first module in early light"><img src="assets/ecdba17d3c976228574fb1a7c80e4360.jpg" alt="" loading="lazy"></button><button type="button" class="fwc-gx-thumb" data-on="{{ tlOn18 }}" onClick="{{ tlGo18 }}" aria-label="Show photo 19: The crane lifts a module on its red spreader bar as the crew guides it in"><img src="assets/228984cb353bc6978e70c5920fb15f54.jpg" alt="" loading="lazy"></button><button type="button" class="fwc-gx-thumb" data-on="{{ tlOn19 }}" onClick="{{ tlGo19 }}" aria-label="Show photo 20: A module rises off its delivery trailer"><img src="assets/41f792c9d9c27f6f0618eed08c63bb10.jpg" alt="" loading="lazy"></button><button type="button" class="fwc-gx-thumb" data-on="{{ tlOn20 }}" onClick="{{ tlGo20 }}" aria-label="Show photo 21: Crew members guide a module onto its foundation"><img src="assets/65f469690a4a2fd8f93a3181b0d3192d.jpg" alt="" loading="lazy"></button><button type="button" class="fwc-gx-thumb" data-on="{{ tlOn21 }}" onClick="{{ tlGo21 }}" aria-label="Show photo 22: A Fading West crew member watches a module swing into place"><img src="assets/57db9d9272681d816b2f32a4ea08db46.jpg" alt="" loading="lazy"></button><button type="button" class="fwc-gx-thumb" data-on="{{ tlOn22 }}" onClick="{{ tlGo22 }}" aria-label="Show photo 23: The crane lowers a module against the morning sun"><img src="assets/e650ceb3683419b022706b7723e773e3.jpg" alt="" loading="lazy"></button></div></div>
+</div>
+<aside class="fwc-sfh-facts" aria-label="Home details"><ul><li><strong style="font-weight: 700; color: #202a44">Collection:</strong> Cypress</li><li><strong style="font-weight: 700; color: #202a44">Location:</strong> Twin Lakes, Colorado</li><li><strong style="font-weight: 700; color: #202a44">Home:</strong> Single story with a covered patio · [beds/baths to confirm]</li><li><strong style="font-weight: 700; color: #202a44">Set Day:</strong> March 2026</li><li><strong style="font-weight: 700; color: #202a44">Status:</strong> Completed spring 2026 [confirm]</li></ul><p>A single-story modular home on open range near Twin Lakes, with the Sawatch Range on the horizon. The home was built in modules, trucked to the site and craned onto its foundation; our team managed the set and completed the home on site.</p></aside>
+</section>
+<section id="buena-vista" class="fwc-sfh-home fwc-sfh-home--flip" aria-labelledby="buena-vista-h">
+<header class="fwc-sfh-head"><p class="fwc-sfh-eyebrow">Buena Vista, CO</p><h2 id="buena-vista-h" class="fwc-sfh-h2">Gladstone</h2></header>
+<div class="fwc-sfh-gal">
+<div class="fwc-gx-stage">
+<img class="fwc-gx-back" src="{{ bvPrev }}" alt="" aria-hidden="true">
+<button type="button" class="fwc-gx-main" onClick="{{ bvOpen }}" aria-label="View larger photo: {{ bvAlt }}"><img src="{{ bvSrc }}" alt="{{ bvAlt }}" style="animation-name: {{ bvAnim }}"></button>
+<p class="fwc-gx-cap"><span class="fwc-gx-tag">{{ bvCap }}</span><span class="fwc-gx-count">{{ bvCount }}</span></p>
+</div>
+<div class="fwc-gx-strip"><div class="fwc-gx-rail" ref="{{ bvRailRef }}" role="group" aria-label="Choose a photo"><button type="button" class="fwc-gx-thumb" data-on="{{ bvOn0 }}" onClick="{{ bvGo0 }}" aria-label="Show photo 1: A blue single-story modular home with a red front door and a new concrete stoop in Buena Vista"><img src="assets/29e989cd317f79665e8fe25c095b3b0f.jpg" alt="" loading="lazy"></button><button type="button" class="fwc-gx-thumb" data-on="{{ bvOn1 }}" onClick="{{ bvGo1 }}" aria-label="Show photo 2: The home's front gable and covered entry with the red door"><img src="assets/bbc96fb26d0b3e99bfdf63cc4088e955.jpg" alt="" loading="lazy"></button><button type="button" class="fwc-gx-thumb" data-on="{{ bvOn2 }}" onClick="{{ bvGo2 }}" aria-label="Show photo 3: A new concrete walk leading to the back of the home and its large window"><img src="assets/d691a65af673ffc59e6557f08a0a70fd.jpg" alt="" loading="lazy"></button><button type="button" class="fwc-gx-thumb" data-on="{{ bvOn3 }}" onClick="{{ bvGo3 }}" aria-label="Show photo 4: The back of the home and its sliding door under a bright winter sky"><img src="assets/17455d79e5788f4e7cee889bf9815841.jpg" alt="" loading="lazy"></button><button type="button" class="fwc-gx-thumb" data-on="{{ bvOn4 }}" onClick="{{ bvGo4 }}" aria-label="Show photo 5: The rear patio and sliding door below the home's shed-roof gable"><img src="assets/b268283c8a0c36502c8381b4377c69db.jpg" alt="" loading="lazy"></button><button type="button" class="fwc-gx-thumb" data-on="{{ bvOn5 }}" onClick="{{ bvGo5 }}" aria-label="Show photo 6: The side of the home with the detached garage and mountains behind"><img src="assets/f74a2c84afcdc27f36669de85b253314.jpg" alt="" loading="lazy"></button><button type="button" class="fwc-gx-thumb" data-on="{{ bvOn6 }}" onClick="{{ bvGo6 }}" aria-label="Show photo 7: The detached two-car garage with the home behind it"><img src="assets/617f766bac900f3e00e1539b35b3a3e1.jpg" alt="" loading="lazy"></button><button type="button" class="fwc-gx-thumb" data-on="{{ bvOn7 }}" onClick="{{ bvGo7 }}" aria-label="Show photo 8: The blue detached garage with a two-car door and a red side door"><img src="assets/5901fdd98a3e655f01d61fcc1cabdf78.jpg" alt="" loading="lazy"></button><button type="button" class="fwc-gx-thumb" data-on="{{ bvOn8 }}" onClick="{{ bvGo8 }}" aria-label="Show photo 9: Kitchen with white shaker cabinets, stainless appliances and pendant lights"><img src="assets/26cbcaedb1d3a89dbce812887fbce028.jpg" alt="" loading="lazy"></button><button type="button" class="fwc-gx-thumb" data-on="{{ bvOn9 }}" onClick="{{ bvGo9 }}" aria-label="Show photo 10: The red front door opening to the kitchen and living area"><img src="assets/65dc839d73b4392405e9aebf374edad7.jpg" alt="" loading="lazy"></button><button type="button" class="fwc-gx-thumb" data-on="{{ bvOn10 }}" onClick="{{ bvGo10 }}" aria-label="Show photo 11: Open living room and kitchen with wood-look floors"><img src="assets/d8e35b5ebda16635bd528fdb6e99d7a4.jpg" alt="" loading="lazy"></button><button type="button" class="fwc-gx-thumb" data-on="{{ bvOn11 }}" onClick="{{ bvGo11 }}" aria-label="Show photo 12: The living room looking toward the kitchen"><img src="assets/265088c3fb0990fbc976db464f8eadc0.jpg" alt="" loading="lazy"></button><button type="button" class="fwc-gx-thumb" data-on="{{ bvOn12 }}" onClick="{{ bvGo12 }}" aria-label="Show photo 13: A sunny bedroom with a large window"><img src="assets/948edf51f1dd44f15fa98b1478b0ad7a.jpg" alt="" loading="lazy"></button><button type="button" class="fwc-gx-thumb" data-on="{{ bvOn13 }}" onClick="{{ bvGo13 }}" aria-label="Show photo 14: A bedroom with a walk-in closet"><img src="assets/3e5272cc0096d56e7a39ddc951bd88b7.jpg" alt="" loading="lazy"></button><button type="button" class="fwc-gx-thumb" data-on="{{ bvOn14 }}" onClick="{{ bvGo14 }}" aria-label="Show photo 15: Bathroom with a white vanity, black fixtures and a tub-shower"><img src="assets/65a1f0d4b46ee019bc1c87faa9efc8c3.jpg" alt="" loading="lazy"></button><button type="button" class="fwc-gx-thumb" data-on="{{ bvOn15 }}" onClick="{{ bvGo15 }}" aria-label="Show photo 16: Bathroom with grab bars, a long white vanity and a wide mirror"><img src="assets/30b9c15347c928764010cdae740dfa3b.jpg" alt="" loading="lazy"></button><button type="button" class="fwc-gx-thumb" data-on="{{ bvOn16 }}" onClick="{{ bvGo16 }}" aria-label="Show photo 17: Bathroom with a walk-in shower, grab bar and a double vanity"><img src="assets/42e8120b8ed66e27a772a7231b8814dc.jpg" alt="" loading="lazy"></button></div></div>
+</div>
+<aside class="fwc-sfh-facts" aria-label="Home details"><ul><li><strong style="font-weight: 700; color: #202a44">Collection:</strong> Redwood</li><li><strong style="font-weight: 700; color: #202a44">Location:</strong> Buena Vista, Colorado</li><li><strong style="font-weight: 700; color: #202a44">Home:</strong> Single story with a detached two-car garage · [beds/baths to confirm]</li><li><strong style="font-weight: 700; color: #202a44">Status:</strong> Completed fall 2026 [confirm]</li></ul><p>A single-story modular home with a detached two-car garage on a lot framed by pines. Fading West Construction set the home and completed it on site; the open plan pairs the kitchen and living area, and the bathrooms include grab bars and wide vanities.</p></aside>
+</section>
+<section id="hartsel" class="fwc-sfh-home" aria-labelledby="hartsel-h">
+<header class="fwc-sfh-head"><p class="fwc-sfh-eyebrow">Hartsel, CO · Ranch of the Rockies</p><h2 id="hartsel-h" class="fwc-sfh-h2">Democrat, Ouray</h2></header>
+<div class="fwc-sfh-gal">
+<div class="fwc-gx-stage">
+<img class="fwc-gx-back" src="{{ hrPrev }}" alt="" aria-hidden="true">
+<button type="button" class="fwc-gx-main" onClick="{{ hrOpen }}" aria-label="View larger photo: {{ hrAlt }}"><img src="{{ hrSrc }}" alt="{{ hrAlt }}" style="animation-name: {{ hrAnim }}"></button>
+<p class="fwc-gx-cap"><span class="fwc-gx-tag">{{ hrCap }}</span><span class="fwc-gx-count">{{ hrCount }}</span></p>
+</div>
+<div class="fwc-gx-strip"><div class="fwc-gx-rail" ref="{{ hrRailRef }}" role="group" aria-label="Choose a photo"><button type="button" class="fwc-gx-thumb" data-on="{{ hrOn0 }}" onClick="{{ hrGo0 }}" aria-label="Show photo 1: A dark blue modular home with a covered porch among aspens in the snow near Hartsel"><img src="assets/20cc5ce3c499be03e4686d6d58f7f23e.jpg" alt="" loading="lazy"></button><button type="button" class="fwc-gx-thumb" data-on="{{ hrOn1 }}" onClick="{{ hrGo1 }}" aria-label="Show photo 2: The finished dark blue home and its covered porch in the snow, with a pine beside it"><img src="assets/d23d5634c8c78586ddc2da10ff336d06.jpg" alt="" loading="lazy"></button><button type="button" class="fwc-gx-thumb" data-on="{{ hrOn2 }}" onClick="{{ hrGo2 }}" aria-label="Show photo 3: A crane sets a module among snowy aspens and pines near Hartsel"><img src="assets/5f45fe0bdf19ad46cc7b52c3917fdab3.jpg" alt="" loading="lazy"></button></div></div>
+</div>
+<aside class="fwc-sfh-facts" aria-label="Home details"><ul><li><strong style="font-weight: 700; color: #202a44">Collection:</strong> Cypress</li><li><strong style="font-weight: 700; color: #202a44">Location:</strong> Ranch of the Rockies, near Hartsel, Colorado</li><li><strong style="font-weight: 700; color: #202a44">Status:</strong> [confirm]</li></ul><p>A Fading West modular home set in the snow in the Ranch of the Rockies subdivision in South Park.</p></aside>
+</section>
+
+
+<nav aria-label="More projects" style="background: #ffffff; border-top: 1px solid #d9d9d6">
+<div style="max-width: 1200px; margin: 0 auto; padding: 0 clamp(20px, 4vw, 48px); box-sizing: border-box; display: grid; grid-template-columns: repeat(auto-fit, minmax(min(320px, 100%), 1fr))">
+<a href="portfolio.html#projects" class="fwc-morelink" style="box-sizing: border-box; padding: clamp(40px, 4.44vw, 64px) 16px; display: flex; align-items: center; justify-content: center; gap: 20px">
+<svg width="12" height="22" viewBox="0 0 12 22" fill="none" stroke="#af272f" stroke-width="2" aria-hidden="true" style="flex-shrink: 0"><path d="M11 1L1 11l10 10"></path></svg>
+<span style="display: flex; flex-direction: column; gap: 8px">
+<span style="font-size: 12px; line-height: 16px; font-weight: 700; letter-spacing: 0.2em; color: #af272f; text-transform: uppercase">Return to</span>
+<span class="fwc-morename" style="font-family: Saira, Impact, 'Arial Narrow', sans-serif; font-size: clamp(26px, 2.22vw, 32px); line-height: 1; font-weight: 800; color: #202a44; text-transform: uppercase">All projects</span>
+</span>
+</a>
+<a href="vfw-post-renovation.html" class="fwc-morelink" style="box-sizing: border-box; padding: clamp(40px, 4.44vw, 64px) 16px; display: flex; align-items: center; justify-content: center; gap: 20px; text-align: right">
+<span style="display: flex; flex-direction: column; align-items: flex-end; gap: 8px"><span style="font-size: 12px; line-height: 16px; font-weight: 700; letter-spacing: 0.2em; color: rgb(175, 39, 47); text-transform: uppercase">Next project</span><span class="fwc-morename" style="font-family: Saira, Impact, &quot;Arial Narrow&quot;, sans-serif; font-size: clamp(26px, 2.22vw, 32px); line-height: 1; font-weight: 800; color: rgb(32, 42, 68); text-transform: uppercase">VFW Post Renovation</span></span>
+<svg width="12" height="22" viewBox="0 0 12 22" fill="none" stroke="#af272f" stroke-width="2" aria-hidden="true" style="flex-shrink: 0"><path d="M1 1l10 10L1 21"></path></svg>
+</a>
+</div>
+</nav>
+
+<section id="contact" class="fwc-section fwc-onpanel" style="position: relative; overflow: hidden; isolation: isolate; background-color: #202a44; padding-top: 72px; padding-bottom: 72px">
+<img ref="{{ ctaBgRef }}" src="assets/b3ae7f1df1a82abe164884afe36993a9.jpg" alt="" aria-hidden="true" style="position: absolute; left: 0; top: -20%; width: 100%; height: 140%; object-fit: cover; object-position: center 35%; z-index: -2; pointer-events: none; will-change: transform">
+<div aria-hidden="true" style="position: absolute; inset: 0; z-index: -1; background: linear-gradient(180deg, rgba(32, 42, 68, 0.9) 0%, rgba(32, 42, 68, 0.7) 50%, rgba(32, 42, 68, 0.92) 100%); pointer-events: none"></div>
+<div style="max-width: 1200px; margin: 0 auto; padding: 0 clamp(20px, 4vw, 48px); box-sizing: border-box; display: flex; flex-direction: column; align-items: center; gap: 48px">
+<div style="max-width: 860px; min-width: 0; display: flex; flex-direction: column; align-items: center; text-align: center; gap: 18px">
+
+<h2 style="margin: 0; font-family: Saira, Impact, &quot;Arial Narrow&quot;, sans-serif; font-size: 40px; line-height: 1.05; font-weight: 800; text-transform: uppercase; color: #ffffff; text-wrap: balance; letter-spacing: 0px; font-style: normal">LET'S GET TO WORK</h2>
+<p style="margin: 0; max-width: 560px; font-size: 18px; line-height: 1.6; color: #d9d9d6; text-wrap: pretty">From raw land to walkthrough, modular or traditional, we'll map scope, schedule and budget.</p>
+</div>
+<div style="width: 100%; max-width: 640px; min-width: 0; display: flex; flex-direction: column; gap: 12px">
+<div style="transition: opacity 0.3s ease; opacity: {{ formOpacity }}"><sc-if value="{{ formStep1 }}" hint-placeholder-val="{{ true }}"><form class="fwc-form" action="#contact" method="post" aria-label="Start a project, step 1 of 2" onSubmit="{{ formNext }}" style="margin: 0; display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 14px 12px"><p style="grid-column: 1 / -1; margin: 0; font-size: 12px; line-height: 16px; font-weight: 700; letter-spacing: 0.2em; text-transform: uppercase; color: #bcbfc7">Step 1 of 2 · Your contact info</p><label for="fwc-first" style="display: flex; flex-direction: column; gap: 6px; font-size: 12px; line-height: 16px; font-weight: 700; letter-spacing: 0.14em; text-transform: uppercase; color: #ffffff">First name<input id="fwc-first" name="first_name" type="text" autocomplete="given-name" required="" class="fwc-field"></label><label for="fwc-last" style="display: flex; flex-direction: column; gap: 6px; font-size: 12px; line-height: 16px; font-weight: 700; letter-spacing: 0.14em; text-transform: uppercase; color: #ffffff">Last name<input id="fwc-last" name="last_name" type="text" autocomplete="family-name" required="" class="fwc-field"></label><label for="fwc-email" style="display: flex; flex-direction: column; gap: 6px; font-size: 12px; line-height: 16px; font-weight: 700; letter-spacing: 0.14em; text-transform: uppercase; color: #ffffff">Email<input id="fwc-email" name="email" type="email" autocomplete="email" required="" class="fwc-field"></label><label for="fwc-phone" style="display: flex; flex-direction: column; gap: 6px; font-size: 12px; line-height: 16px; font-weight: 700; letter-spacing: 0.14em; text-transform: uppercase; color: #ffffff">Phone<input id="fwc-phone" name="phone" type="tel" autocomplete="tel" required="" class="fwc-field"></label><button type="button" onClick="{{ formNext }}" class="fwc-btn-red" style="grid-column: 1 / -1; display: flex; align-items: center; justify-content: space-between; gap: 12px; min-height: 56px; padding: 0 24px; border: 0; border-radius: 0; background: #af272f; color: #ffffff; font-family: Montserrat, Arial, Helvetica, sans-serif; font-size: 13px; font-weight: 700; letter-spacing: 0.16em; text-transform: uppercase; cursor: pointer">Next <svg width="16" height="16" viewBox="0 0 16 16" fill="none" aria-hidden="true"><path d="M2 8h11M9 4l4 4-4 4" stroke="currentColor" stroke-width="2"></path></svg></button></form></sc-if><sc-if value="{{ formStep2 }}" hint-placeholder-val="{{ false }}"><form class="fwc-form" action="#contact" method="post" aria-label="Start a project, step 2 of 2" onSubmit="{{ formSend }}" style="margin: 0; display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 14px 12px"><p style="grid-column: 1 / -1; margin: 0; font-size: 12px; line-height: 16px; font-weight: 700; letter-spacing: 0.2em; text-transform: uppercase; color: #bcbfc7">Step 2 of 2 · Your project</p><label for="fwc-zip" style="display: flex; flex-direction: column; gap: 6px; font-size: 12px; line-height: 16px; font-weight: 700; letter-spacing: 0.14em; text-transform: uppercase; color: #ffffff">Project ZIP<input id="fwc-zip" name="project_zip" type="text" inputmode="numeric" autocomplete="postal-code" maxlength="10" required="" class="fwc-field"></label><label for="fwc-service" style="display: flex; flex-direction: column; gap: 6px; font-size: 12px; line-height: 16px; font-weight: 700; letter-spacing: 0.14em; text-transform: uppercase; color: #ffffff">Service needed<select id="fwc-service" name="service" required="" class="fwc-field"><option value="">Select one</option><option>Pre-Development</option><option>Pre-Construction</option><option>General Contracting</option><option>Construction Management</option><option>Not sure yet</option></select></label><label for="fwc-project" style="display: flex; flex-direction: column; gap: 6px; font-size: 12px; line-height: 16px; font-weight: 700; letter-spacing: 0.14em; text-transform: uppercase; color: #ffffff; grid-column: 1 / -1">Tell us about your project<textarea id="fwc-project" name="project" rows="4" required="" class="fwc-field"></textarea></label><div style="grid-column: 1 / -1; display: flex; gap: 12px; align-items: stretch"><button type="button" onClick="{{ formBack }}" style="flex: none; display: flex; align-items: center; min-height: 56px; padding: 0 24px; border: 1px solid rgba(255,255,255,0.6); border-radius: 0; background: none; color: #ffffff; font-family: Montserrat, Arial, Helvetica, sans-serif; font-size: 13px; font-weight: 700; letter-spacing: 0.16em; text-transform: uppercase; white-space: nowrap; cursor: pointer">← Back</button><button type="button" onClick="{{ formSend }}" class="fwc-btn-red" style="flex: 1; display: flex; align-items: center; justify-content: space-between; gap: 12px; min-height: 56px; padding: 0 24px; border: 0; border-radius: 0; background: #af272f; color: #ffffff; font-family: Montserrat, Arial, Helvetica, sans-serif; font-size: 13px; font-weight: 700; letter-spacing: 0.16em; text-transform: uppercase; cursor: pointer">Send <svg width="16" height="16" viewBox="0 0 16 16" fill="none" aria-hidden="true"><path d="M2 8h11M9 4l4 4-4 4" stroke="currentColor" stroke-width="2"></path></svg></button></div></form></sc-if><sc-if value="{{ formStep3 }}" hint-placeholder-val="{{ false }}"><div role="status" aria-live="polite" style="box-sizing: border-box; padding: clamp(28px, 3vw, 40px); border: 1px solid #636a7c; display: flex; flex-direction: column; align-items: flex-start; gap: 16px"><svg width="40" height="40" viewBox="0 0 24 24" fill="none" stroke="#ffffff" stroke-width="2.4" stroke-linecap="square" aria-hidden="true" style="padding: 8px; background: #af272f"><path d="M4 12.5l5 5L20 6.5"></path></svg><p style="margin: 0; font-family: Saira, Impact, 'Arial Narrow', sans-serif; font-size: clamp(26px, 2.4vw, 34px); line-height: 1.05; font-weight: 800; text-transform: uppercase; color: #ffffff">Thanks, {{ formFirst }}!</p><p style="margin: 0; font-size: 16px; line-height: 1.6; color: #d9d9d6">We received your project details. Someone from our construction team will reach out soon to talk through next steps.</p></div></sc-if></div>
+
+
+</div>
+</div>
+</section>
+
+<footer class="fwc-onpanel" style="background: #161d30">
+<div style="max-width: 1200px; margin: 0 auto; padding: 44px clamp(20px, 4vw, 48px); box-sizing: border-box; display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 24px 48px">
+<div style="display: flex; flex-wrap: wrap; align-items: center; gap: 20px 28px; min-width: 0">
+<a href="index.html" aria-label="Fading West Construction home" style="display: inline-block; line-height: 0"><img src="assets/f367249da3cc8cdd2b1f529b7032669c.png" alt="Fading West Construction" style="height: 52px; width: auto; display: block"></a>
+<div style="display: flex; flex-direction: column; gap: 4px; max-width: 440px">
+<a class="fwc-panel-link" href="tel:" style="display: inline-flex; align-items: center; align-self: flex-start; gap: 8px; min-height: 32px; font-size: 13px; font-weight: 700; letter-spacing: 0.16em">[FWC phone]</a>
+<a class="fwc-panel-link" href="mailto:" style="display: inline-flex; align-items: center; align-self: flex-start; gap: 8px; min-height: 32px; font-size: 13px; font-weight: 700; letter-spacing: 0.16em">[FWC email]</a>
+<p class="fwc-ft-addr" style="margin: 0; display: inline-flex; align-items: center; align-self: flex-start; min-height: 32px; font-size: 13px; line-height: 1.4; font-weight: 400; letter-spacing: 0.04em; color: #d9d9d6">1950 McCormick Place,<br>Buena Vista, CO 81211</p>
+</div>
+</div>
+<div style="display: flex; flex-direction: column; align-items: flex-start; gap: 4px">
+<nav aria-label="Footer" style="display: flex; flex-wrap: wrap; gap: 0 24px">
+<a class="fwc-panel-link" href="services.html" style="display: inline-flex; align-items: center; min-height: 44px; font-size: 13px; font-weight: 700; letter-spacing: 0.16em; text-transform: uppercase">Services</a>
+<a class="fwc-panel-link" href="team.html" style="display: inline-flex; align-items: center; min-height: 44px; font-size: 13px; font-weight: 700; letter-spacing: 0.16em; text-transform: uppercase">Team</a>
+<a class="fwc-panel-link" href="portfolio.html" style="display: inline-flex; align-items: center; min-height: 44px; font-size: 13px; font-weight: 700; letter-spacing: 0.16em; text-transform: uppercase">Portfolio</a>
+<a class="fwc-panel-link" href="press.html" style="display: inline-flex; align-items: center; min-height: 44px; font-size: 13px; font-weight: 700; letter-spacing: 0.16em; text-transform: uppercase">Press</a>
+</nav>
+<div aria-label="Follow FWC" style="margin-top: 8px; display: flex; align-items: center; gap: 10px">
+<a class="fwc-panel-link fwc-social" href="#contact" aria-label="Fading West Construction on Instagram [add link]" title="Instagram" style="display: inline-flex; align-items: center; justify-content: center; width: 44px; height: 44px; border: 1px solid #636a7c; box-sizing: border-box"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="5"></rect><circle cx="12" cy="12" r="4"></circle><circle cx="17.5" cy="6.5" r="1.2" fill="currentColor" stroke="none"></circle></svg></a>
+<a class="fwc-panel-link fwc-social" href="#contact" aria-label="Fading West Construction on Facebook [add link]" title="Facebook" style="display: inline-flex; align-items: center; justify-content: center; width: 44px; height: 44px; border: 1px solid #636a7c; box-sizing: border-box"><svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M13.5 21v-7.5h2.6l.4-3h-3V8.6c0-.9.3-1.5 1.5-1.5h1.6V4.4c-.3 0-1.2-.1-2.3-.1-2.3 0-3.8 1.4-3.8 3.9v2.3H7.9v3h2.6V21h3z"></path></svg></a>
+<a class="fwc-panel-link fwc-social" href="#contact" aria-label="Fading West Construction on LinkedIn [add link]" title="LinkedIn" style="display: inline-flex; align-items: center; justify-content: center; width: 44px; height: 44px; border: 1px solid #636a7c; box-sizing: border-box"><svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M4.5 9h3v11h-3zM6 3.8a1.75 1.75 0 1 1 0 3.5 1.75 1.75 0 0 1 0-3.5zM10 9h2.9v1.5h.04c.4-.76 1.4-1.7 2.9-1.7 3.1 0 3.7 2 3.7 4.7V20h-3v-5.6c0-1.3 0-3-1.8-3s-2.1 1.4-2.1 2.9V20H10z"></path></svg></a>
+</div>
+</div>
+</div>
+<div style="border-top: 1px solid #2c3550">
+<p style="max-width: 1200px; margin: 0 auto; padding: 18px clamp(20px, 4vw, 48px); box-sizing: border-box; font-size: 12px; line-height: 1.55; color: #9094a2">Fading West Construction is a licensed general contractor and the construction team of Fading West, headquartered in Buena Vista, Colorado. © 2026 Fading West · <a href="https://fadingwest.com" style="color: #d9d9d6; text-decoration: underline; text-underline-offset: 2px">fadingwest.com</a></p>
+</div>
+</footer>
+
+<sc-if value="{{ lbShown }}" hint-placeholder-val="{{ false }}">
+<div role="dialog" aria-modal="true" aria-label="Photo viewer" onClick="{{ lbBackdrop }}" style="position: fixed; left: 0; top: 0; right: 0; bottom: 0; z-index: 60; box-sizing: border-box; padding: 80px clamp(16px, 6.67vw, 96px) 64px; background: rgba(10, 13, 20, 0.94); display: flex; align-items: center; justify-content: center">
+<img src="{{ lbSrc }}" alt="{{ lbAlt }}" onClick="{{ lbNext }}" style="max-width: 100%; max-height: 100%; object-fit: contain; display: block; cursor: pointer">
+<button type="button" class="fw-lbctl" onClick="{{ lbClose }}" aria-label="Close photo viewer" style="position: absolute; top: 16px; right: 16px; width: 48px; height: 48px; padding: 0; border: 0; border-radius: 0; background: #af272f; color: #ffffff; display: flex; align-items: center; justify-content: center; cursor: pointer"><svg width="18" height="18" viewBox="0 0 18 18" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M2 2l14 14M16 2L2 16"></path></svg></button>
+<sc-if value="{{ lbMulti }}" hint-placeholder-val="{{ true }}">
+<button type="button" class="fw-lbctl" onClick="{{ lbPrev }}" aria-label="Previous photo" style="position: absolute; left: clamp(8px, 1.67vw, 24px); top: 50%; margin-top: -24px; width: 48px; height: 48px; padding: 0; border: 0; border-radius: 0; background: #af272f; color: #ffffff; display: flex; align-items: center; justify-content: center; cursor: pointer"><svg width="12" height="22" viewBox="0 0 12 22" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M11 1L1 11l10 10"></path></svg></button>
+<button type="button" class="fw-lbctl" onClick="{{ lbNext }}" aria-label="Next photo" style="position: absolute; right: clamp(8px, 1.67vw, 24px); top: 50%; margin-top: -24px; width: 48px; height: 48px; padding: 0; border: 0; border-radius: 0; background: #af272f; color: #ffffff; display: flex; align-items: center; justify-content: center; cursor: pointer"><svg width="12" height="22" viewBox="0 0 12 22" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M1 1l10 10L1 21"></path></svg></button>
+</sc-if>
+<p aria-live="polite" style="position: absolute; left: 0; right: 0; bottom: 20px; margin: 0; text-align: center; font-size: 13px; line-height: 16px; font-weight: 700; letter-spacing: 0.2em; color: #ffffff">{{ lbCount }}</p>
+</div>
+</sc-if>
+</div>
+</template>
+<script src="js/dc-lite.js?v=e11341db"></script>
+<script>
+class Component extends DCLogic {
+  constructor(props) {
+    super(props);
+    this.formData = {};
+    this.contactBg = null;
+    this.setContactBg = (el) => { this.contactBg = el; this.parallax && this.parallax(); };
+    this.parallax = () => { const img = this.contactBg; if (!img || !img.parentElement) return; const r = img.parentElement.getBoundingClientRect(); const vh = window.innerHeight || 800; const p = (r.top + r.height / 2 - vh / 2) / (vh + r.height); img.style.transform = 'translate3d(0,' + (p * r.height * 0.5).toFixed(1) + 'px,0)'; };
+    this.onParallax = () => { if (this.pxRaf) return; this.pxRaf = requestAnimationFrame(() => { this.pxRaf = 0; this.parallax(); }); };
+    this.ctaBg = null; this.setCtaBg = (el) => { this.ctaBg = el; this.ctaPx(); }; this.ctaPx = () => { const img = this.ctaBg; if (!img || !img.parentElement) return; const r = img.parentElement.getBoundingClientRect(); const vh = window.innerHeight || 800; const p = (r.top + r.height / 2 - vh / 2) / (vh + r.height); img.style.transform = 'translate3d(0,' + (p * r.height * 0.36).toFixed(1) + 'px,0)'; }; const pxBase = this.parallax; this.parallax = () => { pxBase(); this.ctaPx(); };
+    this.formGo = (step) => { clearTimeout(this.formT); this.setState({ formFade: true }); this.formT = setTimeout(() => this.setState({ formStep: step, formFade: false }), 300); };
+    this.formGrab = (el) => { const form = el && (el.form || (el.closest && el.closest('form')) || el); try { new FormData(form).forEach((v, k) => { this.formData[k] = v; }); } catch (err) {} };
+    this.state = { lb: -1 };
+  }
+  homes() {
+    return {"tl": [{"src": "assets/a6fac6c764cc888749556181f4b10b1d.jpg", "alt": "A light blue single-story modular home with a blue metal roof and covered patio on open range near Twin Lakes, with the mountains behind"}, {"src": "assets/2367a522004d6c56c7147fa739911e02.jpg", "alt": "The home's covered patio and sliding door under a blue sky, with the mountains beyond"}, {"src": "assets/bd828bccfad0272ab1d967a53bef4dc5.jpg", "alt": "The long side of the home and its covered porch, with a snowcapped peak in the distance"}, {"src": "assets/b38a8cd53cfc6338132a658eff341966.jpg", "alt": "The home's gable end and side porch under storm clouds"}, {"src": "assets/a8eed501eea4e47209fbf75bec7c2a3b.jpg", "alt": "The full length of the home with its blue metal roof and the hills behind"}, {"src": "assets/5b0e789622e43509d851089a3f6e38d5.jpg", "alt": "The L-shaped covered patio with a concrete slab edged in river rock"}, {"src": "assets/e072451c5806da4867bfae93ba165557.jpg", "alt": "A snowcapped peak seen past the side of the home"}, {"src": "assets/999ec225ea45a91c1025e5e0fea061e2.jpg", "alt": "The open living area with wood-look floors and windows facing the range"}, {"src": "assets/17c586b29917c75af20594603548f0ef.jpg", "alt": "Kitchen with gray shaker cabinets, black appliances and white counters"}, {"src": "assets/084d7be5c29ec86dec33a05f7fdb3e64.jpg", "alt": "The kitchen island looking across the living room to the windows"}, {"src": "assets/07649f3ad9dbd2565256b6942492217d.jpg", "alt": "A snowcapped peak framed by a bedroom window"}, {"src": "assets/2286554da1924fc7aa25adc4d6308ee5.jpg", "alt": "A bedroom with a ceiling fan and windows facing the hills"}, {"src": "assets/07b88030b9293f870a86e8de282423e2.jpg", "alt": "Bathroom with a gray double vanity, black fixtures and a tub-shower"}, {"src": "assets/274178de2f68c431212dd6e529549f3f.jpg", "alt": "A bathroom vanity beside a window looking out to the mountains"}, {"src": "assets/98ad177ec78cf9f4ae4fbd2e8613bb9b.jpg", "alt": "Drone view of set day: modules staged on open range with the crane and snowy peaks beyond"}, {"src": "assets/a48d634cc1a1645ee5e3fb3ed27de596.jpg", "alt": "Drone view of the crane setting the home, with the snow-covered range behind"}, {"src": "assets/61bdd6297e4229549970bdf8d7bc6fc7.jpg", "alt": "High drone view of the set across the valley floor"}, {"src": "assets/ecdba17d3c976228574fb1a7c80e4360.jpg", "alt": "The crane stands ready beside the first module in early light"}, {"src": "assets/228984cb353bc6978e70c5920fb15f54.jpg", "alt": "The crane lifts a module on its red spreader bar as the crew guides it in"}, {"src": "assets/41f792c9d9c27f6f0618eed08c63bb10.jpg", "alt": "A module rises off its delivery trailer"}, {"src": "assets/65f469690a4a2fd8f93a3181b0d3192d.jpg", "alt": "Crew members guide a module onto its foundation"}, {"src": "assets/57db9d9272681d816b2f32a4ea08db46.jpg", "alt": "A Fading West crew member watches a module swing into place"}, {"src": "assets/e650ceb3683419b022706b7723e773e3.jpg", "alt": "The crane lowers a module against the morning sun"}], "bv": [{"src": "assets/29e989cd317f79665e8fe25c095b3b0f.jpg", "alt": "A blue single-story modular home with a red front door and a new concrete stoop in Buena Vista"}, {"src": "assets/bbc96fb26d0b3e99bfdf63cc4088e955.jpg", "alt": "The home's front gable and covered entry with the red door"}, {"src": "assets/d691a65af673ffc59e6557f08a0a70fd.jpg", "alt": "A new concrete walk leading to the back of the home and its large window"}, {"src": "assets/17455d79e5788f4e7cee889bf9815841.jpg", "alt": "The back of the home and its sliding door under a bright winter sky"}, {"src": "assets/b268283c8a0c36502c8381b4377c69db.jpg", "alt": "The rear patio and sliding door below the home's shed-roof gable"}, {"src": "assets/f74a2c84afcdc27f36669de85b253314.jpg", "alt": "The side of the home with the detached garage and mountains behind"}, {"src": "assets/617f766bac900f3e00e1539b35b3a3e1.jpg", "alt": "The detached two-car garage with the home behind it"}, {"src": "assets/5901fdd98a3e655f01d61fcc1cabdf78.jpg", "alt": "The blue detached garage with a two-car door and a red side door"}, {"src": "assets/26cbcaedb1d3a89dbce812887fbce028.jpg", "alt": "Kitchen with white shaker cabinets, stainless appliances and pendant lights"}, {"src": "assets/65dc839d73b4392405e9aebf374edad7.jpg", "alt": "The red front door opening to the kitchen and living area"}, {"src": "assets/d8e35b5ebda16635bd528fdb6e99d7a4.jpg", "alt": "Open living room and kitchen with wood-look floors"}, {"src": "assets/265088c3fb0990fbc976db464f8eadc0.jpg", "alt": "The living room looking toward the kitchen"}, {"src": "assets/948edf51f1dd44f15fa98b1478b0ad7a.jpg", "alt": "A sunny bedroom with a large window"}, {"src": "assets/3e5272cc0096d56e7a39ddc951bd88b7.jpg", "alt": "A bedroom with a walk-in closet"}, {"src": "assets/65a1f0d4b46ee019bc1c87faa9efc8c3.jpg", "alt": "Bathroom with a white vanity, black fixtures and a tub-shower"}, {"src": "assets/30b9c15347c928764010cdae740dfa3b.jpg", "alt": "Bathroom with grab bars, a long white vanity and a wide mirror"}, {"src": "assets/42e8120b8ed66e27a772a7231b8814dc.jpg", "alt": "Bathroom with a walk-in shower, grab bar and a double vanity"}], "hr": [{"src": "assets/20cc5ce3c499be03e4686d6d58f7f23e.jpg", "alt": "A dark blue modular home with a covered porch among aspens in the snow near Hartsel"}, {"src": "assets/d23d5634c8c78586ddc2da10ff336d06.jpg", "alt": "The finished dark blue home and its covered porch in the snow, with a pine beside it"}, {"src": "assets/5f45fe0bdf19ad46cc7b52c3917fdab3.jpg", "alt": "A crane sets a module among snowy aspens and pines near Hartsel"}]};
+  }
+  homeCaps() {
+    return {"tl": ["Completed", "Completed", "Completed", "Completed", "Completed", "Completed", "Completed", "Completed", "Completed", "Completed", "Completed", "Completed", "Completed", "Completed", "Set day", "Set day", "Set day", "Set day", "Set day", "Set day", "Set day", "Set day", "Set day"], "bv": ["Completed", "Completed", "Completed", "Completed", "Completed", "Completed", "Completed", "Completed", "Completed", "Completed", "Completed", "Completed", "Completed", "Completed", "Completed", "Completed", "Completed"], "hr": ["Completed", "Completed", "Set day"]};
+  }
+  lbVals() {
+    const set = (this.state && this.state.lbSet) || 'tl';
+    const L = this.homes()[set] || [];
+    const i = (this.state && typeof this.state.lb === 'number') ? this.state.lb : -1;
+    const on = i >= 0 && i < L.length;
+    return {
+      lbShown: on, lbMulti: L.length > 1,
+      lbSrc: on ? L[i].src : '', lbAlt: on ? L[i].alt : '',
+      lbCount: on ? (i + 1) + ' / ' + L.length : '',
+      lbClose: () => this.setState({ lb: -1 }),
+      lbPrev: (e) => { if (e && e.stopPropagation) e.stopPropagation(); this.setState({ lb: (i - 1 + L.length) % L.length }); },
+      lbNext: (e) => { if (e && e.stopPropagation) e.stopPropagation(); this.setState({ lb: (i + 1) % L.length }); },
+      lbBackdrop: (e) => { if (e.target === e.currentTarget) this.setState({ lb: -1 }); }
+    };
+  }
+  _baseVals() {
+    return { ...this.lbVals() };
+  }
+  _baseDidMount() {
+    this.onKey = (e) => {
+      const L = this.homes()[(this.state && this.state.lbSet) || 'tl'] || [];
+      const n = L.length;
+      const i = (this.state && typeof this.state.lb === 'number') ? this.state.lb : -1;
+      if (i < 0) return;
+      if (e.key === 'Escape') this.setState({ lb: -1 });
+      else if (e.key === 'ArrowRight') this.setState({ lb: (i + 1) % n });
+      else if (e.key === 'ArrowLeft') this.setState({ lb: (i - 1 + n) % n });
+    };
+    window.addEventListener('keydown', this.onKey);
+  }
+  _baseWillUnmount() {
+    window.removeEventListener('keydown', this.onKey);
+  }
+
+  contactVals() {
+    return { contactBgRef: this.setContactBg, ctaBgRef: this.setCtaBg, formStep1: (this.state.formStep || 1) === 1, formStep2: this.state.formStep === 2, formStep3: this.state.formStep === 3, formFirst: (this.formData && this.formData.first_name) || 'there', formNext: (e) => { if (e && e.preventDefault) e.preventDefault(); if (e && e.currentTarget) this.formGrab(e.currentTarget); this.formGo(2); }, formSend: (e) => { if (e && e.preventDefault) e.preventDefault(); if (e && e.currentTarget) this.formGrab(e.currentTarget); this.formGo(3); }, formBack: () => this.formGo(1), formOpacity: this.state.formFade ? '0' : '1' };
+  }
+  galVals(key) {
+    const L = this.homes()[key], n = L.length, st = this.state || {};
+    const i = Math.min(st['g_' + key] || 0, n - 1), p = L[i] || {};
+    const pv = L[typeof st['gp_' + key] === 'number' ? st['gp_' + key] : i] || p;
+    const caps = this.homeCaps()[key] || [];
+    const v = {};
+    v[key + 'Src'] = p.src; v[key + 'Prev'] = pv.src; v[key + 'Alt'] = p.alt || '';
+    v[key + 'Anim'] = st['gf_' + key] ? 'fwcGxA' : 'fwcGxB';
+    v[key + 'Cap'] = caps[i] || ''; v[key + 'Count'] = (i + 1) + ' / ' + n;
+    v[key + 'Open'] = () => this.setState({ lbSet: key, lb: i });
+    v[key + 'RailRef'] = (el) => { this.rails = this.rails || {}; this.rails[key] = el; };
+    L.forEach((_, k) => { v[key + 'On' + k] = String(k === i); v[key + 'Go' + k] = () => this.gGo(key, k); });
+    return v;
+  }
+  gGo(key, k) {
+    const st = this.state || {}, cur = st['g_' + key] || 0; if (k === cur) return;
+    const next = {}; next['gp_' + key] = cur; next['g_' + key] = k; next['gf_' + key] = !st['gf_' + key];
+    this.setState(next);
+    const rail = this.rails && this.rails[key]; if (!rail) return;
+    const b = rail.children[k]; if (!b) return;
+    rail.scrollTo({ left: b.offsetLeft - rail.clientWidth / 2 + b.offsetWidth / 2, behavior: 'smooth' });
+  }
+  gPreload() { const H = this.homes(); Object.keys(H).forEach((k) => H[k].slice(0, 4).forEach((p) => { const im = new Image(); im.src = p.src; })); }
+  renderVals() {
+    return Object.assign({}, this._baseVals(), this.contactVals(), this.galVals('tl'), this.galVals('bv'), this.galVals('hr'));
+  }
+  componentDidMount() {
+    if (this._baseDidMount) this._baseDidMount();
+    this.gPreload();
+    window.addEventListener('scroll', this.onParallax, { passive: true }); window.addEventListener('resize', this.onParallax); this.onParallax();
+  }
+  componentWillUnmount() {
+    if (this._baseWillUnmount) this._baseWillUnmount();
+    window.removeEventListener('scroll', this.onParallax); window.removeEventListener('resize', this.onParallax); clearTimeout(this.formT);
+  }
+}
+DCLite.mount(Component, document.getElementById('page'), document.getElementById('app'));
+</script>
+</body>
+</html>

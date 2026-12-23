@@ -5,7 +5,7 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Portfolio · Fading West Construction</title>
 <link rel="stylesheet" href="css/tokens.css?v=e11341db">
-<link rel="stylesheet" href="css/fwc.css?v=730e9e50">
+<link rel="stylesheet" href="css/fwc.css?v=81723df8">
 <link href="https://fonts.googleapis.com/css2?family=Saira:wght@400;700;800&amp;family=Montserrat:wght@400;700;800&amp;display=swap" rel="stylesheet">
 <style>
 body{margin:0}
@@ -14,7 +14,6 @@ body{margin:0}
 <body>
 <div id="app"></div>
 <template id="page">
-
 <div class="fwc" style="width: 100%; min-width: 0; background: #ffffff; font-family: Montserrat, Arial, Helvetica, sans-serif; color: #414140">
 <div id="top" class="fwc-onpanel" style="position: relative; overflow: hidden; background: #161d30">
 <img ref="{{ contactBgRef }}" class="fwc-heroimg fwc-px-hero" src="assets/1c70eb27200762a96224fd5a48f84ec7.jpg" alt="Three oversize loads carrying home modules follow a curve on U.S. 550 toward Silverton" style="position: absolute; top: -25%; left: 0; width: 100%; height: 150%; object-fit: cover; object-position: 60% 42%; display: block; will-change: transform">
@@ -73,13 +72,29 @@ body{margin:0}
 <span class="fwc-pc-media"><img src="assets/ced7699e8c3571ff582e207e87f9578c.jpg" alt="An Anvil Townhomes four-plex in green, sage, brown and charcoal siding below a snowy peak in Silverton" loading="lazy" style="position: absolute; left: 0; top: 0; width: 100%; height: 100%; object-fit: cover; object-position: center; display: block"></span>
 <span class="fwc-pc-body"><h3 class="fwc-pc-title">Anvil Townhomes</h3><span class="fwc-pc-eyebrow">Affordable for-sale · Silverton</span><span class="fwc-pc-desc">Affordable townhomes with the Silverton Housing Authority, delivered over U.S. 550.</span><span class="fwc-pc-stat"><span class="fwc-pc-num">9</span><span class="fwc-pc-label">Affordable homes</span></span></span>
 </a></li></sc-if>
-<sc-if value="{{show.sfh}}" hint-placeholder-val="{{ true }}"><li class="fwc-pc-li"><a href="https://fadingwest.com/projects" class="fw-card fwc-pc">
-<span class="fwc-pc-media" data-ph="true"><svg width="28" height="28" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M3 7h4l2-3h6l2 3h4v13H3z" stroke="#414140" stroke-width="1.6"></path><circle cx="12" cy="13" r="4" stroke="#414140" stroke-width="1.6"></circle></svg><span style="font-size: 12px; line-height: 1.5; font-weight: 700; letter-spacing: 0.14em; text-transform: uppercase; color: #414140">Photo · single-family home</span></span>
-<span class="fwc-pc-body"><h3 class="fwc-pc-title">Single-family homes</h3><span class="fwc-pc-eyebrow">Single-family · [Location]</span><span class="fwc-pc-desc">[Add 2–3 projects: town · homes]</span><span class="fwc-pc-stat"><span class="fwc-pc-num">[#]</span><span class="fwc-pc-label">[Stat label]</span></span></span>
+<sc-if value="{{show.tl}}" hint-placeholder-val="{{ true }}"><li class="fwc-pc-li"><a href="single-family-homes.html#twin-lakes" class="fw-card fwc-pc">
+<span class="fwc-pc-media"><img src="assets/a6fac6c764cc888749556181f4b10b1d.jpg" alt="A light blue single-story modular home with a blue metal roof and covered patio on open range near Twin Lakes, with the mountains behind" loading="lazy" style="position: absolute; left: 0; top: 0; width: 100%; height: 100%; object-fit: cover; object-position: center; display: block"></span>
+<span class="fwc-pc-body"><h3 class="fwc-pc-title">Twin Lakes Modular Home</h3><span class="fwc-pc-eyebrow">Single-family · Twin Lakes</span><span class="fwc-pc-desc">A single-story modular home set on open range below the Sawatch Range.</span><span class="fwc-pc-stat"><span class="fwc-pc-num">1</span><span class="fwc-pc-label">Single-family home</span></span></span>
 </a></li></sc-if>
-<sc-if value="{{show.trad}}" hint-placeholder-val="{{ true }}"><li class="fwc-pc-li"><a href="https://fadingwest.com/projects" class="fw-card fwc-pc">
-<span class="fwc-pc-media" data-ph="true"><svg width="28" height="28" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M3 7h4l2-3h6l2 3h4v13H3z" stroke="#414140" stroke-width="1.6"></path><circle cx="12" cy="13" r="4" stroke="#414140" stroke-width="1.6"></circle></svg><span style="font-size: 12px; line-height: 1.5; font-weight: 700; letter-spacing: 0.14em; text-transform: uppercase; color: #414140">Photo · stick-built garage</span></span>
-<span class="fwc-pc-body"><h3 class="fwc-pc-title">GARAGES &amp; ADUS</h3><span class="fwc-pc-eyebrow">Garages &amp; ADUs · [Location]</span><span class="fwc-pc-desc">[Add examples: stick-built garages &amp; ADUs]</span><span class="fwc-pc-stat"><span class="fwc-pc-num">[#]</span><span class="fwc-pc-label">[Stat label]</span></span></span>
+<sc-if value="{{show.bvh}}" hint-placeholder-val="{{ true }}"><li class="fwc-pc-li"><a href="single-family-homes.html#buena-vista" class="fw-card fwc-pc">
+<span class="fwc-pc-media"><img src="assets/29e989cd317f79665e8fe25c095b3b0f.jpg" alt="A blue single-story modular home with a red front door and a new concrete stoop in Buena Vista" loading="lazy" style="position: absolute; left: 0; top: 0; width: 100%; height: 100%; object-fit: cover; object-position: center; display: block"></span>
+<span class="fwc-pc-body"><h3 class="fwc-pc-title">Buena Vista Modular Home</h3><span class="fwc-pc-eyebrow">Single-family · Buena Vista</span><span class="fwc-pc-desc">A single-story modular home with a detached two-car garage.</span><span class="fwc-pc-stat"><span class="fwc-pc-num">1</span><span class="fwc-pc-label">Single-family home</span></span></span>
+</a></li></sc-if>
+<sc-if value="{{show.lake}}" hint-placeholder-val="{{ true }}"><li class="fwc-pc-li"><a href="lake-street-duplex.html" class="fw-card fwc-pc">
+<span class="fwc-pc-media"><img src="assets/b5f933a5a4f69ded88b33d1e26f6f398.jpg" alt="The Lake Street duplex: two units with brick lower floors, white upper floors, timber-post porches and balconies" loading="lazy" style="position: absolute; left: 0; top: 0; width: 100%; height: 100%; object-fit: cover; object-position: center; display: block"></span>
+<span class="fwc-pc-body"><h3 class="fwc-pc-title">Lake Street Duplex</h3><span class="fwc-pc-eyebrow">Duplex · Buena Vista</span><span class="fwc-pc-desc">Two in-town homes with brick-faced lower floors, porches and balconies.</span><span class="fwc-pc-stat"><span class="fwc-pc-num">2</span><span class="fwc-pc-label">Homes</span></span></span>
+</a></li></sc-if>
+<sc-if value="{{show.hart}}" hint-placeholder-val="{{ true }}"><li class="fwc-pc-li"><a href="single-family-homes.html#hartsel" class="fw-card fwc-pc">
+<span class="fwc-pc-media"><img src="assets/20cc5ce3c499be03e4686d6d58f7f23e.jpg" alt="A dark blue modular home with a covered porch among aspens in the snow near Hartsel" loading="lazy" style="position: absolute; left: 0; top: 0; width: 100%; height: 100%; object-fit: cover; object-position: center; display: block"></span>
+<span class="fwc-pc-body"><h3 class="fwc-pc-title">Ranch of the Rockies</h3><span class="fwc-pc-eyebrow">Single-family · Hartsel</span><span class="fwc-pc-desc">A Fading West modular home in the Ranch of the Rockies subdivision (Democrat and Ouray models).</span><span class="fwc-pc-stat"><span class="fwc-pc-num">[#]</span><span class="fwc-pc-label">Modular homes</span></span></span>
+</a></li></sc-if>
+<sc-if value="{{show.gar}}" hint-placeholder-val="{{ true }}"><li class="fwc-pc-li"><a href="the-farm.html#gallery" class="fw-card fwc-pc">
+<span class="fwc-pc-media"><img src="assets/a1c5aa5b01d2035c08f5ba6464cdc6b5.jpg" alt="A white detached garage with a carriage-style door off the alley at The Farm" loading="lazy" style="position: absolute; left: 0; top: 0; width: 100%; height: 100%; object-fit: cover; object-position: center; display: block"></span>
+<span class="fwc-pc-body"><h3 class="fwc-pc-title">The Farm Garages</h3><span class="fwc-pc-eyebrow">Garages · Buena Vista</span><span class="fwc-pc-desc">Detached garages built on site for homes at The Farm.</span><span class="fwc-pc-stat"><span class="fwc-pc-num">[#]</span><span class="fwc-pc-label">Garages</span></span></span>
+</a></li></sc-if>
+<sc-if value="{{show.vfw}}" hint-placeholder-val="{{ true }}"><li class="fwc-pc-li"><a href="vfw-post-renovation.html" class="fw-card fwc-pc">
+<span class="fwc-pc-media"><img src="assets/b22d6b7e5c1debb30e949ad545f3c74e.jpg" alt="The renovated VFW post hall with new floors, a long bar and seating" loading="lazy" style="position: absolute; left: 0; top: 0; width: 100%; height: 100%; object-fit: cover; object-position: center; display: block"></span>
+<span class="fwc-pc-body"><h3 class="fwc-pc-title">VFW Post Renovation</h3><span class="fwc-pc-eyebrow">Commercial renovation · Buena Vista</span><span class="fwc-pc-desc">Interior renovation of a VFW post: new floor framing and flooring, a rebuilt bar, a tap wall and updated stairs and baths.</span><span class="fwc-pc-stat"><span class="fwc-pc-num">[#]</span><span class="fwc-pc-label">[Stat label]</span></span></span>
 </a></li></sc-if>
 </ul>
 
@@ -87,7 +102,7 @@ body{margin:0}
 </section>
 <section id="where" class="fwc-section fwc-map fwc-map--impact" aria-labelledby="where-h" style="padding-top: 0">
 <div class="fwc-map-inner">
-<div class="fwc-map-copy"><p class="fwc-map-eyebrow">ACROSS THE MOUNTAIN WEST</p><h2 id="where-h" class="fwc-map-h2">SEE OUR IMPACT</h2><div class="fwc-map-acc"><div class="fwc-map-item" data-on="{{ mapOn0 }}"><h3 class="fwc-map-h"><button type="button" id="map-btn-0" class="fwc-map-btn" aria-expanded="{{ mapOn0 }}" aria-controls="map-panel-0" onClick="{{ mapPick0 }}"><span class="fwc-map-caret" aria-hidden="true">▸</span><span class="fwc-map-name">Chaffee County</span></button></h3><div id="map-panel-0" class="fwc-map-panel" role="region" aria-labelledby="map-btn-0" aria-hidden="{{ mapHid0 }}"><ul class="fwc-map-list"><li><span class="fwc-map-town-name">Buena Vista</span><span class="fwc-map-projs"><a href="the-farm.html" tabindex="{{ mapTi0 }}">The Farm</a><a href="the-midland.html" tabindex="{{ mapTi0 }}">The Midland</a></span></li><li><span class="fwc-map-town-name">Poncha Springs</span><span class="fwc-map-projs"><a href="quartz-at-poncha-meadows.html" tabindex="{{ mapTi0 }}">Quartz at Poncha Meadows</a></span></li></ul></div></div><div class="fwc-map-item" data-on="{{ mapOn1 }}"><h3 class="fwc-map-h"><button type="button" id="map-btn-1" class="fwc-map-btn" aria-expanded="{{ mapOn1 }}" aria-controls="map-panel-1" onClick="{{ mapPick1 }}"><span class="fwc-map-caret" aria-hidden="true">▸</span><span class="fwc-map-name">Gunnison County</span></button></h3><div id="map-panel-1" class="fwc-map-panel" role="region" aria-labelledby="map-btn-1" aria-hidden="{{ mapHid1 }}"><ul class="fwc-map-list"><li><span class="fwc-map-town-name">Gunnison</span><span class="fwc-map-projs"><a href="sawtooth.html" tabindex="{{ mapTi1 }}">Sawtooth Phase I</a><a href="sawtooth.html#phase-ii" tabindex="{{ mapTi1 }}">Sawtooth Phase II</a></span></li></ul></div></div><div class="fwc-map-item" data-on="{{ mapOn2 }}"><h3 class="fwc-map-h"><button type="button" id="map-btn-2" class="fwc-map-btn" aria-expanded="{{ mapOn2 }}" aria-controls="map-panel-2" onClick="{{ mapPick2 }}"><span class="fwc-map-caret" aria-hidden="true">▸</span><span class="fwc-map-name">San Juan County</span></button></h3><div id="map-panel-2" class="fwc-map-panel" role="region" aria-labelledby="map-btn-2" aria-hidden="{{ mapHid2 }}"><ul class="fwc-map-list"><li><span class="fwc-map-town-name">Silverton</span><span class="fwc-map-projs"><a href="anvil-townhomes.html" tabindex="{{ mapTi2 }}">Anvil Townhomes</a></span></li></ul></div></div></div></div>
+<div class="fwc-map-copy"><p class="fwc-map-eyebrow">ACROSS THE MOUNTAIN WEST</p><h2 id="where-h" class="fwc-map-h2">SEE OUR IMPACT</h2><div class="fwc-map-acc"><div class="fwc-map-item" data-on="{{ mapOn0 }}"><h3 class="fwc-map-h"><button type="button" id="map-btn-0" class="fwc-map-btn" aria-expanded="{{ mapOn0 }}" aria-controls="map-panel-0" onClick="{{ mapPick0 }}"><span class="fwc-map-caret" aria-hidden="true">▸</span><span class="fwc-map-name">Chaffee County</span></button></h3><div id="map-panel-0" class="fwc-map-panel" role="region" aria-labelledby="map-btn-0" aria-hidden="{{ mapHid0 }}"><ul class="fwc-map-list"><li><span class="fwc-map-town-name">Buena Vista</span><span class="fwc-map-projs"><a href="the-farm.html" tabindex="{{ mapTi0 }}">The Farm</a><a href="the-midland.html" tabindex="{{ mapTi0 }}">The Midland</a><a href="lake-street-duplex.html" tabindex="{{ mapTi0 }}">Lake Street Duplex</a><a href="vfw-post-renovation.html" tabindex="{{ mapTi0 }}">VFW Post 1166</a><a href="single-family-homes.html#buena-vista" tabindex="{{ mapTi0 }}">Buena Vista Single-Family Home</a></span></li><li><span class="fwc-map-town-name">Poncha Springs</span><span class="fwc-map-projs"><a href="quartz-at-poncha-meadows.html" tabindex="{{ mapTi0 }}">Quartz Properties</a></span></li></ul></div></div><div class="fwc-map-item" data-on="{{ mapOn1 }}"><h3 class="fwc-map-h"><button type="button" id="map-btn-1" class="fwc-map-btn" aria-expanded="{{ mapOn1 }}" aria-controls="map-panel-1" onClick="{{ mapPick1 }}"><span class="fwc-map-caret" aria-hidden="true">▸</span><span class="fwc-map-name">Gunnison County</span></button></h3><div id="map-panel-1" class="fwc-map-panel" role="region" aria-labelledby="map-btn-1" aria-hidden="{{ mapHid1 }}"><ul class="fwc-map-list"><li><span class="fwc-map-town-name">Gunnison</span><span class="fwc-map-projs"><a href="sawtooth.html" tabindex="{{ mapTi1 }}">Sawtooth Phase I</a><a href="sawtooth.html#phase-ii" tabindex="{{ mapTi1 }}">Sawtooth Phase II</a></span></li></ul></div></div><div class="fwc-map-item" data-on="{{ mapOn2 }}"><h3 class="fwc-map-h"><button type="button" id="map-btn-2" class="fwc-map-btn" aria-expanded="{{ mapOn2 }}" aria-controls="map-panel-2" onClick="{{ mapPick2 }}"><span class="fwc-map-caret" aria-hidden="true">▸</span><span class="fwc-map-name">San Juan County</span></button></h3><div id="map-panel-2" class="fwc-map-panel" role="region" aria-labelledby="map-btn-2" aria-hidden="{{ mapHid2 }}"><ul class="fwc-map-list"><li><span class="fwc-map-town-name">Silverton</span><span class="fwc-map-projs"><a href="anvil-townhomes.html" tabindex="{{ mapTi2 }}">Anvil Townhomes</a></span></li></ul></div></div><div class="fwc-map-item" data-on="{{ mapOn3 }}"><h3 class="fwc-map-h"><button type="button" id="map-btn-3" class="fwc-map-btn" aria-expanded="{{ mapOn3 }}" aria-controls="map-panel-3" onClick="{{ mapPick3 }}"><span class="fwc-map-caret" aria-hidden="true">▸</span><span class="fwc-map-name">Lake County</span></button></h3><div id="map-panel-3" class="fwc-map-panel" role="region" aria-labelledby="map-btn-3" aria-hidden="{{ mapHid3 }}"><ul class="fwc-map-list"><li><span class="fwc-map-town-name">Twin Lakes</span><span class="fwc-map-projs"><a href="single-family-homes.html#twin-lakes" tabindex="{{ mapTi3 }}">Twin Lakes Modular Home</a></span></li></ul></div></div><div class="fwc-map-item" data-on="{{ mapOn4 }}"><h3 class="fwc-map-h"><button type="button" id="map-btn-4" class="fwc-map-btn" aria-expanded="{{ mapOn4 }}" aria-controls="map-panel-4" onClick="{{ mapPick4 }}"><span class="fwc-map-caret" aria-hidden="true">▸</span><span class="fwc-map-name">Park County</span></button></h3><div id="map-panel-4" class="fwc-map-panel" role="region" aria-labelledby="map-btn-4" aria-hidden="{{ mapHid4 }}"><ul class="fwc-map-list"><li><span class="fwc-map-town-name">Hartsel</span><span class="fwc-map-projs"><a href="single-family-homes.html#hartsel" tabindex="{{ mapTi4 }}">Ranch of the Rockies</a></span></li></ul></div></div></div></div>
 <div class="fwc-map-art"><div class="fwc-map-gmap fwc-map-live"><img src="assets/6d1c0068b9f1053964cf596c7aede1a9.jpg" alt="" aria-hidden="true" loading="lazy"><iframe src="https://www.google.com/maps/d/embed?mid=1H_3Q359gfHA6kIkztScoyot9CbN0VOQ" title="Fading West Construction project map" loading="lazy" allowfullscreen referrerpolicy="no-referrer-when-downgrade"></iframe><a class="fwc-map-open" href="https://www.google.com/maps/d/viewer?mid=1H_3Q359gfHA6kIkztScoyot9CbN0VOQ" target="_blank" rel="noopener">Open in Google Maps<span aria-hidden="true">↗</span></a></div></div>
 </div>
 </section>
@@ -118,7 +133,7 @@ body{margin:0}
 <div style="display: flex; flex-direction: column; gap: 4px; max-width: 440px">
 <a class="fwc-panel-link" href="tel:" style="display: inline-flex; align-items: center; align-self: flex-start; gap: 8px; min-height: 32px; font-size: 13px; font-weight: 700; letter-spacing: 0.16em">[FWC phone]</a>
 <a class="fwc-panel-link" href="mailto:" style="display: inline-flex; align-items: center; align-self: flex-start; gap: 8px; min-height: 32px; font-size: 13px; font-weight: 700; letter-spacing: 0.16em">[FWC email]</a>
-<a class="fwc-panel-link" href="https://fadingwest.com" style="display: inline-flex; align-items: center; align-self: flex-start; min-height: 32px; font-size: 13px; font-weight: 700; letter-spacing: 0.16em; text-transform: uppercase">FADINGWEST.com</a>
+<p class="fwc-ft-addr" style="margin: 0; display: inline-flex; align-items: center; align-self: flex-start; min-height: 32px; font-size: 13px; line-height: 1.4; font-weight: 400; letter-spacing: 0.04em; color: #d9d9d6">1950 McCormick Place,<br>Buena Vista, CO 81211</p>
 </div>
 </div>
 <div style="display: flex; flex-direction: column; align-items: flex-start; gap: 4px">
@@ -136,7 +151,7 @@ body{margin:0}
 </div>
 </div>
 <div style="border-top: 1px solid #2c3550">
-<p style="max-width: 1200px; margin: 0 auto; padding: 18px clamp(20px, 4vw, 48px); box-sizing: border-box; font-size: 12px; line-height: 1.55; color: #9094a2">Fading West Construction is a licensed general contractor and the construction team of Fading West, headquartered in Buena Vista, Colorado. © 2026 Fading West</p>
+<p style="max-width: 1200px; margin: 0 auto; padding: 18px clamp(20px, 4vw, 48px); box-sizing: border-box; font-size: 12px; line-height: 1.55; color: #9094a2">Fading West Construction is a licensed general contractor and the construction team of Fading West, headquartered in Buena Vista, Colorado. © 2026 Fading West · <a href="https://fadingwest.com" style="color: #d9d9d6; text-decoration: underline; text-underline-offset: 2px">fadingwest.com</a></p>
 </div>
 </footer>
 </div>
@@ -159,7 +174,7 @@ class Component extends DCLogic {
   _baseDidMount() {
     this.readHash = () => {
       const h = window.location.hash || '';
-      const m = /filter=(all|aff|sf|mf|com)/.exec(h), l = /loc=(all|bv|gun|ps|sil)/.exec(h);
+      const m = /filter=(all|aff|sf|mf|com)/.exec(h), l = /loc=(all|bv|gun|har|ps|sil|tl)/.exec(h);
       if (!m && !l) return;
       const next = {}; if (m) next.filter = m[1]; if (l) next.loc = l[1];
       this.setState(next);
@@ -176,9 +191,9 @@ class Component extends DCLogic {
   }
   _baseVals() {
     const filter = this.state.filter;
-    const cats = {"farm": ["sf", "mf"], "poncha": ["sf"], "saw1": ["sf", "aff"], "saw2": ["mf", "aff"], "midland": ["mf", "aff", "com"], "anvil": ["sf", "aff"], "sfh": ["sf"], "trad": ["com"]};
+    const cats = {"farm": ["sf", "mf"], "poncha": ["sf"], "saw1": ["sf", "aff"], "saw2": ["mf", "aff"], "midland": ["mf", "aff", "com"], "anvil": ["sf", "aff"], "tl": ["sf"], "bvh": ["sf"], "lake": ["mf"], "hart": ["sf"], "gar": ["com"], "vfw": ["com"]};
     const loc = this.state.loc || 'all';
-    const locs = {"farm": "bv", "poncha": "ps", "saw1": "gun", "saw2": "gun", "midland": "bv", "anvil": "sil", "sfh": "", "trad": ""};
+    const locs = {"farm": "bv", "poncha": "ps", "saw1": "gun", "saw2": "gun", "midland": "bv", "anvil": "sil", "tl": "tl", "bvh": "bv", "lake": "bv", "hart": "har", "gar": "bv", "vfw": "bv"};
     const show = {};
     Object.keys(cats).forEach((k) => { show[k] = (filter === 'all' || cats[k].indexOf(filter) !== -1) && (loc === 'all' || locs[k] === loc); });
     const noResults = !Object.keys(show).some((k) => show[k]);
@@ -194,7 +209,7 @@ class Component extends DCLogic {
       pick: () => this.setState({ filter: id, menu: null })
     }));
     const locChips = [
-      ['all', 'All Locations'], ['bv', 'Buena Vista'], ['gun', 'Gunnison'], ['ps', 'Poncha Springs'], ['sil', 'Silverton']
+      ['all', 'All Locations'], ['bv', 'Buena Vista'], ['gun', 'Gunnison'], ['har', 'Hartsel'], ['ps', 'Poncha Springs'], ['sil', 'Silverton'], ['tl', 'Twin Lakes']
     ].map(([id, label]) => ({
       label,
       pressed: loc === id ? 'true' : 'false',
@@ -202,7 +217,7 @@ class Component extends DCLogic {
       pick: () => this.setState({ loc: id, menu: null })
     }));
     const typeNames = { all: 'All project types', aff: 'Affordable & Workforce', sf: 'Single-Family', mf: 'Multifamily', com: 'Commercial & Traditional' };
-    const locNames = { all: 'All locations', bv: 'Buena Vista', gun: 'Gunnison', ps: 'Poncha Springs', sil: 'Silverton' };
+    const locNames = { all: 'All locations', bv: 'Buena Vista', gun: 'Gunnison', har: 'Hartsel', ps: 'Poncha Springs', sil: 'Silverton', tl: 'Twin Lakes' };
     const menu = this.state.menu || null;
     return { show, chips, locChips, noResults, clearFilters: () => this.setState({ filter: 'all', loc: 'all' }),
       typeLabel: typeNames[filter] || 'All project types', typeIcon: typeIcons[filter] || '', typeHasIcon: !!typeIcons[filter], typeNoIcon: !typeIcons[filter], locLabel: locNames[loc] || 'All locations',
@@ -216,7 +231,7 @@ class Component extends DCLogic {
   }
   renderVals() {
     const c = this.state.mapCounty || 0;
-    return Object.assign({}, this._baseVals(), this.contactVals(), { mapOn0: c === 0 ? 'true' : 'false', mapHid0: c === 0 ? 'false' : 'true', mapTi0: c === 0 ? '0' : '-1', mapPick0: () => this.setState({ mapCounty: 0 }), mapOn1: c === 1 ? 'true' : 'false', mapHid1: c === 1 ? 'false' : 'true', mapTi1: c === 1 ? '0' : '-1', mapPick1: () => this.setState({ mapCounty: 1 }), mapOn2: c === 2 ? 'true' : 'false', mapHid2: c === 2 ? 'false' : 'true', mapTi2: c === 2 ? '0' : '-1', mapPick2: () => this.setState({ mapCounty: 2 }) });
+    return Object.assign({}, this._baseVals(), this.contactVals(), { mapOn0: c === 0 ? 'true' : 'false', mapHid0: c === 0 ? 'false' : 'true', mapTi0: c === 0 ? '0' : '-1', mapPick0: () => this.setState({ mapCounty: 0 }), mapOn1: c === 1 ? 'true' : 'false', mapHid1: c === 1 ? 'false' : 'true', mapTi1: c === 1 ? '0' : '-1', mapPick1: () => this.setState({ mapCounty: 1 }), mapOn2: c === 2 ? 'true' : 'false', mapHid2: c === 2 ? 'false' : 'true', mapTi2: c === 2 ? '0' : '-1', mapPick2: () => this.setState({ mapCounty: 2 }), mapOn3: c === 3 ? 'true' : 'false', mapHid3: c === 3 ? 'false' : 'true', mapTi3: c === 3 ? '0' : '-1', mapPick3: () => this.setState({ mapCounty: 3 }), mapOn4: c === 4 ? 'true' : 'false', mapHid4: c === 4 ? 'false' : 'true', mapTi4: c === 4 ? '0' : '-1', mapPick4: () => this.setState({ mapCounty: 4 }) });
   }
   componentDidMount() {
     if (this._baseDidMount) this._baseDidMount();

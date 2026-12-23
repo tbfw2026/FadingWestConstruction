@@ -1,0 +1,229 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Lake Street Duplex · Fading West Construction</title>
+<link rel="stylesheet" href="css/tokens.css?v=e11341db">
+<link rel="stylesheet" href="css/fwc.css?v=81723df8">
+<link href="https://fonts.googleapis.com/css2?family=Saira:wght@400;700;800&amp;family=Montserrat:wght@400;700;800&amp;display=swap" rel="stylesheet">
+<style>
+body{margin:0}
+</style>
+</head>
+<body>
+<div id="app"></div>
+<template id="page">
+<div class="fwc" style="width: 100%; min-width: 0; background: #ffffff; font-family: Montserrat, Arial, Helvetica, sans-serif; color: #414140">
+<div id="top" class="fwc-onpanel" style="position: relative; overflow: hidden; background: #202a44">
+<header class="fwc-header" style="position: relative; height: 104px; box-sizing: border-box; padding: 0 clamp(20px, 3.9%, 56px); display: flex; align-items: center; justify-content: space-between; gap: 16px; border-bottom: 1px solid rgba(255, 255, 255, 0.2)">
+<a href="index.html" aria-label="Fading West Construction home" style="display: block; line-height: 0"><img class="fwc-logo" src="assets/f367249da3cc8cdd2b1f529b7032669c.png" alt="Fading West Construction" style="height: 46px; width: auto; display: block"></a>
+<div style="display: flex; align-items: center; gap: clamp(16px, 3.6vw - 16px, 36px)">
+<nav class="fwc-navlinks" aria-label="Primary"><ul class="fw-navlist">
+<li><a class="fw-navitem" href="services.html">Services</a></li>
+<li><a class="fw-navitem" href="team.html">Team</a></li>
+<li><a class="fw-navitem" href="portfolio.html" aria-current="page">Portfolio</a></li>
+<li><a class="fw-navitem" href="press.html">Press</a></li>
+</ul></nav>
+<a class="fw-contact" href="#contact">START A PROJECT</a>
+</div>
+</header>
+<section class="fwc-ph fwc-ph--bottom">
+<div class="fwc-ph-panel">
+<h1 class="fwc-ph-title"><span class="fwc-ln" style="--i: 0"><span class="fwc-ln-in">Lake Street Duplex</span></span></h1>
+<div class="fwc-ph-rule" aria-hidden="true"></div>
+<p class="fwc-ph-stat"><span class="fwc-ph-num">2</span><span class="fwc-ph-label">Homes</span></p>
+<p class="fwc-ph-done"><span class="fwc-ph-label">Location</span><span class="fwc-ph-date">Buena Vista, CO</span></p>
+</div>
+<div class="fwc-ph-media"><img ref="{{ contactBgRef }}" class="fwc-ph-img" src="assets/2fdd54761ca128a28ed7499250df11a1.jpg" alt="The Lake Street duplex seen from across the street in Buena Vista, between a white farmhouse and a log cabin, under willow branches" style="position: absolute; left: 0; top: -25%; width: 100%; height: 150%; object-fit: cover; object-position: 50% 12%; display: block"></div>
+</section>
+</div>
+
+<section id="about" class="fwc-section" style="padding-top: 96px; padding-bottom: 64px; background: #ffffff">
+<div style="max-width: 1200px; margin: 0 auto; padding: 0 clamp(20px, 4vw, 48px); box-sizing: border-box; display: flex; flex-wrap: wrap; align-items: flex-start; gap: clamp(40px, 4.44vw, 64px)">
+<div style="flex: 3 1 460px; min-width: 0; display: flex; flex-direction: column; gap: 22px">
+<h2 style="margin: 0; font-size: 13px; line-height: 16px; font-weight: 700; letter-spacing: 0.2em; color: #af272f; text-transform: uppercase">About the project</h2>
+<p style="margin: 0; font-size: 18px; line-height: 1.7; color: #202a44; text-wrap: pretty">A two-home duplex on Lake Street in Buena Vista, with brick-faced lower floors and a timber porch and balcony for each home.</p>
+<p style="margin: 0; font-size: 16px; line-height: 1.75; color: #414140; text-wrap: pretty">Built on an in-town lot among older homes and log cabins, the duplex adds two homes to an established Buena Vista neighborhood.</p>
+</div>
+<aside class="fwc-summary" aria-label="Project summary" style="flex: 2 1 360px; min-width: 0; box-sizing: border-box; padding: clamp(28px, 3.06vw, 44px) clamp(24px, 2.78vw, 40px); background: #f4f4f3; display: flex; flex-direction: column; gap: 20px">
+<ul style="margin: 0; padding: 0; list-style: none; display: flex; flex-direction: column; gap: 12px; font-size: 15px; line-height: 1.6; color: #414140"><li style="padding-left: 4px"><strong style="font-weight: 700; color: #202a44">Project Type:</strong> Duplex (two homes)</li><li style="padding-left: 4px"><strong style="font-weight: 700; color: #202a44">Location:</strong> Buena Vista, Colorado</li><li style="padding-left: 4px"><strong style="font-weight: 700; color: #202a44">Construction:</strong> Fading West Construction</li><li style="padding-left: 4px"><strong style="font-weight: 700; color: #202a44">Construction Method:</strong> [confirm modular or site-built]</li><li style="padding-left: 4px"><strong style="font-weight: 700; color: #202a44">Project Status:</strong> Completed spring 2026 [confirm]</li></ul>
+</aside>
+</div>
+</section>
+<section id="gallery" class="fwc-gx" aria-label="Project photos">
+<div class="fwc-gx-stage">
+<img class="fwc-gx-back" src="{{ gPrev }}" alt="" aria-hidden="true">
+<button type="button" class="fwc-gx-main" onClick="{{ gOpen }}" aria-label="View larger photo: {{ gAlt }}"><img src="{{ gSrc }}" alt="{{ gAlt }}" style="animation-name: {{ gAnim }}"></button>
+<p class="fwc-gx-cap"><span class="fwc-gx-tag">{{ gCap }}</span><span class="fwc-gx-count">{{ gCount }}</span></p>
+</div>
+<div class="fwc-gx-strip">
+<div class="fwc-gx-rail" ref="{{ gRailRef }}" role="group" aria-label="Choose a photo"><button type="button" class="fwc-gx-thumb" data-on="{{ gOn0 }}" onClick="{{ gGo0 }}" aria-label="Show photo 1: The Lake Street duplex: two units with brick lower floors, white upper floors, timber-post porches and balconies"><img src="assets/b5f933a5a4f69ded88b33d1e26f6f398.jpg" alt="" loading="lazy"></button><button type="button" class="fwc-gx-thumb" data-on="{{ gOn1 }}" onClick="{{ gGo1 }}" aria-label="Show photo 2: The duplex from the street, between a log cabin and older homes in Buena Vista"><img src="assets/e7be01ee0c768f7adaa59bb432c4a33f.jpg" alt="" loading="lazy"></button><button type="button" class="fwc-gx-thumb" data-on="{{ gOn2 }}" onClick="{{ gGo2 }}" aria-label="Show photo 3: The duplex at an angle, with its white side wall and balconies"><img src="assets/6ede0d9ea39502229678e1caaed46b0e.jpg" alt="" loading="lazy"></button><button type="button" class="fwc-gx-thumb" data-on="{{ gOn3 }}" onClick="{{ gGo3 }}" aria-label="Show photo 4: Drone view of the duplex&#x27;s two porches and balconies"><img src="assets/b05adc9b1c008df96dccfbdfd8810229.jpg" alt="" loading="lazy"></button><button type="button" class="fwc-gx-thumb" data-on="{{ gOn4 }}" onClick="{{ gGo4 }}" aria-label="Show photo 5: The duplex framed by willow branches from across the street"><img src="assets/2fdd54761ca128a28ed7499250df11a1.jpg" alt="" loading="lazy"></button><button type="button" class="fwc-gx-thumb" data-on="{{ gOn5 }}" onClick="{{ gGo5 }}" aria-label="Show photo 6: One unit&#x27;s porch, balcony and brick entry"><img src="assets/04f48465d1915e943cb82b1c538f5e37.jpg" alt="" loading="lazy"></button><button type="button" class="fwc-gx-thumb" data-on="{{ gOn6 }}" onClick="{{ gGo6 }}" aria-label="Show photo 7: The duplex&#x27;s side and rear, with a balcony over each porch"><img src="assets/47875e9c142cc0307679c6e5c5515cde.jpg" alt="" loading="lazy"></button><button type="button" class="fwc-gx-thumb" data-on="{{ gOn7 }}" onClick="{{ gGo7 }}" aria-label="Show photo 8: The duplex from the street under a stormy sky, with a timber-post porch and balcony for each home"><img src="assets/25fd6e1154409f205567eb83bf96a0bb.jpg" alt="" loading="lazy"></button><button type="button" class="fwc-gx-thumb" data-on="{{ gOn8 }}" onClick="{{ gGo8 }}" aria-label="Show photo 9: The duplex under cottonwoods, with the Collegiate Peaks behind"><img src="assets/98d798cf120b97c7fe306aefb3df86c6.jpg" alt="" loading="lazy"></button><button type="button" class="fwc-gx-thumb" data-on="{{ gOn9 }}" onClick="{{ gGo9 }}" aria-label="Show photo 10: Aerial of Buena Vista with the Collegiate Peaks to the west"><img src="assets/db495923cad57fd85107b23cc6990dfa.jpg" alt="" loading="lazy"></button><button type="button" class="fwc-gx-thumb" data-on="{{ gOn10 }}" onClick="{{ gGo10 }}" aria-label="Show photo 11: Aerial of Buena Vista&#x27;s neighborhoods and the snowy peaks beyond"><img src="assets/05a6bdc3a60829b376554141b1459a7e.jpg" alt="" loading="lazy"></button><button type="button" class="fwc-gx-thumb" data-on="{{ gOn11 }}" onClick="{{ gGo11 }}" aria-label="Show photo 12: Aerial over Buena Vista toward the hills east of town"><img src="assets/d35350165d5186ee6faae3e004283bc4.jpg" alt="" loading="lazy"></button><button type="button" class="fwc-gx-thumb" data-on="{{ gOn12 }}" onClick="{{ gGo12 }}" aria-label="Show photo 13: The duplex during construction, with its porch posts going in"><img src="assets/054171e6083e7664b0233d8bdfed31f3.jpg" alt="" loading="lazy"></button><button type="button" class="fwc-gx-thumb" data-on="{{ gOn13 }}" onClick="{{ gGo13 }}" aria-label="Show photo 14: The duplex before final grading, with a plate compactor in the yard"><img src="assets/6f1cd69fe1f41b7c6277e0f5fdce286c.jpg" alt="" loading="lazy"></button></div>
+</div>
+</section>
+
+
+<nav aria-label="More projects" style="background: #ffffff; border-top: 1px solid #d9d9d6">
+<div style="max-width: 1200px; margin: 0 auto; padding: 0 clamp(20px, 4vw, 48px); box-sizing: border-box; display: grid; grid-template-columns: repeat(auto-fit, minmax(min(320px, 100%), 1fr))">
+<a href="portfolio.html#projects" class="fwc-morelink" style="box-sizing: border-box; padding: clamp(40px, 4.44vw, 64px) 16px; display: flex; align-items: center; justify-content: center; gap: 20px">
+<svg width="12" height="22" viewBox="0 0 12 22" fill="none" stroke="#af272f" stroke-width="2" aria-hidden="true" style="flex-shrink: 0"><path d="M11 1L1 11l10 10"></path></svg>
+<span style="display: flex; flex-direction: column; gap: 8px">
+<span style="font-size: 12px; line-height: 16px; font-weight: 700; letter-spacing: 0.2em; color: #af272f; text-transform: uppercase">Return to</span>
+<span class="fwc-morename" style="font-family: Saira, Impact, 'Arial Narrow', sans-serif; font-size: clamp(26px, 2.22vw, 32px); line-height: 1; font-weight: 800; color: #202a44; text-transform: uppercase">All projects</span>
+</span>
+</a>
+<a href="the-farm.html" class="fwc-morelink" style="box-sizing: border-box; padding: clamp(40px, 4.44vw, 64px) 16px; display: flex; align-items: center; justify-content: center; gap: 20px; text-align: right">
+<span style="display: flex; flex-direction: column; align-items: flex-end; gap: 8px"><span style="font-size: 12px; line-height: 16px; font-weight: 700; letter-spacing: 0.2em; color: rgb(175, 39, 47); text-transform: uppercase">Next project</span><span class="fwc-morename" style="font-family: Saira, Impact, &quot;Arial Narrow&quot;, sans-serif; font-size: clamp(26px, 2.22vw, 32px); line-height: 1; font-weight: 800; color: rgb(32, 42, 68); text-transform: uppercase">The Farm</span></span>
+<svg width="12" height="22" viewBox="0 0 12 22" fill="none" stroke="#af272f" stroke-width="2" aria-hidden="true" style="flex-shrink: 0"><path d="M1 1l10 10L1 21"></path></svg>
+</a>
+</div>
+</nav>
+
+<section id="contact" class="fwc-section fwc-onpanel" style="position: relative; overflow: hidden; isolation: isolate; background-color: #202a44; padding-top: 72px; padding-bottom: 72px">
+<img ref="{{ ctaBgRef }}" src="assets/b3ae7f1df1a82abe164884afe36993a9.jpg" alt="" aria-hidden="true" style="position: absolute; left: 0; top: -20%; width: 100%; height: 140%; object-fit: cover; object-position: center 35%; z-index: -2; pointer-events: none; will-change: transform">
+<div aria-hidden="true" style="position: absolute; inset: 0; z-index: -1; background: linear-gradient(180deg, rgba(32, 42, 68, 0.9) 0%, rgba(32, 42, 68, 0.7) 50%, rgba(32, 42, 68, 0.92) 100%); pointer-events: none"></div>
+<div style="max-width: 1200px; margin: 0 auto; padding: 0 clamp(20px, 4vw, 48px); box-sizing: border-box; display: flex; flex-direction: column; align-items: center; gap: 48px">
+<div style="max-width: 860px; min-width: 0; display: flex; flex-direction: column; align-items: center; text-align: center; gap: 18px">
+
+<h2 style="margin: 0; font-family: Saira, Impact, &quot;Arial Narrow&quot;, sans-serif; font-size: 40px; line-height: 1.05; font-weight: 800; text-transform: uppercase; color: #ffffff; text-wrap: balance; letter-spacing: 0px; font-style: normal">LET'S GET TO WORK</h2>
+<p style="margin: 0; max-width: 560px; font-size: 18px; line-height: 1.6; color: #d9d9d6; text-wrap: pretty">From raw land to walkthrough, modular or traditional, we'll map scope, schedule and budget.</p>
+</div>
+<div style="width: 100%; max-width: 640px; min-width: 0; display: flex; flex-direction: column; gap: 12px">
+<div style="transition: opacity 0.3s ease; opacity: {{ formOpacity }}"><sc-if value="{{ formStep1 }}" hint-placeholder-val="{{ true }}"><form class="fwc-form" action="#contact" method="post" aria-label="Start a project, step 1 of 2" onSubmit="{{ formNext }}" style="margin: 0; display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 14px 12px"><p style="grid-column: 1 / -1; margin: 0; font-size: 12px; line-height: 16px; font-weight: 700; letter-spacing: 0.2em; text-transform: uppercase; color: #bcbfc7">Step 1 of 2 · Your contact info</p><label for="fwc-first" style="display: flex; flex-direction: column; gap: 6px; font-size: 12px; line-height: 16px; font-weight: 700; letter-spacing: 0.14em; text-transform: uppercase; color: #ffffff">First name<input id="fwc-first" name="first_name" type="text" autocomplete="given-name" required="" class="fwc-field"></label><label for="fwc-last" style="display: flex; flex-direction: column; gap: 6px; font-size: 12px; line-height: 16px; font-weight: 700; letter-spacing: 0.14em; text-transform: uppercase; color: #ffffff">Last name<input id="fwc-last" name="last_name" type="text" autocomplete="family-name" required="" class="fwc-field"></label><label for="fwc-email" style="display: flex; flex-direction: column; gap: 6px; font-size: 12px; line-height: 16px; font-weight: 700; letter-spacing: 0.14em; text-transform: uppercase; color: #ffffff">Email<input id="fwc-email" name="email" type="email" autocomplete="email" required="" class="fwc-field"></label><label for="fwc-phone" style="display: flex; flex-direction: column; gap: 6px; font-size: 12px; line-height: 16px; font-weight: 700; letter-spacing: 0.14em; text-transform: uppercase; color: #ffffff">Phone<input id="fwc-phone" name="phone" type="tel" autocomplete="tel" required="" class="fwc-field"></label><button type="button" onClick="{{ formNext }}" class="fwc-btn-red" style="grid-column: 1 / -1; display: flex; align-items: center; justify-content: space-between; gap: 12px; min-height: 56px; padding: 0 24px; border: 0; border-radius: 0; background: #af272f; color: #ffffff; font-family: Montserrat, Arial, Helvetica, sans-serif; font-size: 13px; font-weight: 700; letter-spacing: 0.16em; text-transform: uppercase; cursor: pointer">Next <svg width="16" height="16" viewBox="0 0 16 16" fill="none" aria-hidden="true"><path d="M2 8h11M9 4l4 4-4 4" stroke="currentColor" stroke-width="2"></path></svg></button></form></sc-if><sc-if value="{{ formStep2 }}" hint-placeholder-val="{{ false }}"><form class="fwc-form" action="#contact" method="post" aria-label="Start a project, step 2 of 2" onSubmit="{{ formSend }}" style="margin: 0; display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 14px 12px"><p style="grid-column: 1 / -1; margin: 0; font-size: 12px; line-height: 16px; font-weight: 700; letter-spacing: 0.2em; text-transform: uppercase; color: #bcbfc7">Step 2 of 2 · Your project</p><label for="fwc-zip" style="display: flex; flex-direction: column; gap: 6px; font-size: 12px; line-height: 16px; font-weight: 700; letter-spacing: 0.14em; text-transform: uppercase; color: #ffffff">Project ZIP<input id="fwc-zip" name="project_zip" type="text" inputmode="numeric" autocomplete="postal-code" maxlength="10" required="" class="fwc-field"></label><label for="fwc-service" style="display: flex; flex-direction: column; gap: 6px; font-size: 12px; line-height: 16px; font-weight: 700; letter-spacing: 0.14em; text-transform: uppercase; color: #ffffff">Service needed<select id="fwc-service" name="service" required="" class="fwc-field"><option value="">Select one</option><option>Pre-Development</option><option>Pre-Construction</option><option>General Contracting</option><option>Construction Management</option><option>Not sure yet</option></select></label><label for="fwc-project" style="display: flex; flex-direction: column; gap: 6px; font-size: 12px; line-height: 16px; font-weight: 700; letter-spacing: 0.14em; text-transform: uppercase; color: #ffffff; grid-column: 1 / -1">Tell us about your project<textarea id="fwc-project" name="project" rows="4" required="" class="fwc-field"></textarea></label><div style="grid-column: 1 / -1; display: flex; gap: 12px; align-items: stretch"><button type="button" onClick="{{ formBack }}" style="flex: none; display: flex; align-items: center; min-height: 56px; padding: 0 24px; border: 1px solid rgba(255,255,255,0.6); border-radius: 0; background: none; color: #ffffff; font-family: Montserrat, Arial, Helvetica, sans-serif; font-size: 13px; font-weight: 700; letter-spacing: 0.16em; text-transform: uppercase; white-space: nowrap; cursor: pointer">← Back</button><button type="button" onClick="{{ formSend }}" class="fwc-btn-red" style="flex: 1; display: flex; align-items: center; justify-content: space-between; gap: 12px; min-height: 56px; padding: 0 24px; border: 0; border-radius: 0; background: #af272f; color: #ffffff; font-family: Montserrat, Arial, Helvetica, sans-serif; font-size: 13px; font-weight: 700; letter-spacing: 0.16em; text-transform: uppercase; cursor: pointer">Send <svg width="16" height="16" viewBox="0 0 16 16" fill="none" aria-hidden="true"><path d="M2 8h11M9 4l4 4-4 4" stroke="currentColor" stroke-width="2"></path></svg></button></div></form></sc-if><sc-if value="{{ formStep3 }}" hint-placeholder-val="{{ false }}"><div role="status" aria-live="polite" style="box-sizing: border-box; padding: clamp(28px, 3vw, 40px); border: 1px solid #636a7c; display: flex; flex-direction: column; align-items: flex-start; gap: 16px"><svg width="40" height="40" viewBox="0 0 24 24" fill="none" stroke="#ffffff" stroke-width="2.4" stroke-linecap="square" aria-hidden="true" style="padding: 8px; background: #af272f"><path d="M4 12.5l5 5L20 6.5"></path></svg><p style="margin: 0; font-family: Saira, Impact, 'Arial Narrow', sans-serif; font-size: clamp(26px, 2.4vw, 34px); line-height: 1.05; font-weight: 800; text-transform: uppercase; color: #ffffff">Thanks, {{ formFirst }}!</p><p style="margin: 0; font-size: 16px; line-height: 1.6; color: #d9d9d6">We received your project details. Someone from our construction team will reach out soon to talk through next steps.</p></div></sc-if></div>
+
+
+</div>
+</div>
+</section>
+
+<footer class="fwc-onpanel" style="background: #161d30">
+<div style="max-width: 1200px; margin: 0 auto; padding: 44px clamp(20px, 4vw, 48px); box-sizing: border-box; display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 24px 48px">
+<div style="display: flex; flex-wrap: wrap; align-items: center; gap: 20px 28px; min-width: 0">
+<a href="index.html" aria-label="Fading West Construction home" style="display: inline-block; line-height: 0"><img src="assets/f367249da3cc8cdd2b1f529b7032669c.png" alt="Fading West Construction" style="height: 52px; width: auto; display: block"></a>
+<div style="display: flex; flex-direction: column; gap: 4px; max-width: 440px">
+<a class="fwc-panel-link" href="tel:" style="display: inline-flex; align-items: center; align-self: flex-start; gap: 8px; min-height: 32px; font-size: 13px; font-weight: 700; letter-spacing: 0.16em">[FWC phone]</a>
+<a class="fwc-panel-link" href="mailto:" style="display: inline-flex; align-items: center; align-self: flex-start; gap: 8px; min-height: 32px; font-size: 13px; font-weight: 700; letter-spacing: 0.16em">[FWC email]</a>
+<p class="fwc-ft-addr" style="margin: 0; display: inline-flex; align-items: center; align-self: flex-start; min-height: 32px; font-size: 13px; line-height: 1.4; font-weight: 400; letter-spacing: 0.04em; color: #d9d9d6">1950 McCormick Place,<br>Buena Vista, CO 81211</p>
+</div>
+</div>
+<div style="display: flex; flex-direction: column; align-items: flex-start; gap: 4px">
+<nav aria-label="Footer" style="display: flex; flex-wrap: wrap; gap: 0 24px">
+<a class="fwc-panel-link" href="services.html" style="display: inline-flex; align-items: center; min-height: 44px; font-size: 13px; font-weight: 700; letter-spacing: 0.16em; text-transform: uppercase">Services</a>
+<a class="fwc-panel-link" href="team.html" style="display: inline-flex; align-items: center; min-height: 44px; font-size: 13px; font-weight: 700; letter-spacing: 0.16em; text-transform: uppercase">Team</a>
+<a class="fwc-panel-link" href="portfolio.html" style="display: inline-flex; align-items: center; min-height: 44px; font-size: 13px; font-weight: 700; letter-spacing: 0.16em; text-transform: uppercase">Portfolio</a>
+<a class="fwc-panel-link" href="press.html" style="display: inline-flex; align-items: center; min-height: 44px; font-size: 13px; font-weight: 700; letter-spacing: 0.16em; text-transform: uppercase">Press</a>
+</nav>
+<div aria-label="Follow FWC" style="margin-top: 8px; display: flex; align-items: center; gap: 10px">
+<a class="fwc-panel-link fwc-social" href="#contact" aria-label="Fading West Construction on Instagram [add link]" title="Instagram" style="display: inline-flex; align-items: center; justify-content: center; width: 44px; height: 44px; border: 1px solid #636a7c; box-sizing: border-box"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="5"></rect><circle cx="12" cy="12" r="4"></circle><circle cx="17.5" cy="6.5" r="1.2" fill="currentColor" stroke="none"></circle></svg></a>
+<a class="fwc-panel-link fwc-social" href="#contact" aria-label="Fading West Construction on Facebook [add link]" title="Facebook" style="display: inline-flex; align-items: center; justify-content: center; width: 44px; height: 44px; border: 1px solid #636a7c; box-sizing: border-box"><svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M13.5 21v-7.5h2.6l.4-3h-3V8.6c0-.9.3-1.5 1.5-1.5h1.6V4.4c-.3 0-1.2-.1-2.3-.1-2.3 0-3.8 1.4-3.8 3.9v2.3H7.9v3h2.6V21h3z"></path></svg></a>
+<a class="fwc-panel-link fwc-social" href="#contact" aria-label="Fading West Construction on LinkedIn [add link]" title="LinkedIn" style="display: inline-flex; align-items: center; justify-content: center; width: 44px; height: 44px; border: 1px solid #636a7c; box-sizing: border-box"><svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M4.5 9h3v11h-3zM6 3.8a1.75 1.75 0 1 1 0 3.5 1.75 1.75 0 0 1 0-3.5zM10 9h2.9v1.5h.04c.4-.76 1.4-1.7 2.9-1.7 3.1 0 3.7 2 3.7 4.7V20h-3v-5.6c0-1.3 0-3-1.8-3s-2.1 1.4-2.1 2.9V20H10z"></path></svg></a>
+</div>
+</div>
+</div>
+<div style="border-top: 1px solid #2c3550">
+<p style="max-width: 1200px; margin: 0 auto; padding: 18px clamp(20px, 4vw, 48px); box-sizing: border-box; font-size: 12px; line-height: 1.55; color: #9094a2">Fading West Construction is a licensed general contractor and the construction team of Fading West, headquartered in Buena Vista, Colorado. © 2026 Fading West · <a href="https://fadingwest.com" style="color: #d9d9d6; text-decoration: underline; text-underline-offset: 2px">fadingwest.com</a></p>
+</div>
+</footer>
+
+<sc-if value="{{ lbShown }}" hint-placeholder-val="{{ false }}">
+<div role="dialog" aria-modal="true" aria-label="Photo viewer" onClick="{{ lbBackdrop }}" style="position: fixed; left: 0; top: 0; right: 0; bottom: 0; z-index: 60; box-sizing: border-box; padding: 80px clamp(16px, 6.67vw, 96px) 64px; background: rgba(10, 13, 20, 0.94); display: flex; align-items: center; justify-content: center">
+<img src="{{ lbSrc }}" alt="{{ lbAlt }}" onClick="{{ lbNext }}" style="max-width: 100%; max-height: 100%; object-fit: contain; display: block; cursor: pointer">
+<button type="button" class="fw-lbctl" onClick="{{ lbClose }}" aria-label="Close photo viewer" style="position: absolute; top: 16px; right: 16px; width: 48px; height: 48px; padding: 0; border: 0; border-radius: 0; background: #af272f; color: #ffffff; display: flex; align-items: center; justify-content: center; cursor: pointer"><svg width="18" height="18" viewBox="0 0 18 18" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M2 2l14 14M16 2L2 16"></path></svg></button>
+<sc-if value="{{ lbMulti }}" hint-placeholder-val="{{ true }}">
+<button type="button" class="fw-lbctl" onClick="{{ lbPrev }}" aria-label="Previous photo" style="position: absolute; left: clamp(8px, 1.67vw, 24px); top: 50%; margin-top: -24px; width: 48px; height: 48px; padding: 0; border: 0; border-radius: 0; background: #af272f; color: #ffffff; display: flex; align-items: center; justify-content: center; cursor: pointer"><svg width="12" height="22" viewBox="0 0 12 22" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M11 1L1 11l10 10"></path></svg></button>
+<button type="button" class="fw-lbctl" onClick="{{ lbNext }}" aria-label="Next photo" style="position: absolute; right: clamp(8px, 1.67vw, 24px); top: 50%; margin-top: -24px; width: 48px; height: 48px; padding: 0; border: 0; border-radius: 0; background: #af272f; color: #ffffff; display: flex; align-items: center; justify-content: center; cursor: pointer"><svg width="12" height="22" viewBox="0 0 12 22" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M1 1l10 10L1 21"></path></svg></button>
+</sc-if>
+<p aria-live="polite" style="position: absolute; left: 0; right: 0; bottom: 20px; margin: 0; text-align: center; font-size: 13px; line-height: 16px; font-weight: 700; letter-spacing: 0.2em; color: #ffffff">{{ lbCount }}</p>
+</div>
+</sc-if>
+</div>
+</template>
+<script src="js/dc-lite.js?v=e11341db"></script>
+<script>
+class Component extends DCLogic {
+  constructor(props) {
+    super(props);
+    this.formData = {};
+    this.contactBg = null;
+    this.setContactBg = (el) => { this.contactBg = el; this.parallax && this.parallax(); };
+    this.parallax = () => { const img = this.contactBg; if (!img || !img.parentElement) return; const r = img.parentElement.getBoundingClientRect(); const vh = window.innerHeight || 800; const p = (r.top + r.height / 2 - vh / 2) / (vh + r.height); img.style.transform = 'translate3d(0,' + (p * r.height * 0.5).toFixed(1) + 'px,0)'; };
+    this.onParallax = () => { if (this.pxRaf) return; this.pxRaf = requestAnimationFrame(() => { this.pxRaf = 0; this.parallax(); }); };
+    this.ctaBg = null; this.setCtaBg = (el) => { this.ctaBg = el; this.ctaPx(); }; this.ctaPx = () => { const img = this.ctaBg; if (!img || !img.parentElement) return; const r = img.parentElement.getBoundingClientRect(); const vh = window.innerHeight || 800; const p = (r.top + r.height / 2 - vh / 2) / (vh + r.height); img.style.transform = 'translate3d(0,' + (p * r.height * 0.36).toFixed(1) + 'px,0)'; }; const pxBase = this.parallax; this.parallax = () => { pxBase(); this.ctaPx(); };
+    this.formGo = (step) => { clearTimeout(this.formT); this.setState({ formFade: true }); this.formT = setTimeout(() => this.setState({ formStep: step, formFade: false }), 300); };
+    this.formGrab = (el) => { const form = el && (el.form || (el.closest && el.closest('form')) || el); try { new FormData(form).forEach((v, k) => { this.formData[k] = v; }); } catch (err) {} };
+    this.state = { lb: -1 };
+  }
+  photos() {
+    return [{"src": "assets/b5f933a5a4f69ded88b33d1e26f6f398.jpg", "alt": "The Lake Street duplex: two units with brick lower floors, white upper floors, timber-post porches and balconies"}, {"src": "assets/e7be01ee0c768f7adaa59bb432c4a33f.jpg", "alt": "The duplex from the street, between a log cabin and older homes in Buena Vista"}, {"src": "assets/6ede0d9ea39502229678e1caaed46b0e.jpg", "alt": "The duplex at an angle, with its white side wall and balconies"}, {"src": "assets/b05adc9b1c008df96dccfbdfd8810229.jpg", "alt": "Drone view of the duplex's two porches and balconies"}, {"src": "assets/2fdd54761ca128a28ed7499250df11a1.jpg", "alt": "The duplex framed by willow branches from across the street"}, {"src": "assets/04f48465d1915e943cb82b1c538f5e37.jpg", "alt": "One unit's porch, balcony and brick entry"}, {"src": "assets/47875e9c142cc0307679c6e5c5515cde.jpg", "alt": "The duplex's side and rear, with a balcony over each porch"}, {"src": "assets/25fd6e1154409f205567eb83bf96a0bb.jpg", "alt": "The duplex from the street under a stormy sky, with a timber-post porch and balcony for each home"}, {"src": "assets/98d798cf120b97c7fe306aefb3df86c6.jpg", "alt": "The duplex under cottonwoods, with the Collegiate Peaks behind"}, {"src": "assets/db495923cad57fd85107b23cc6990dfa.jpg", "alt": "Aerial of Buena Vista with the Collegiate Peaks to the west"}, {"src": "assets/05a6bdc3a60829b376554141b1459a7e.jpg", "alt": "Aerial of Buena Vista's neighborhoods and the snowy peaks beyond"}, {"src": "assets/d35350165d5186ee6faae3e004283bc4.jpg", "alt": "Aerial over Buena Vista toward the hills east of town"}, {"src": "assets/054171e6083e7664b0233d8bdfed31f3.jpg", "alt": "The duplex during construction, with its porch posts going in"}, {"src": "assets/6f1cd69fe1f41b7c6277e0f5fdce286c.jpg", "alt": "The duplex before final grading, with a plate compactor in the yard"}];
+  }
+  lbVals() {
+    const L = this.photos();
+    const i = (this.state && typeof this.state.lb === 'number') ? this.state.lb : -1;
+    const on = i >= 0 && i < L.length;
+    const v = {
+      lbShown: on, lbMulti: L.length > 1,
+      lbSrc: on ? L[i].src : '', lbAlt: on ? L[i].alt : '',
+      lbCount: on ? (i + 1) + ' / ' + L.length : '',
+      lbClose: () => this.setState({ lb: -1 }),
+      lbPrev: (e) => { if (e && e.stopPropagation) e.stopPropagation(); this.setState({ lb: (i - 1 + L.length) % L.length }); },
+      lbNext: (e) => { if (e && e.stopPropagation) e.stopPropagation(); this.setState({ lb: (i + 1) % L.length }); },
+      lbBackdrop: (e) => { if (e.target === e.currentTarget) this.setState({ lb: -1 }); }
+    };
+    L.forEach((_, k) => { v['lb' + k] = () => this.setState({ lb: k }); });
+    return v;
+  }
+  _baseVals() {
+    return { ...this.lbVals() };
+  }
+  _baseDidMount() {
+    this.onKey = (e) => {
+      const n = this.photos().length;
+      const i = (this.state && typeof this.state.lb === 'number') ? this.state.lb : -1;
+      if (i < 0) return;
+      if (e.key === 'Escape') this.setState({ lb: -1 });
+      else if (e.key === 'ArrowRight') this.setState({ lb: (i + 1) % n });
+      else if (e.key === 'ArrowLeft') this.setState({ lb: (i - 1 + n) % n });
+    };
+    window.addEventListener('keydown', this.onKey);
+  }
+  _baseWillUnmount() {
+    window.removeEventListener('keydown', this.onKey);
+  }
+
+  contactVals() {
+    return { contactBgRef: this.setContactBg, ctaBgRef: this.setCtaBg, formStep1: (this.state.formStep || 1) === 1, formStep2: this.state.formStep === 2, formStep3: this.state.formStep === 3, formFirst: (this.formData && this.formData.first_name) || 'there', formNext: (e) => { if (e && e.preventDefault) e.preventDefault(); if (e && e.currentTarget) this.formGrab(e.currentTarget); this.formGo(2); }, formSend: (e) => { if (e && e.preventDefault) e.preventDefault(); if (e && e.currentTarget) this.formGrab(e.currentTarget); this.formGo(3); }, formBack: () => this.formGo(1), formOpacity: this.state.formFade ? '0' : '1' };
+  }
+  galleryVals() {
+    const L = this.photos(), n = L.length, i = Math.min(this.state.gI || 0, n - 1), p = L[i] || {};
+    const pv = L[typeof this.state.gP === 'number' ? this.state.gP : i] || p;
+    const caps = ["Completed", "Completed", "Completed", "Completed", "Completed", "Completed", "Completed", "Completed", "Completed", "Completed", "Completed", "Completed", "In progress", "In progress"];
+    const v = { gSrc: p.src, gPrev: pv.src, gAlt: p.alt || '', gAnim: (this.state.gFlip ? 'fwcGxA' : 'fwcGxB'), gCap: caps[i] || '', gCount: (i + 1) + ' / ' + n,
+      gOpen: () => this.setState({ lb: i }), gRailRef: (el) => { this.gRail = el; } };
+    L.forEach((_, k) => { v['gOn' + k] = String(k === i); v['gGo' + k] = () => this.gGo(k); });
+    return v;
+  }
+  gGo(k) {
+    const cur = this.state.gI || 0; if (k === cur) return;
+    this.setState({ gP: cur, gI: k, gFlip: !this.state.gFlip });
+    const rail = this.gRail; if (!rail) return;
+    const b = rail.children[k]; if (!b) return;
+    rail.scrollTo({ left: b.offsetLeft - rail.clientWidth / 2 + b.offsetWidth / 2, behavior: 'smooth' });
+  }
+  gPreload() { this.photos().forEach((p) => { const im = new Image(); im.src = p.src; }); }
+  renderVals() {
+    return Object.assign({}, this._baseVals(), this.contactVals(), this.galleryVals());
+  }
+  componentDidMount() {
+    if (this._baseDidMount) this._baseDidMount();
+    this.gPreload();
+    window.addEventListener('scroll', this.onParallax, { passive: true }); window.addEventListener('resize', this.onParallax); this.onParallax();
+  }
+  componentWillUnmount() {
+    if (this._baseWillUnmount) this._baseWillUnmount();
+    window.removeEventListener('scroll', this.onParallax); window.removeEventListener('resize', this.onParallax); clearTimeout(this.formT);
+  }
+}
+DCLite.mount(Component, document.getElementById('page'), document.getElementById('app'));
+</script>
+</body>
+</html>
